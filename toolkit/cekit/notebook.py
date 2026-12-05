@@ -46,7 +46,7 @@ def quiet() -> None:
         pass
 
 
-MODES = ("default", "live")
+MODES = ("ask", "default", "live")
 
 
 def go_to(folder: str | None) -> None:
@@ -65,18 +65,28 @@ def go_to(folder: str | None) -> None:
             return
 
 
-def _ask_for_key() -> bool:
-    """Ask for the API key with a hidden prompt and keep it in this kernel's environment only."""
-    if have_key():
-        return True
+KEY_PROMPT = "Gemini API key, or Enter for the saved replies: "
+
+
+def _prompt_key() -> str:
+    """A hidden prompt; the empty string when the reader presses Enter or the front end cannot ask."""
     try:
         from getpass import getpass
-        key = getpass("Your Gemini API key (hidden; kept only while this kernel runs): ").strip()
+        return getpass(KEY_PROMPT).strip()
     except Exception:                       # a front end that cannot ask (no input box)
-        key = ""
+        return ""
+
+
+def _ask_for_key(always: bool = False) -> bool:
+    """Ask for the API key with a hidden prompt and keep it in this kernel's environment only.
+    Without `always`, a key already in the environment is used without asking."""
+    if have_key() and not always:
+        return True
+    key = _prompt_key()
     if key:
         os.environ["GEMINI_API_KEY"] = key
-    return have_key()
+        return True
+    return False if always else have_key()
 
 
 def start(mode: str = "default", extra: Iterable[str] = (), recorded: str | Path = "recorded",
@@ -84,6 +94,9 @@ def start(mode: str = "default", extra: Iterable[str] = (), recorded: str | Path
     """The first cell of every notebook. Choose the mode, print versions, model, mode, and the date of the
     saved replies; return the client.
 
+    mode="ask"      (the setting in every notebook, because the book's web pages cannot edit a cell) a
+                    hidden prompt asks for a key: Enter with nothing typed gives "default", a key gives
+                    "live" with that key.
     mode="default"  the replies saved with the book (and labeled stand-ins where none is saved);
                     no network call, no key, no cost, even when a key is set.
     mode="live"     every model call goes to the service with your own key. If no key is set in the
@@ -96,11 +109,13 @@ def start(mode: str = "default", extra: Iterable[str] = (), recorded: str | Path
     quiet()
     go_to(folder)
     if mode not in MODES:
-        raise ValueError(f'mode must be "default" or "live", not {mode!r}')
+        raise ValueError(f'mode must be "ask", "default", or "live", not {mode!r}')
     from_env = os.environ.get("CEKIT_LLM_MODE")
     keep_replies = from_env is not None
     if from_env is None:
-        if mode == "live" and not _ask_for_key():
+        if mode == "ask":
+            mode = "live" if _ask_for_key(always=True) else "default"
+        elif mode == "live" and not _ask_for_key():
             print('No API key was given, so this run uses the saved replies (mode "default"). '
                   'Run this cell again to enter a key.')
             mode = "default"
