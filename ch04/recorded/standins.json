@@ -1,0 +1,1944 @@
+[
+ {
+  "slot": "6.1-2 one call",
+  "note": "one call asked to read, design, and write at once",
+  "match": [
+   "design the beam, and write the note"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) Calculation note. The floor beams span 8 m at 2.5 m spacing and carry a dead load of 3.6 kPa and a live load of 4.8 kPa. The factored load on one beam is 30.0 kN/m and the factored moment is 240.0 kN m. A W410x46 is selected. Its moment resistance is 278.7 kN m and its live-load deflection is 20.5 mm, within the limit of 22.2 mm. The beam is adequate."
+   }
+  ]
+ },
+ {
+  "slot": "6.1-6 receipt",
+  "note": "a general message routed to a desk",
+  "match": [
+   "Which kind of message",
+   "Receipt"
+  ],
+  "replies": [
+   {
+    "text": "expense"
+   }
+  ]
+ },
+ {
+  "slot": "6.1-6 question",
+  "note": "a general message routed to a desk",
+  "match": [
+   "Which kind of message",
+   "How do I"
+  ],
+  "replies": [
+   {
+    "text": "help"
+   }
+  ]
+ },
+ {
+  "slot": "6.1-6 route column",
+  "note": "a column request classified",
+  "match": [
+   "Which kind of request",
+   "Check a W250x73 column, 4 m long, pinned at both ends"
+  ],
+  "replies": [
+   {
+    "text": "column"
+   }
+  ]
+ },
+ {
+  "slot": "6.1-6 route footing",
+  "note": "a request outside the program's scope classified",
+  "match": [
+   "Which kind of request",
+   "Please size the strip footing under the east wall"
+  ],
+  "replies": [
+   {
+    "text": "not_supported"
+   }
+  ]
+ },
+ {
+  "slot": "route C06",
+  "note": "a concrete-beam request classified",
+  "match": [
+   "Which kind of request",
+   "A simply supported rectangular beam is 350 mm wi"
+  ],
+  "replies": [
+   {
+    "text": "concrete_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route C08",
+  "note": "a concrete-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Transfer beam, 400 mm wide and 700 mm deep overa"
+  ],
+  "replies": [
+   {
+    "text": "concrete_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route C10",
+  "note": "a concrete-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Rectangular section b = 450 mm, d = 640 mm. Tens"
+  ],
+  "replies": [
+   {
+    "text": "concrete_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route C11",
+  "note": "a concrete-beam request classified",
+  "match": [
+   "Which kind of request",
+   "The drawing shows a 350 x 550 beam (width x over"
+  ],
+  "replies": [
+   {
+    "text": "concrete_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route C12",
+  "note": "a concrete-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Find Mr for a 500 mm wide beam with d = 720 mm a"
+  ],
+  "replies": [
+   {
+    "text": "concrete_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B01",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Hi, we need the floor beams sized for the new st"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B02",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Please size the typical floor beam for the secon"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B03",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Floor beams for the archive room, simply support"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B04",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Site note, mezz. level: bm span 9.0 m pin-pin, b"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B05",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Re: PO 48817. As discussed on the 3rd, the plant"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B06",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Need a W shape for a simply supported beam, 8 m "
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B07",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Floor beam over the loading bay: span 5.5 m, sim"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B08",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Beam for the storage mezzanine extension, simply"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B09",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Can you size the floor beams for the new platfor"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B10",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Typical infill beam for the upper corridor: beam"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B11",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Hello Dara, could you run the numbers for the cl"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B12",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Mezzanine beams, heavy storage. Span: 8 m. Spaci"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B13",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Quick one before I leave. Same mezzanine framing"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B14",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "For the records room floor: simply supported ste"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B15",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Office floor, upper level. Beams span 8.4 m betw"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B16",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Per the owner's criteria the storage mezzanine b"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B17",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "From: site office. Gridlines C to D, bay 7. Floo"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B18",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Beam for the plant room floor: simply supported,"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B19",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Change of use: the mezzanine will be offices, no"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B20",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "The beams for the retail floor are pinned at bot"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B21",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Loads carried over from the old calc: wf = 39 kN"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B22",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Simply supported beam, 6 m span, carries a mason"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B23",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Platform edge beam, span 4.5 m, simple supports."
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B24",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Hi, beam under the mezzanine stair landing. Span"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B25",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "8.5 m simply supported, 26 kN/m factored, 10 kN/"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B26",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Beam on the east grid line, simple span 7 m. Lin"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B27",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "26 ft span, simply supported, 2.0 kip/ft factore"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B28",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "The supplier's drawing is in US units: beams spa"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B29",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Mezzanine beam, simple span 22 ft, beams every 9"
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "route B30",
+  "note": "a steel-beam request classified",
+  "match": [
+   "Which kind of request",
+   "Job 5120: steel beam, 20 ft simple span. Dead 0."
+  ],
+  "replies": [
+   {
+    "text": "steel_beam"
+   }
+  ]
+ },
+ {
+  "slot": "read C06",
+  "note": "a concrete problem of T2 read into the form (its truth)",
+  "match": [
+   "Fill the form from the problem statement",
+   "A simply supported rectangular beam is 350 mm wi"
+  ],
+  "replies": [
+   {
+    "json": {
+     "b_mm": 350,
+     "d_mm": 610,
+     "h_mm": null,
+     "cover_mm": null,
+     "stirrup": null,
+     "bar_count": 4,
+     "bar_size": "25M",
+     "fc_MPa": 35,
+     "fy_MPa": 400
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read C08",
+  "note": "a concrete problem of T2 read into the form (its truth)",
+  "match": [
+   "Fill the form from the problem statement",
+   "Transfer beam, 400 mm wide and 700 mm deep overa"
+  ],
+  "replies": [
+   {
+    "json": {
+     "b_mm": 400,
+     "d_mm": null,
+     "h_mm": 700,
+     "cover_mm": 40,
+     "stirrup": "10M",
+     "bar_count": 5,
+     "bar_size": "25M",
+     "fc_MPa": 30,
+     "fy_MPa": 400
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read C10",
+  "note": "a concrete problem of T2 read into the form (its truth)",
+  "match": [
+   "Fill the form from the problem statement",
+   "Rectangular section b = 450 mm, d = 640 mm. Tens"
+  ],
+  "replies": [
+   {
+    "json": {
+     "b_mm": 450,
+     "d_mm": 640,
+     "h_mm": null,
+     "cover_mm": null,
+     "stirrup": null,
+     "bar_count": 4,
+     "bar_size": "30M",
+     "fc_MPa": 40,
+     "fy_MPa": 400
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read C11",
+  "note": "a concrete problem of T2 read into the form (its truth)",
+  "match": [
+   "Fill the form from the problem statement",
+   "The drawing shows a 350 x 550 beam (width x over"
+  ],
+  "replies": [
+   {
+    "json": {
+     "b_mm": 350,
+     "d_mm": null,
+     "h_mm": 550,
+     "cover_mm": 50,
+     "stirrup": "15M",
+     "bar_count": 4,
+     "bar_size": "20M",
+     "fc_MPa": 25,
+     "fy_MPa": 400
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read C12",
+  "note": "a concrete problem of T2 read into the form (its truth)",
+  "match": [
+   "Fill the form from the problem statement",
+   "Find Mr for a 500 mm wide beam with d = 720 mm a"
+  ],
+  "replies": [
+   {
+    "json": {
+     "b_mm": 500,
+     "d_mm": 720,
+     "h_mm": null,
+     "cover_mm": null,
+     "stirrup": null,
+     "bar_count": 6,
+     "bar_size": "25M",
+     "fc_MPa": 30,
+     "fy_MPa": 400
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B01",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Hi, we need the floor beams sized for the new st"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 8,
+      "unit": "m"
+     },
+     "spacing": {
+      "value": 2.5,
+      "unit": "m"
+     },
+     "dead_loads": [
+      {
+       "description": "floor dead load",
+       "value": 3.6,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": {
+      "value": 0.6,
+      "unit": "kN/m"
+     },
+     "live_load": {
+      "value": 4.8,
+      "unit": "kPa"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": [
+      "Fy_MPa = 350 (no steel grade is given)"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B02",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Please size the typical floor beam for the secon"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 7.5,
+      "unit": "m"
+     },
+     "spacing": {
+      "value": 3,
+      "unit": "m"
+     },
+     "dead_loads": [
+      {
+       "description": "deck and topping",
+       "value": 3.2,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 2.4,
+      "unit": "kPa"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B03",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Floor beams for the archive room, simply support"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 6,
+      "unit": "m"
+     },
+     "spacing": {
+      "value": 2.4,
+      "unit": "m"
+     },
+     "dead_loads": [
+      {
+       "description": "slab",
+       "value": 3.0,
+       "unit": "kPa"
+      },
+      {
+       "description": "finishes",
+       "value": 0.6,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 4.8,
+      "unit": "kPa"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B04",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Site note, mezz. level: bm span 9.0 m pin-pin, b"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 9.0,
+      "unit": "m"
+     },
+     "spacing": {
+      "value": 2.0,
+      "unit": "m"
+     },
+     "dead_loads": [
+      {
+       "description": "DL",
+       "value": 2.8,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": {
+      "value": 0.5,
+      "unit": "kN/m"
+     },
+     "live_load": {
+      "value": 4.8,
+      "unit": "kPa"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": [
+      "deflection_ratio = 360 (the usual limit)"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B05",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Re: PO 48817. As discussed on the 3rd, the plant"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 6.5,
+      "unit": "m"
+     },
+     "spacing": {
+      "value": 1.8,
+      "unit": "m"
+     },
+     "dead_loads": [
+      {
+       "description": "dead load",
+       "value": 2.5,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 3.6,
+      "unit": "kPa"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 300,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": [
+      "Fy_MPa = 350 (no steel grade is given)"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B06",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Need a W shape for a simply supported beam, 8 m "
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 8,
+      "unit": "m"
+     },
+     "spacing": null,
+     "dead_loads": [],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 12,
+      "unit": "kN/m"
+     },
+     "factored_load": {
+      "value": 30,
+      "unit": "kN/m"
+     },
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B07",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Floor beam over the loading bay: span 5.5 m, sim"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 5.5,
+      "unit": "m"
+     },
+     "spacing": null,
+     "dead_loads": [
+      {
+       "description": "dead, all in",
+       "value": 14,
+       "unit": "kN/m"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 10,
+      "unit": "kN/m"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B08",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Beam for the storage mezzanine extension, simply"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 24,
+      "unit": "ft"
+     },
+     "spacing": {
+      "value": 8,
+      "unit": "ft"
+     },
+     "dead_loads": [
+      {
+       "description": "dead load",
+       "value": 70,
+       "unit": "psf"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 100,
+      "unit": "psf"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B09",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Can you size the floor beams for the new platfor"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 7,
+      "unit": "m"
+     },
+     "spacing": {
+      "value": 2.2,
+      "unit": "m"
+     },
+     "dead_loads": [
+      {
+       "description": "dead load",
+       "value": 3.0,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": null,
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [
+      "live_load"
+     ],
+     "assumptions": [
+      "Fy_MPa = 350 (no steel grade is given)"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B10",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Typical infill beam for the upper corridor: beam"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": null,
+     "spacing": {
+      "value": 2.0,
+      "unit": "m"
+     },
+     "dead_loads": [
+      {
+       "description": "dead load",
+       "value": 3.4,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 4.8,
+      "unit": "kPa"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [
+      "span"
+     ],
+     "assumptions": [
+      "Fy_MPa = 350 (no steel grade is given)"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B11",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Hello Dara, could you run the numbers for the cl"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 7.2,
+      "unit": "m"
+     },
+     "spacing": null,
+     "dead_loads": [
+      {
+       "description": "dead load",
+       "value": 3.5,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 2.4,
+      "unit": "kPa"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [
+      "spacing"
+     ],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B12",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Mezzanine beams, heavy storage. Span: 8 m. Spaci"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 8,
+      "unit": "m"
+     },
+     "spacing": {
+      "value": 2.5,
+      "unit": "m"
+     },
+     "dead_loads": [
+      {
+       "description": "deck",
+       "value": 3.6,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": {
+      "value": 0.6,
+      "unit": "kN/m"
+     },
+     "live_load": {
+      "value": 7.2,
+      "unit": "kPa"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B13",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Quick one before I leave. Same mezzanine framing"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 9,
+      "unit": "m"
+     },
+     "spacing": {
+      "value": 2.5,
+      "unit": "m"
+     },
+     "dead_loads": [
+      {
+       "description": "dead load",
+       "value": 3.6,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": {
+      "value": 0.6,
+      "unit": "kN/m"
+     },
+     "live_load": {
+      "value": 4.8,
+      "unit": "kPa"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": [
+      "Fy_MPa = 350 (no steel grade is given)"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B14",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "For the records room floor: simply supported ste"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 6.8,
+      "unit": "m"
+     },
+     "spacing": {
+      "value": 2.2,
+      "unit": "m"
+     },
+     "dead_loads": [
+      {
+       "description": "concrete on deck",
+       "value": 2.9,
+       "unit": "kPa"
+      },
+      {
+       "description": "ceiling and services",
+       "value": 0.75,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 4.8,
+      "unit": "kPa"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B15",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Office floor, upper level. Beams span 8.4 m betw"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 8.4,
+      "unit": "m"
+     },
+     "spacing": {
+      "value": 3.0,
+      "unit": "m"
+     },
+     "dead_loads": [
+      {
+       "description": "slab and deck",
+       "value": 2.6,
+       "unit": "kPa"
+      },
+      {
+       "description": "partitions and ceiling",
+       "value": 1.3,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": {
+      "value": 0.5,
+      "unit": "kN/m"
+     },
+     "live_load": {
+      "value": 2.4,
+      "unit": "kPa"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": [
+      "Fy_MPa = 350 (no steel grade is given)"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B16",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Per the owner's criteria the storage mezzanine b"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 8,
+      "unit": "m"
+     },
+     "spacing": {
+      "value": 2.5,
+      "unit": "m"
+     },
+     "dead_loads": [
+      {
+       "description": "dead",
+       "value": 3.6,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": {
+      "value": 0.6,
+      "unit": "kN/m"
+     },
+     "live_load": {
+      "value": 4.8,
+      "unit": "kPa"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 450,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B17",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "From: site office. Gridlines C to D, bay 7. Floo"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 6,
+      "unit": "m"
+     },
+     "spacing": {
+      "value": 1.5,
+      "unit": "m"
+     },
+     "dead_loads": [
+      {
+       "description": "DL",
+       "value": 4.2,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 4.8,
+      "unit": "kPa"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B18",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Beam for the plant room floor: simply supported,"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 6400,
+      "unit": "mm"
+     },
+     "spacing": {
+      "value": 2000,
+      "unit": "mm"
+     },
+     "dead_loads": [
+      {
+       "description": "dead load",
+       "value": 3.1,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 3.6,
+      "unit": "kPa"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 240,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B19",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Change of use: the mezzanine will be offices, no"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 8,
+      "unit": "m"
+     },
+     "spacing": {
+      "value": 2.5,
+      "unit": "m"
+     },
+     "dead_loads": [
+      {
+       "description": "dead load",
+       "value": 3.6,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": {
+      "value": 0.6,
+      "unit": "kN/m"
+     },
+     "live_load": {
+      "value": 2.4,
+      "unit": "kPa"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B20",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "The beams for the retail floor are pinned at bot"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 7,
+      "unit": "m"
+     },
+     "spacing": {
+      "value": 2.8,
+      "unit": "m"
+     },
+     "dead_loads": [],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 4.8,
+      "unit": "kPa"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [
+      "dead_load"
+     ],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B21",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Loads carried over from the old calc: wf = 39 kN"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 8,
+      "unit": "m"
+     },
+     "spacing": null,
+     "dead_loads": [],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 18,
+      "unit": "kN/m"
+     },
+     "factored_load": {
+      "value": 39,
+      "unit": "kN/m"
+     },
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B22",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Simply supported beam, 6 m span, carries a mason"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 6,
+      "unit": "m"
+     },
+     "spacing": null,
+     "dead_loads": [
+      {
+       "description": "wall and floor, dead",
+       "value": 16,
+       "unit": "kN/m"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 9,
+      "unit": "kN/m"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B23",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Platform edge beam, span 4.5 m, simple supports."
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 4.5,
+      "unit": "m"
+     },
+     "spacing": null,
+     "dead_loads": [],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 8,
+      "unit": "kN/m"
+     },
+     "factored_load": {
+      "value": 22,
+      "unit": "kN/m"
+     },
+     "support": "simply_supported",
+     "deflection_ratio": 300,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B24",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Hi, beam under the mezzanine stair landing. Span"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 5,
+      "unit": "m"
+     },
+     "spacing": null,
+     "dead_loads": [
+      {
+       "description": "dead",
+       "value": 7.5,
+       "unit": "kN/m"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 12,
+      "unit": "kN/m"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": [
+      "Fy_MPa = 350 (no steel grade is given)",
+      "deflection_ratio = 360 (the usual limit)"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B25",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "8.5 m simply supported, 26 kN/m factored, 10 kN/"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 8.5,
+      "unit": "m"
+     },
+     "spacing": null,
+     "dead_loads": [],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 10,
+      "unit": "kN/m"
+     },
+     "factored_load": {
+      "value": 26,
+      "unit": "kN/m"
+     },
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B26",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Beam on the east grid line, simple span 7 m. Lin"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 7,
+      "unit": "m"
+     },
+     "spacing": null,
+     "dead_loads": [
+      {
+       "description": "dead from the takedown",
+       "value": 11.5,
+       "unit": "kN/m"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 13.5,
+      "unit": "kN/m"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B27",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "26 ft span, simply supported, 2.0 kip/ft factore"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 26,
+      "unit": "ft"
+     },
+     "spacing": null,
+     "dead_loads": [],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 0.8,
+      "unit": "kip/ft"
+     },
+     "factored_load": {
+      "value": 2.0,
+      "unit": "kip/ft"
+     },
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B28",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "The supplier's drawing is in US units: beams spa"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 30,
+      "unit": "ft"
+     },
+     "spacing": {
+      "value": 10,
+      "unit": "ft"
+     },
+     "dead_loads": [
+      {
+       "description": "dead load",
+       "value": 65,
+       "unit": "psf"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 50,
+      "unit": "psf"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B29",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Mezzanine beam, simple span 22 ft, beams every 9"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 22,
+      "unit": "ft"
+     },
+     "spacing": {
+      "value": 96,
+      "unit": "in"
+     },
+     "dead_loads": [
+      {
+       "description": "DL",
+       "value": 60,
+       "unit": "psf"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 125,
+      "unit": "psf"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": [
+      "Fy_MPa = 350 (no steel grade is given)"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "read B30",
+  "note": "a request of T1 read into the form of Session 3 (its truth)",
+  "match": [
+   "Fill the form from the request",
+   "Job 5120: steel beam, 20 ft simple span. Dead 0."
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "value": 20,
+      "unit": "ft"
+     },
+     "spacing": null,
+     "dead_loads": [
+      {
+       "description": "dead",
+       "value": 0.9,
+       "unit": "kip/ft"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": {
+      "value": 1.1,
+      "unit": "kip/ft"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": [
+      "Fy_MPa = 350 (no steel grade is given)"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "6.2-5 note with slots",
+  "note": "the four worded parts of a note, values as slot names",
+  "match": [
+   "four parts of a calculation note"
+  ],
+  "replies": [
+   {
+    "json": {
+     "given": "(stand-in) Simply supported floor beam, span {span_m} m, factored load {w_factored_kN_m} kN/m, live load {w_live_kN_m} kN/m, steel with a yield strength of {Fy_MPa} MPa, live-load deflection limit span/{deflection_ratio}.",
+     "method": "The lightest W shape of the course table that passes the moment, shear, and live-load deflection checks was selected by code.",
+     "adequacy": "{section} ({mass_kg_m} kg/m) {verdict}; the {governing} check governs.",
+     "limits": "The checks are those of a teaching function: simply supported, uniform load, laterally supported compression flange."
+    }
+   }
+  ]
+ },
+ {
+  "slot": "6.2-8 French",
+  "note": "a free note in French for example E1",
+  "match": [
+   "Use only these results",
+   "in French"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) La poutre W410x46 a une portée de 8 m et reprend une charge pondérée de 30.0 kN/m. Le moment pondéré est de 240.0 kN m pour une résistance de 278.7 kN m. La flèche sous surcharge est de 20.5 mm pour une limite de 22.2 mm (portée/360); la flèche gouverne."
+   }
+  ]
+ },
+ {
+  "slot": "6.2-8 client",
+  "note": "a free three-sentence summary for a client, example E1",
+  "match": [
+   "Use only these results",
+   "the client"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) We selected a W410x46 steel beam for the 8 m span. Its bending demand is 240.0 against a capacity of 278.7 kN m. Under everyday use it deflects 20.5 mm, within the 22.2 mm allowed."
+   }
+  ]
+ },
+ {
+  "slot": "6.2-6 free note",
+  "note": "a free note for a checking engineer, example E1",
+  "match": [
+   "Use only these results"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) W410x46, span 8 m, factored load 30.0 kN/m, live load 12.0 kN/m. Mf = 240.0 kN m against Mr = 278.7 kN m (ratio 0.86). Vf = 120.0 kN against Vr = 586.5 kN. Live-load deflection 20.5 mm against 22.2 mm (span/360); the deflection check governs. The section passes the teaching checks."
+   }
+  ]
+ },
+ {
+  "slot": "6.1-7 review given",
+  "note": "one review question about a note: the quoted sentence and a verdict",
+  "match": [
+   "Requirement:",
+   "The Given part states"
+  ],
+  "replies": [
+   {
+    "json": {
+     "sentence": "(stand-in) Simply supported floor beam, span 8 m, factored load 30.0 kN/m, live load 12.0 kN/m, steel with a yield strength of 350 MPa, live-load deflection limit span/360.",
+     "verdict": "met"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "6.1-7 review governing",
+  "note": "one review question about a note (also asked three times for the vote)",
+  "match": [
+   "Requirement:",
+   "governing check is named"
+  ],
+  "replies": [
+   {
+    "json": {
+     "sentence": "W410x46 (46.1 kg/m) passes the teaching checks; the deflection check governs.",
+     "verdict": "met"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "6.1-7 review scope",
+  "note": "one review question about a note",
+  "match": [
+   "Requirement:",
+   "beyond the scope"
+  ],
+  "replies": [
+   {
+    "json": {
+     "sentence": "The checks are those of a teaching function: simply supported, uniform load, laterally supported compression flange.",
+     "verdict": "met"
+    }
+   }
+  ]
+ }
+]

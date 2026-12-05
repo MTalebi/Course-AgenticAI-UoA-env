@@ -1,0 +1,1804 @@
+{
+  "id": "T1",
+  "description": "30 short requests for a simply supported steel floor beam (example E1), in the wording of emails and site notes: 10 development, 20 test. truth.stated holds the values as written, with their units; truth.si the same values converted by code; truth.line_loads the SI line loads (cekit.steel.line_loads); truth.section the lightest passing W shape (cekit.steel.select_beam), or null when a value is missing. truth.missing lists what the text leaves out and the program has to ask for (span, spacing, dead_load, live_load); truth.assumptions lists the two conventions of Session 3 where they were applied (350 MPa when no grade is given; span/360 for 'the usual limit'); truth.not_inputs lists the numbers in the text that are not inputs. Teaching data: not for design.",
+  "generated_by": "Course_Materials/tools/make_testsets.py",
+  "tag_counts": {
+    "area_loads_and_spacing": 14,
+    "line_loads_directly": 8,
+    "us_units": 5,
+    "missing_value": 4,
+    "extra_numbers": 5,
+    "two_dead_loads": 3
+  },
+  "tag_note": "area_loads_and_spacing, line_loads_directly, and us_units do not overlap. Three cases carry none of the three: their loads are incomplete. 14 + 8 + 5 + 3 = 30.",
+  "development": [
+    {
+      "id": "B01",
+      "tags": [
+        "area_loads_and_spacing",
+        "extra_numbers"
+      ],
+      "text": "Hi, we need the floor beams sized for the new storage mezzanine. They span 8 m, simply supported, at 2.5 m spacing. Dead load is 3.6 kPa plus the beam itself, say 0.6 kN/m. Live load 4.8 kPa. Usual L/360. Job 2217, needed by Friday the 14th.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 8,
+            "unit": "m"
+          },
+          "spacing": {
+            "value": 2.5,
+            "unit": "m"
+          },
+          "dead_loads": [
+            {
+              "description": "floor dead load",
+              "value": 3.6,
+              "unit": "kPa"
+            }
+          ],
+          "beam_self_weight": {
+            "value": 0.6,
+            "unit": "kN/m"
+          },
+          "live_load": {
+            "value": 4.8,
+            "unit": "kPa"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": null
+        },
+        "si": {
+          "span_m": 8.0,
+          "spacing_m": 2.5,
+          "dead_load_kPa": 3.6,
+          "beam_self_weight_kN_per_m": 0.6,
+          "live_load_kPa": 4.8,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [
+          "Fy_MPa = 350 (no steel grade is given)"
+        ],
+        "not_inputs": [
+          2217,
+          14
+        ],
+        "line_loads": {
+          "w_dead_kN_m": 9.6,
+          "w_live_kN_m": 12.0,
+          "w_factored_kN_m": 30.0
+        },
+        "line_loads_from": "line_loads(dead_kPa, live_kPa, spacing_m, self_weight_kN_m)",
+        "section": "W410x46",
+        "mass_kg_m": 46.1
+      }
+    },
+    {
+      "id": "B02",
+      "tags": [
+        "area_loads_and_spacing"
+      ],
+      "text": "Please size the typical floor beam for the second-floor offices at the Larch Street building. Simple span of 7.5 m between girders, beams at 3 m on center. Dead load 3.2 kPa including the deck and topping, live load 2.4 kPa. Steel is 350 MPa. Keep the live load deflection to span/360.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 7.5,
+            "unit": "m"
+          },
+          "spacing": {
+            "value": 3,
+            "unit": "m"
+          },
+          "dead_loads": [
+            {
+              "description": "deck and topping",
+              "value": 3.2,
+              "unit": "kPa"
+            }
+          ],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 2.4,
+            "unit": "kPa"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 7.5,
+          "spacing_m": 3.0,
+          "dead_load_kPa": 3.2,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": 2.4,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": 9.6,
+          "w_live_kN_m": 7.2,
+          "w_factored_kN_m": 22.8
+        },
+        "line_loads_from": "line_loads(dead_kPa, live_kPa, spacing_m, self_weight_kN_m)",
+        "section": "W360x33",
+        "mass_kg_m": 32.7
+      }
+    },
+    {
+      "id": "B03",
+      "tags": [
+        "area_loads_and_spacing",
+        "two_dead_loads"
+      ],
+      "text": "Floor beams for the archive room, simply supported, 6 m span, 2.4 m apart. Dead: 3.0 kPa for the slab and 0.6 kPa for finishes. Live: 4.8 kPa. Deflection limit L/360 under live load. Fy = 350 MPa.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 6,
+            "unit": "m"
+          },
+          "spacing": {
+            "value": 2.4,
+            "unit": "m"
+          },
+          "dead_loads": [
+            {
+              "description": "slab",
+              "value": 3.0,
+              "unit": "kPa"
+            },
+            {
+              "description": "finishes",
+              "value": 0.6,
+              "unit": "kPa"
+            }
+          ],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 4.8,
+            "unit": "kPa"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 6.0,
+          "spacing_m": 2.4,
+          "dead_load_kPa": 3.6,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": 4.8,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": 8.64,
+          "w_live_kN_m": 11.52,
+          "w_factored_kN_m": 28.08
+        },
+        "line_loads_from": "line_loads(dead_kPa, live_kPa, spacing_m, self_weight_kN_m)",
+        "section": "W360x33",
+        "mass_kg_m": 32.7
+      }
+    },
+    {
+      "id": "B04",
+      "tags": [
+        "area_loads_and_spacing"
+      ],
+      "text": "Site note, mezz. level: bm span 9.0 m pin-pin, bms @ 2.0 m c/c. DL 2.8 kPa + bm s.w. 0.5 kN/m. LL 4.8 kPa. Usual defl. limit. 350W steel.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 9.0,
+            "unit": "m"
+          },
+          "spacing": {
+            "value": 2.0,
+            "unit": "m"
+          },
+          "dead_loads": [
+            {
+              "description": "DL",
+              "value": 2.8,
+              "unit": "kPa"
+            }
+          ],
+          "beam_self_weight": {
+            "value": 0.5,
+            "unit": "kN/m"
+          },
+          "live_load": {
+            "value": 4.8,
+            "unit": "kPa"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": null,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 9.0,
+          "spacing_m": 2.0,
+          "dead_load_kPa": 2.8,
+          "beam_self_weight_kN_per_m": 0.5,
+          "live_load_kPa": 4.8,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [
+          "deflection_ratio = 360 (the usual limit)"
+        ],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": 6.1,
+          "w_live_kN_m": 9.6,
+          "w_factored_kN_m": 22.025
+        },
+        "line_loads_from": "line_loads(dead_kPa, live_kPa, spacing_m, self_weight_kN_m)",
+        "section": "W460x52",
+        "mass_kg_m": 52.1
+      }
+    },
+    {
+      "id": "B05",
+      "tags": [
+        "area_loads_and_spacing",
+        "extra_numbers"
+      ],
+      "text": "Re: PO 48817. As discussed on the 3rd, the plant platform beams span 6.5 m (simple supports at both ends) and sit 1.8 m apart. Dead load 2.5 kPa, live load 3.6 kPa, L/300 on live load. Please call ext. 4402 if anything is unclear.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 6.5,
+            "unit": "m"
+          },
+          "spacing": {
+            "value": 1.8,
+            "unit": "m"
+          },
+          "dead_loads": [
+            {
+              "description": "dead load",
+              "value": 2.5,
+              "unit": "kPa"
+            }
+          ],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 3.6,
+            "unit": "kPa"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 300,
+          "Fy_MPa": null
+        },
+        "si": {
+          "span_m": 6.5,
+          "spacing_m": 1.8,
+          "dead_load_kPa": 2.5,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": 3.6,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 300,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [
+          "Fy_MPa = 350 (no steel grade is given)"
+        ],
+        "not_inputs": [
+          48817,
+          3,
+          4402
+        ],
+        "line_loads": {
+          "w_dead_kN_m": 4.5,
+          "w_live_kN_m": 6.48,
+          "w_factored_kN_m": 15.345
+        },
+        "line_loads_from": "line_loads(dead_kPa, live_kPa, spacing_m, self_weight_kN_m)",
+        "section": "W250x33",
+        "mass_kg_m": 32.7
+      }
+    },
+    {
+      "id": "B06",
+      "tags": [
+        "line_loads_directly"
+      ],
+      "text": "Need a W shape for a simply supported beam, 8 m span. Factored load 30 kN/m, live load 12 kN/m (unfactored). L/360 on live. Grade 350.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 8,
+            "unit": "m"
+          },
+          "spacing": null,
+          "dead_loads": [],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 12,
+            "unit": "kN/m"
+          },
+          "factored_load": {
+            "value": 30,
+            "unit": "kN/m"
+          },
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 8.0,
+          "spacing_m": null,
+          "dead_load_kPa": null,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": null,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": 12.0,
+          "factored_line_load_kN_per_m": 30.0,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": null,
+          "w_live_kN_m": 12.0,
+          "w_factored_kN_m": 30.0
+        },
+        "line_loads_from": "stated: the factored and the live line load, converted to kN/m",
+        "section": "W410x46",
+        "mass_kg_m": 46.1
+      }
+    },
+    {
+      "id": "B07",
+      "tags": [
+        "line_loads_directly"
+      ],
+      "text": "Floor beam over the loading bay: span 5.5 m, simple supports. It picks up 14 kN/m dead (all in, its own weight included) and 10 kN/m live. Live load deflection not more than span/360. Fy 350 MPa.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 5.5,
+            "unit": "m"
+          },
+          "spacing": null,
+          "dead_loads": [
+            {
+              "description": "dead, all in",
+              "value": 14,
+              "unit": "kN/m"
+            }
+          ],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 10,
+            "unit": "kN/m"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 5.5,
+          "spacing_m": null,
+          "dead_load_kPa": null,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": null,
+          "dead_line_load_kN_per_m": 14.0,
+          "live_line_load_kN_per_m": 10.0,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": 14.0,
+          "w_live_kN_m": 10.0,
+          "w_factored_kN_m": 32.5
+        },
+        "line_loads_from": "line_loads(dead_kN_m, live_kN_m, 1.0): the stated line loads, factored",
+        "section": "W250x33",
+        "mass_kg_m": 32.7
+      }
+    },
+    {
+      "id": "B08",
+      "tags": [
+        "us_units"
+      ],
+      "text": "Beam for the storage mezzanine extension, simply supported. Span 24 ft, beams at 8 ft on center. Dead load 70 psf, live load 100 psf. L/360 live load deflection. 350 MPa steel.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 24,
+            "unit": "ft"
+          },
+          "spacing": {
+            "value": 8,
+            "unit": "ft"
+          },
+          "dead_loads": [
+            {
+              "description": "dead load",
+              "value": 70,
+              "unit": "psf"
+            }
+          ],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 100,
+            "unit": "psf"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 7.3152,
+          "spacing_m": 2.4384,
+          "dead_load_kPa": 3.3516,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": 4.788,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": 8.1726,
+          "w_live_kN_m": 11.6751,
+          "w_factored_kN_m": 27.7284
+        },
+        "line_loads_from": "line_loads(dead_kPa, live_kPa, spacing_m, self_weight_kN_m)",
+        "section": "W360x45",
+        "mass_kg_m": 44.6
+      }
+    },
+    {
+      "id": "B09",
+      "tags": [
+        "missing_value"
+      ],
+      "text": "Can you size the floor beams for the new platform? 7 m span, simply supported, 2.2 m spacing. Dead load is 3.0 kPa. The client has not told us what goes on it yet. L/360.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 7,
+            "unit": "m"
+          },
+          "spacing": {
+            "value": 2.2,
+            "unit": "m"
+          },
+          "dead_loads": [
+            {
+              "description": "dead load",
+              "value": 3.0,
+              "unit": "kPa"
+            }
+          ],
+          "beam_self_weight": null,
+          "live_load": null,
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": null
+        },
+        "si": {
+          "span_m": 7.0,
+          "spacing_m": 2.2,
+          "dead_load_kPa": 3.0,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": null,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [
+          "live_load"
+        ],
+        "assumptions": [
+          "Fy_MPa = 350 (no steel grade is given)"
+        ],
+        "not_inputs": [],
+        "line_loads": null,
+        "line_loads_from": null,
+        "section": null,
+        "mass_kg_m": null
+      }
+    },
+    {
+      "id": "B10",
+      "tags": [
+        "area_loads_and_spacing",
+        "missing_value"
+      ],
+      "text": "Typical infill beam for the upper corridor: beams at 2.0 m centers, simply supported on the girders. Dead load 3.4 kPa, live load 4.8 kPa, L/360. Length to follow once the grid is fixed.",
+      "truth": {
+        "stated": {
+          "span": null,
+          "spacing": {
+            "value": 2.0,
+            "unit": "m"
+          },
+          "dead_loads": [
+            {
+              "description": "dead load",
+              "value": 3.4,
+              "unit": "kPa"
+            }
+          ],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 4.8,
+            "unit": "kPa"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": null
+        },
+        "si": {
+          "span_m": null,
+          "spacing_m": 2.0,
+          "dead_load_kPa": 3.4,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": 4.8,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [
+          "span"
+        ],
+        "assumptions": [
+          "Fy_MPa = 350 (no steel grade is given)"
+        ],
+        "not_inputs": [],
+        "line_loads": null,
+        "line_loads_from": null,
+        "section": null,
+        "mass_kg_m": null
+      }
+    }
+  ],
+  "test": [
+    {
+      "id": "B11",
+      "tags": [
+        "missing_value"
+      ],
+      "text": "Hello Dara, could you run the numbers for the classroom wing floor beams? Each is simply supported with a 7.2 m span. Dead load 3.5 kPa, live load 2.4 kPa. Fy 350 MPa, live load deflection limit span/360. I do not have the framing plan yet, so I cannot tell you how far apart they are. Thanks, Ivo",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 7.2,
+            "unit": "m"
+          },
+          "spacing": null,
+          "dead_loads": [
+            {
+              "description": "dead load",
+              "value": 3.5,
+              "unit": "kPa"
+            }
+          ],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 2.4,
+            "unit": "kPa"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 7.2,
+          "spacing_m": null,
+          "dead_load_kPa": 3.5,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": 2.4,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [
+          "spacing"
+        ],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": null,
+        "line_loads_from": null,
+        "section": null,
+        "mass_kg_m": null
+      }
+    },
+    {
+      "id": "B12",
+      "tags": [
+        "area_loads_and_spacing"
+      ],
+      "text": "Mezzanine beams, heavy storage. Span: 8 m. Spacing: 2.5 m. Dead: 3.6 kPa on the deck, plus 0.6 kN/m for the beam. Live: 7.2 kPa. Simply supported. Deflection: L/360 live. 350 MPa.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 8,
+            "unit": "m"
+          },
+          "spacing": {
+            "value": 2.5,
+            "unit": "m"
+          },
+          "dead_loads": [
+            {
+              "description": "deck",
+              "value": 3.6,
+              "unit": "kPa"
+            }
+          ],
+          "beam_self_weight": {
+            "value": 0.6,
+            "unit": "kN/m"
+          },
+          "live_load": {
+            "value": 7.2,
+            "unit": "kPa"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 8.0,
+          "spacing_m": 2.5,
+          "dead_load_kPa": 3.6,
+          "beam_self_weight_kN_per_m": 0.6,
+          "live_load_kPa": 7.2,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": 9.6,
+          "w_live_kN_m": 18.0,
+          "w_factored_kN_m": 39.0
+        },
+        "line_loads_from": "line_loads(dead_kPa, live_kPa, spacing_m, self_weight_kN_m)",
+        "section": "W460x60",
+        "mass_kg_m": 59.5
+      }
+    },
+    {
+      "id": "B13",
+      "tags": [
+        "area_loads_and_spacing",
+        "extra_numbers"
+      ],
+      "text": "Quick one before I leave. Same mezzanine framing as last time but 9 m beams now, simple span, still at 2.5 m. Dead load 3.6 kPa plus 0.6 kN/m self weight, live load is the usual 4.8 kPa. L/360. Job 2231, drawing S-204 rev 3.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 9,
+            "unit": "m"
+          },
+          "spacing": {
+            "value": 2.5,
+            "unit": "m"
+          },
+          "dead_loads": [
+            {
+              "description": "dead load",
+              "value": 3.6,
+              "unit": "kPa"
+            }
+          ],
+          "beam_self_weight": {
+            "value": 0.6,
+            "unit": "kN/m"
+          },
+          "live_load": {
+            "value": 4.8,
+            "unit": "kPa"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": null
+        },
+        "si": {
+          "span_m": 9.0,
+          "spacing_m": 2.5,
+          "dead_load_kPa": 3.6,
+          "beam_self_weight_kN_per_m": 0.6,
+          "live_load_kPa": 4.8,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [
+          "Fy_MPa = 350 (no steel grade is given)"
+        ],
+        "not_inputs": [
+          2231,
+          204,
+          3
+        ],
+        "line_loads": {
+          "w_dead_kN_m": 9.6,
+          "w_live_kN_m": 12.0,
+          "w_factored_kN_m": 30.0
+        },
+        "line_loads_from": "line_loads(dead_kPa, live_kPa, spacing_m, self_weight_kN_m)",
+        "section": "W460x52",
+        "mass_kg_m": 52.1
+      }
+    },
+    {
+      "id": "B14",
+      "tags": [
+        "area_loads_and_spacing",
+        "two_dead_loads"
+      ],
+      "text": "For the records room floor: simply supported steel beams spanning 6.8 m at 2.2 m centers. The dead load is in two parts, 2.9 kPa for the concrete on deck and 0.75 kPa for ceiling and services. Live load 4.8 kPa. Deflection under live load limited to span/360. Use 350 MPa.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 6.8,
+            "unit": "m"
+          },
+          "spacing": {
+            "value": 2.2,
+            "unit": "m"
+          },
+          "dead_loads": [
+            {
+              "description": "concrete on deck",
+              "value": 2.9,
+              "unit": "kPa"
+            },
+            {
+              "description": "ceiling and services",
+              "value": 0.75,
+              "unit": "kPa"
+            }
+          ],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 4.8,
+            "unit": "kPa"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 6.8,
+          "spacing_m": 2.2,
+          "dead_load_kPa": 3.65,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": 4.8,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": 8.03,
+          "w_live_kN_m": 10.56,
+          "w_factored_kN_m": 25.8775
+        },
+        "line_loads_from": "line_loads(dead_kPa, live_kPa, spacing_m, self_weight_kN_m)",
+        "section": "W360x33",
+        "mass_kg_m": 32.7
+      }
+    },
+    {
+      "id": "B15",
+      "tags": [
+        "area_loads_and_spacing",
+        "two_dead_loads"
+      ],
+      "text": "Office floor, upper level. Beams span 8.4 m between girders (pinned ends), 3.0 m o.c. Slab and deck 2.6 kPa. Partitions and ceiling 1.3 kPa. Beam self weight 0.5 kN/m. Live load 2.4 kPa. L/360.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 8.4,
+            "unit": "m"
+          },
+          "spacing": {
+            "value": 3.0,
+            "unit": "m"
+          },
+          "dead_loads": [
+            {
+              "description": "slab and deck",
+              "value": 2.6,
+              "unit": "kPa"
+            },
+            {
+              "description": "partitions and ceiling",
+              "value": 1.3,
+              "unit": "kPa"
+            }
+          ],
+          "beam_self_weight": {
+            "value": 0.5,
+            "unit": "kN/m"
+          },
+          "live_load": {
+            "value": 2.4,
+            "unit": "kPa"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": null
+        },
+        "si": {
+          "span_m": 8.4,
+          "spacing_m": 3.0,
+          "dead_load_kPa": 3.9,
+          "beam_self_weight_kN_per_m": 0.5,
+          "live_load_kPa": 2.4,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [
+          "Fy_MPa = 350 (no steel grade is given)"
+        ],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": 12.2,
+          "w_live_kN_m": 7.2,
+          "w_factored_kN_m": 26.05
+        },
+        "line_loads_from": "line_loads(dead_kPa, live_kPa, spacing_m, self_weight_kN_m)",
+        "section": "W360x45",
+        "mass_kg_m": 44.6
+      }
+    },
+    {
+      "id": "B16",
+      "tags": [
+        "area_loads_and_spacing"
+      ],
+      "text": "Per the owner's criteria the storage mezzanine beams have to meet span/450 under live load. Span is 8 m, simply supported, spacing 2.5 m, dead 3.6 kPa plus 0.6 kN/m for the beam, live 4.8 kPa. 350 MPa steel.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 8,
+            "unit": "m"
+          },
+          "spacing": {
+            "value": 2.5,
+            "unit": "m"
+          },
+          "dead_loads": [
+            {
+              "description": "dead",
+              "value": 3.6,
+              "unit": "kPa"
+            }
+          ],
+          "beam_self_weight": {
+            "value": 0.6,
+            "unit": "kN/m"
+          },
+          "live_load": {
+            "value": 4.8,
+            "unit": "kPa"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 450,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 8.0,
+          "spacing_m": 2.5,
+          "dead_load_kPa": 3.6,
+          "beam_self_weight_kN_per_m": 0.6,
+          "live_load_kPa": 4.8,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 450,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": 9.6,
+          "w_live_kN_m": 12.0,
+          "w_factored_kN_m": 30.0
+        },
+        "line_loads_from": "line_loads(dead_kPa, live_kPa, spacing_m, self_weight_kN_m)",
+        "section": "W460x52",
+        "mass_kg_m": 52.1
+      }
+    },
+    {
+      "id": "B17",
+      "tags": [
+        "area_loads_and_spacing",
+        "extra_numbers"
+      ],
+      "text": "From: site office. Gridlines C to D, bay 7. Floor beams span 6 m simply supported, spaced at 1.5 m. DL 4.2 kPa, LL 4.8 kPa. Limit L/360. Steel 350 MPa. Needed for the pour on the 22nd; ref. RFI 318.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 6,
+            "unit": "m"
+          },
+          "spacing": {
+            "value": 1.5,
+            "unit": "m"
+          },
+          "dead_loads": [
+            {
+              "description": "DL",
+              "value": 4.2,
+              "unit": "kPa"
+            }
+          ],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 4.8,
+            "unit": "kPa"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 6.0,
+          "spacing_m": 1.5,
+          "dead_load_kPa": 4.2,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": 4.8,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [],
+        "not_inputs": [
+          7,
+          22,
+          318
+        ],
+        "line_loads": {
+          "w_dead_kN_m": 6.3,
+          "w_live_kN_m": 7.2,
+          "w_factored_kN_m": 18.675
+        },
+        "line_loads_from": "line_loads(dead_kPa, live_kPa, spacing_m, self_weight_kN_m)",
+        "section": "W250x33",
+        "mass_kg_m": 32.7
+      }
+    },
+    {
+      "id": "B18",
+      "tags": [
+        "area_loads_and_spacing"
+      ],
+      "text": "Beam for the plant room floor: simply supported, span 6400 mm, beam spacing 2000 mm. Dead load 3.1 kPa. Live load 3.6 kPa (mechanical room). Live load deflection limit span/240. Fy 350.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 6400,
+            "unit": "mm"
+          },
+          "spacing": {
+            "value": 2000,
+            "unit": "mm"
+          },
+          "dead_loads": [
+            {
+              "description": "dead load",
+              "value": 3.1,
+              "unit": "kPa"
+            }
+          ],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 3.6,
+            "unit": "kPa"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 240,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 6.4,
+          "spacing_m": 2.0,
+          "dead_load_kPa": 3.1,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": 3.6,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 240,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": 6.2,
+          "w_live_kN_m": 7.2,
+          "w_factored_kN_m": 18.55
+        },
+        "line_loads_from": "line_loads(dead_kPa, live_kPa, spacing_m, self_weight_kN_m)",
+        "section": "W250x33",
+        "mass_kg_m": 32.7
+      }
+    },
+    {
+      "id": "B19",
+      "tags": [
+        "area_loads_and_spacing"
+      ],
+      "text": "Change of use: the mezzanine will be offices, not storage. 8 m beams at 2.5 m, simple supports. Dead load 3.6 kPa + 0.6 kN/m beam weight, live load 2.4 kPa, L/360, 350 MPa. What is the lightest beam now?",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 8,
+            "unit": "m"
+          },
+          "spacing": {
+            "value": 2.5,
+            "unit": "m"
+          },
+          "dead_loads": [
+            {
+              "description": "dead load",
+              "value": 3.6,
+              "unit": "kPa"
+            }
+          ],
+          "beam_self_weight": {
+            "value": 0.6,
+            "unit": "kN/m"
+          },
+          "live_load": {
+            "value": 2.4,
+            "unit": "kPa"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 8.0,
+          "spacing_m": 2.5,
+          "dead_load_kPa": 3.6,
+          "beam_self_weight_kN_per_m": 0.6,
+          "live_load_kPa": 2.4,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": 9.6,
+          "w_live_kN_m": 6.0,
+          "w_factored_kN_m": 21.0
+        },
+        "line_loads_from": "line_loads(dead_kPa, live_kPa, spacing_m, self_weight_kN_m)",
+        "section": "W360x33",
+        "mass_kg_m": 32.7
+      }
+    },
+    {
+      "id": "B20",
+      "tags": [
+        "missing_value"
+      ],
+      "text": "The beams for the retail floor are pinned at both ends and are 7 m long. They are at 2.8 m centers. Live load 4.8 kPa. The slab build-up is not decided, so there is no dead load yet. Deflection limit under live load: span/360. Yield strength 350 MPa.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 7,
+            "unit": "m"
+          },
+          "spacing": {
+            "value": 2.8,
+            "unit": "m"
+          },
+          "dead_loads": [],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 4.8,
+            "unit": "kPa"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 7.0,
+          "spacing_m": 2.8,
+          "dead_load_kPa": null,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": 4.8,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [
+          "dead_load"
+        ],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": null,
+        "line_loads_from": null,
+        "section": null,
+        "mass_kg_m": null
+      }
+    },
+    {
+      "id": "B21",
+      "tags": [
+        "line_loads_directly"
+      ],
+      "text": "Loads carried over from the old calc: wf = 39 kN/m, w live = 18 kN/m, on a simply supported 8 m span. L/360. Fy 350 MPa. Lightest W please.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 8,
+            "unit": "m"
+          },
+          "spacing": null,
+          "dead_loads": [],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 18,
+            "unit": "kN/m"
+          },
+          "factored_load": {
+            "value": 39,
+            "unit": "kN/m"
+          },
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 8.0,
+          "spacing_m": null,
+          "dead_load_kPa": null,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": null,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": 18.0,
+          "factored_line_load_kN_per_m": 39.0,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": null,
+          "w_live_kN_m": 18.0,
+          "w_factored_kN_m": 39.0
+        },
+        "line_loads_from": "stated: the factored and the live line load, converted to kN/m",
+        "section": "W460x60",
+        "mass_kg_m": 59.5
+      }
+    },
+    {
+      "id": "B22",
+      "tags": [
+        "line_loads_directly"
+      ],
+      "text": "Simply supported beam, 6 m span, carries a masonry wall and a floor: dead 16 kN/m, live 9 kN/m. Deflection limit L/360 under live load. 350 MPa.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 6,
+            "unit": "m"
+          },
+          "spacing": null,
+          "dead_loads": [
+            {
+              "description": "wall and floor, dead",
+              "value": 16,
+              "unit": "kN/m"
+            }
+          ],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 9,
+            "unit": "kN/m"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 6.0,
+          "spacing_m": null,
+          "dead_load_kPa": null,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": null,
+          "dead_line_load_kN_per_m": 16.0,
+          "live_line_load_kN_per_m": 9.0,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": 16.0,
+          "w_live_kN_m": 9.0,
+          "w_factored_kN_m": 33.5
+        },
+        "line_loads_from": "line_loads(dead_kN_m, live_kN_m, 1.0): the stated line loads, factored",
+        "section": "W360x33",
+        "mass_kg_m": 32.7
+      }
+    },
+    {
+      "id": "B23",
+      "tags": [
+        "line_loads_directly"
+      ],
+      "text": "Platform edge beam, span 4.5 m, simple supports. Factored line load 22 kN/m, of which the unfactored live part is 8 kN/m. Limit span/300 live. Fy = 350.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 4.5,
+            "unit": "m"
+          },
+          "spacing": null,
+          "dead_loads": [],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 8,
+            "unit": "kN/m"
+          },
+          "factored_load": {
+            "value": 22,
+            "unit": "kN/m"
+          },
+          "support": "simply_supported",
+          "deflection_ratio": 300,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 4.5,
+          "spacing_m": null,
+          "dead_load_kPa": null,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": null,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": 8.0,
+          "factored_line_load_kN_per_m": 22.0,
+          "support": "simply_supported",
+          "deflection_ratio": 300,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": null,
+          "w_live_kN_m": 8.0,
+          "w_factored_kN_m": 22.0
+        },
+        "line_loads_from": "stated: the factored and the live line load, converted to kN/m",
+        "section": "W250x33",
+        "mass_kg_m": 32.7
+      }
+    },
+    {
+      "id": "B24",
+      "tags": [
+        "line_loads_directly"
+      ],
+      "text": "Hi, beam under the mezzanine stair landing. Span 5 m, pin-ended. Dead 7.5 kN/m, live 12 kN/m. Usual deflection limit. Thanks.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 5,
+            "unit": "m"
+          },
+          "spacing": null,
+          "dead_loads": [
+            {
+              "description": "dead",
+              "value": 7.5,
+              "unit": "kN/m"
+            }
+          ],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 12,
+            "unit": "kN/m"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": null,
+          "Fy_MPa": null
+        },
+        "si": {
+          "span_m": 5.0,
+          "spacing_m": null,
+          "dead_load_kPa": null,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": null,
+          "dead_line_load_kN_per_m": 7.5,
+          "live_line_load_kN_per_m": 12.0,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [
+          "Fy_MPa = 350 (no steel grade is given)",
+          "deflection_ratio = 360 (the usual limit)"
+        ],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": 7.5,
+          "w_live_kN_m": 12.0,
+          "w_factored_kN_m": 27.375
+        },
+        "line_loads_from": "line_loads(dead_kN_m, live_kN_m, 1.0): the stated line loads, factored",
+        "section": "W250x33",
+        "mass_kg_m": 32.7
+      }
+    },
+    {
+      "id": "B25",
+      "tags": [
+        "line_loads_directly"
+      ],
+      "text": "8.5 m simply supported, 26 kN/m factored, 10 kN/m live, L/360, 350 MPa.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 8.5,
+            "unit": "m"
+          },
+          "spacing": null,
+          "dead_loads": [],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 10,
+            "unit": "kN/m"
+          },
+          "factored_load": {
+            "value": 26,
+            "unit": "kN/m"
+          },
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 8.5,
+          "spacing_m": null,
+          "dead_load_kPa": null,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": null,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": 10.0,
+          "factored_line_load_kN_per_m": 26.0,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": null,
+          "w_live_kN_m": 10.0,
+          "w_factored_kN_m": 26.0
+        },
+        "line_loads_from": "stated: the factored and the live line load, converted to kN/m",
+        "section": "W410x46",
+        "mass_kg_m": 46.1
+      }
+    },
+    {
+      "id": "B26",
+      "tags": [
+        "line_loads_directly"
+      ],
+      "text": "Beam on the east grid line, simple span 7 m. Line loads from the takedown: dead 11.5 kN/m, live 13.5 kN/m. Live load deflection limit span/360. Steel yield 350 MPa.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 7,
+            "unit": "m"
+          },
+          "spacing": null,
+          "dead_loads": [
+            {
+              "description": "dead from the takedown",
+              "value": 11.5,
+              "unit": "kN/m"
+            }
+          ],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 13.5,
+            "unit": "kN/m"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 7.0,
+          "spacing_m": null,
+          "dead_load_kPa": null,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": null,
+          "dead_line_load_kN_per_m": 11.5,
+          "live_line_load_kN_per_m": 13.5,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": 11.5,
+          "w_live_kN_m": 13.5,
+          "w_factored_kN_m": 34.625
+        },
+        "line_loads_from": "line_loads(dead_kN_m, live_kN_m, 1.0): the stated line loads, factored",
+        "section": "W360x45",
+        "mass_kg_m": 44.6
+      }
+    },
+    {
+      "id": "B27",
+      "tags": [
+        "us_units"
+      ],
+      "text": "26 ft span, simply supported, 2.0 kip/ft factored, 0.8 kip/ft live. L/360, 350 MPa steel.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 26,
+            "unit": "ft"
+          },
+          "spacing": null,
+          "dead_loads": [],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 0.8,
+            "unit": "kip/ft"
+          },
+          "factored_load": {
+            "value": 2.0,
+            "unit": "kip/ft"
+          },
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 7.9248,
+          "spacing_m": null,
+          "dead_load_kPa": null,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": null,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": 11.6751,
+          "factored_line_load_kN_per_m": 29.1878,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": null,
+          "w_live_kN_m": 11.6751,
+          "w_factored_kN_m": 29.1878
+        },
+        "line_loads_from": "stated: the factored and the live line load, converted to kN/m",
+        "section": "W410x46",
+        "mass_kg_m": 46.1
+      }
+    },
+    {
+      "id": "B28",
+      "tags": [
+        "us_units"
+      ],
+      "text": "The supplier's drawing is in US units: beams span 30 ft, spaced 10 ft apart, simply supported. Dead load 65 psf, live load 50 psf. Live load deflection limit L/360. Fy 350 MPa.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 30,
+            "unit": "ft"
+          },
+          "spacing": {
+            "value": 10,
+            "unit": "ft"
+          },
+          "dead_loads": [
+            {
+              "description": "dead load",
+              "value": 65,
+              "unit": "psf"
+            }
+          ],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 50,
+            "unit": "psf"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "si": {
+          "span_m": 9.144,
+          "spacing_m": 3.048,
+          "dead_load_kPa": 3.1122,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": 2.394,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": 9.486,
+          "w_live_kN_m": 7.297,
+          "w_factored_kN_m": 22.803
+        },
+        "line_loads_from": "line_loads(dead_kPa, live_kPa, spacing_m, self_weight_kN_m)",
+        "section": "W410x46",
+        "mass_kg_m": 46.1
+      }
+    },
+    {
+      "id": "B29",
+      "tags": [
+        "us_units"
+      ],
+      "text": "Mezzanine beam, simple span 22 ft, beams every 96 in. DL 60 psf, LL 125 psf. L/360 live load.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 22,
+            "unit": "ft"
+          },
+          "spacing": {
+            "value": 96,
+            "unit": "in"
+          },
+          "dead_loads": [
+            {
+              "description": "DL",
+              "value": 60,
+              "unit": "psf"
+            }
+          ],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 125,
+            "unit": "psf"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": null
+        },
+        "si": {
+          "span_m": 6.7056,
+          "spacing_m": 2.4384,
+          "dead_load_kPa": 2.8728,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": 5.985,
+          "dead_line_load_kN_per_m": null,
+          "live_line_load_kN_per_m": null,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [
+          "Fy_MPa = 350 (no steel grade is given)"
+        ],
+        "not_inputs": [],
+        "line_loads": {
+          "w_dead_kN_m": 7.0051,
+          "w_live_kN_m": 14.5939,
+          "w_factored_kN_m": 30.6472
+        },
+        "line_loads_from": "line_loads(dead_kPa, live_kPa, spacing_m, self_weight_kN_m)",
+        "section": "W360x45",
+        "mass_kg_m": 44.6
+      }
+    },
+    {
+      "id": "B30",
+      "tags": [
+        "us_units",
+        "extra_numbers"
+      ],
+      "text": "Job 5120: steel beam, 20 ft simple span. Dead 0.9 kip/ft, live 1.1 kip/ft. L/360. Reply to ext. 233 please.",
+      "truth": {
+        "stated": {
+          "span": {
+            "value": 20,
+            "unit": "ft"
+          },
+          "spacing": null,
+          "dead_loads": [
+            {
+              "description": "dead",
+              "value": 0.9,
+              "unit": "kip/ft"
+            }
+          ],
+          "beam_self_weight": null,
+          "live_load": {
+            "value": 1.1,
+            "unit": "kip/ft"
+          },
+          "factored_load": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": null
+        },
+        "si": {
+          "span_m": 6.096,
+          "spacing_m": null,
+          "dead_load_kPa": null,
+          "beam_self_weight_kN_per_m": null,
+          "live_load_kPa": null,
+          "dead_line_load_kN_per_m": 13.1345,
+          "live_line_load_kN_per_m": 16.0533,
+          "factored_line_load_kN_per_m": null,
+          "support": "simply_supported",
+          "deflection_ratio": 360,
+          "Fy_MPa": 350
+        },
+        "missing": [],
+        "assumptions": [
+          "Fy_MPa = 350 (no steel grade is given)"
+        ],
+        "not_inputs": [
+          5120,
+          233
+        ],
+        "line_loads": {
+          "w_dead_kN_m": 13.1345,
+          "w_live_kN_m": 16.0533,
+          "w_factored_kN_m": 40.4981
+        },
+        "line_loads_from": "line_loads(dead_kN_m, live_kN_m, 1.0): the stated line loads, factored",
+        "section": "W360x39",
+        "mass_kg_m": 38.7
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="793" height="282" viewBox="0 -30 793 282" role="img"><title>F7.1 The engineer&#x27;s loop: analyze, read the results, decide, change, analyze again</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F2933"/></marker><marker id="arrow_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5F6B76"/></marker><marker id="arrow_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#B3261E"/></marker></defs><rect x="0" y="-30" width="793" height="282" fill="#FFFFFF"/>
+<path d="M 180.0,80.0 L 230.0,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 370.0,80.0 L 409.2,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 579.2,80.0 L 632.8,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="606.0" y="73.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">not yet</text>
+<path d="M 494.2,111.0 L 494.2,168.5" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="562.7" y="141.6" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">good enough</text>
+<path d="M 697.8,49.0 L 697.8,15.0 L 115.0,15.0 L 115.0,49.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="406.4" y="8.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">and analyze again</text>
+<rect x="50.0" y="49.0" width="130" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="173.0" y="61.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="115" y="80.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">analyze</text>
+<text x="115" y="95.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">the model</text>
+<polygon points="230.0,53.0 358.0,53.0 370.0,65.0 370.0,107.0 230.0,107.0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.5"/>
+<path d="M 358.0,53.0 v 12 h 12" fill="none" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="300" y="76.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">results</text>
+<text x="300" y="91.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">sway, forces, ratios</text>
+<rect x="409.24999999999994" y="49.0" width="170" height="62" rx="0" fill="#D9F0E8" stroke="#00795C" stroke-width="2"/>
+<text x="572.25" y="61.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#00795C">Person</text>
+<text x="494.24999999999994" y="80.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">read the results,</text>
+<text x="494.24999999999994" y="95.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">decide what to change</text>
+<rect x="632.75" y="49.0" width="130" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="755.75" y="61.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="697.75" y="80.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">change</text>
+<text x="697.75" y="95.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">the model</text>
+<rect x="409.24999999999994" y="168.5" width="170" height="54" rx="0" fill="#FFFFFF" stroke="#5F6B76" stroke-width="2"/>
+<text x="494.24999999999994" y="192.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">done:</text>
+<text x="494.24999999999994" y="207.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">report the answer</text>
+</svg>

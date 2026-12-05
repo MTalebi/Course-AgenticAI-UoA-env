@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cekit"
+version = "0.1.0"
+description = "Course toolkit for CIV E 789 B3, Civil Engineering Applications of Agentic AI (teaching functions; not for design)"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pydantic>=2", "matplotlib", "pillow", "networkx", "pandas", "google-genai", "scikit-image", "scipy"]
+
+[tool.setuptools.packages.find]
+include = ["cekit*"]
+
+[tool.setuptools.package-data]
+cekit = ["data/**/*", "guide/*.md", "guide/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["error::DeprecationWarning:cekit.*"]

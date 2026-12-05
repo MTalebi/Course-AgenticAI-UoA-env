@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1198" height="421" viewBox="0 -0 1198 421" role="img"><title>F10.3 Plan, then act</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F2933"/></marker><marker id="arrow_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5F6B76"/></marker><marker id="arrow_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#B3261E"/></marker></defs><rect x="0" y="-0" width="1198" height="421" fill="#FFFFFF"/>
+<path d="M 175.0,80.0 L 244.2,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 394.2,80.0 L 460.0,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="427.1" y="73.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">Plan</text>
+<path d="M 630.0,80.0 L 766.0,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="698.0" y="73.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">shown at every step</text>
+<path d="M 846.0,120.0 L 846.0,174.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 921.0,218.0 L 1018.2,218.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="969.6" y="211.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">last step</text>
+<path d="M 846.0,262.0 L 846.0,321.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="854.6" y="290.0" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">no: the failure</text>
+<path d="M 926.0,356.0 L 1018.2,356.0" fill="none" stroke="#B3261E" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#arrow_red)"/>
+<text x="972.1" y="349.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#B3261E" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">third failure</text>
+<path d="M 771.0,218.0 L 577.0,218.0 L 577.0,115.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="674.0" y="211.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">yes: mark it, next step</text>
+<path d="M 766.0,356.0 L 513.0,356.0 L 513.0,115.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="639.5" y="349.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">revised steps replace the open ones</text>
+<polygon points="55.0,53.0 163.0,53.0 175.0,65.0 175.0,107.0 55.0,107.0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.5"/>
+<path d="M 163.0,53.0 v 12 h 12" fill="none" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="115" y="76.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">the task</text>
+<text x="115" y="91.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">str</text>
+<rect x="244.25" y="49.0" width="150" height="62" rx="16" fill="#FCE8CC" stroke="#C8730A" stroke-width="2"/>
+<text x="387.25" y="61.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#C8730A">LLM</text>
+<text x="319.25" y="80.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">write the plan</text>
+<text x="319.25" y="95.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">Plan</text>
+<polygon points="460.0,45.0 618.0,45.0 630.0,57.0 630.0,115.0 460.0,115.0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.5"/>
+<path d="M 618.0,45.0 v 12 h 12" fill="none" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="545.0" y="69.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">checklist held by</text>
+<text x="545.0" y="84.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">the program</text>
+<text x="545.0" y="99.0" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">list[Step] + marks</text>
+<rect x="766.0" y="40.0" width="160" height="80" rx="16" fill="#FCE8CC" stroke="#C8730A" stroke-width="2"/>
+<text x="919.0" y="52.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#C8730A">LLM</text>
+<text x="846.0" y="73.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">one call with the</text>
+<text x="846.0" y="88.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">tools of Session 7</text>
+<text x="846.0" y="103.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">does step k</text>
+<polygon points="846.0,174.0 921.0,218.0 846.0,262.0 771.0,218.0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="854.0" y="173.0" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python decides</text>
+<text x="846.0" y="214.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">step</text>
+<text x="846.0" y="229.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">finished?</text>
+<rect x="1018.25" y="187.0" width="150" height="62" rx="0" fill="#FFFFFF" stroke="#5F6B76" stroke-width="2"/>
+<text x="1093.25" y="214.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">all steps marked:</text>
+<text x="1093.25" y="229.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">report</text>
+<rect x="766.0" y="321.0" width="160" height="70" rx="16" fill="#FCE8CC" stroke="#C8730A" stroke-width="2"/>
+<text x="919.0" y="333.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#C8730A">LLM</text>
+<text x="846.0" y="349.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">revise the plan</text>
+<text x="846.0" y="364.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">from step k</text>
+<text x="846.0" y="379.0" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">Plan</text>
+<rect x="1018.25" y="325.0" width="150" height="62" rx="0" fill="#FADBD8" stroke="#B3261E" stroke-width="2"/>
+<rect x="1022.25" y="329.0" width="142" height="54" fill="none" stroke="#B3261E" stroke-width="1"/>
+<text x="1161.25" y="337.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#B3261E">STOP</text>
+<text x="1093.25" y="356.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">stopped after</text>
+<text x="1093.25" y="371.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">two revisions</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img"><title>F9.3 Eighty calls or one: building a frame one item per call against one call of a coarse tool, with the context that each way sends</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F2933"/></marker></defs><rect width="900" height="400" fill="#FFFFFF"/>
+<text x="20" y="26" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1F2933" text-anchor="start" font-weight="bold">One item per call: 105 tool calls</text>
+<text x="20" y="44" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#5F6B76" text-anchor="start">each call is one more model call, and it is sent everything before it</text>
+<rect x="20" y="58" width="150" height="22" fill="#DCEBF7" stroke="#0072B2" stroke-width="1.2"/>
+<text x="28" y="73" font-family="Consolas, Menlo, monospace" font-size="11" fill="#1F2933" text-anchor="start">create_model</text>
+<rect x="184" y="61" width="6" height="16" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1"/>
+<text x="196.42871715160052" y="73" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5F6B76" text-anchor="start">400</text>
+<rect x="20" y="86" width="150" height="22" fill="#DCEBF7" stroke="#0072B2" stroke-width="1.2"/>
+<text x="28" y="101" font-family="Consolas, Menlo, monospace" font-size="11" fill="#1F2933" text-anchor="start">add_node N00</text>
+<rect x="184" y="89" width="9" height="16" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1"/>
+<text x="198.50527031621897" y="101" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5F6B76" text-anchor="start">742</text>
+<rect x="20" y="114" width="150" height="22" fill="#DCEBF7" stroke="#0072B2" stroke-width="1.2"/>
+<text x="28" y="129" font-family="Consolas, Menlo, monospace" font-size="11" fill="#1F2933" text-anchor="start">add_node N01</text>
+<rect x="184" y="117" width="10" height="16" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1"/>
+<text x="200.4968183805314" y="129" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5F6B76" text-anchor="start">1,070</text>
+<rect x="20" y="142" width="150" height="22" fill="#DCEBF7" stroke="#0072B2" stroke-width="1.2"/>
+<text x="28" y="157" font-family="Consolas, Menlo, monospace" font-size="11" fill="#1F2933" text-anchor="start">add_node N02</text>
+<rect x="184" y="145" width="12" height="16" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1"/>
+<text x="202.48836644484385" y="157" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5F6B76" text-anchor="start">1,398</text>
+<text x="95" y="185" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5F6B76" text-anchor="middle">...</text>
+<rect x="20" y="198" width="150" height="22" fill="#DCEBF7" stroke="#0072B2" stroke-width="1.2"/>
+<text x="28" y="213" font-family="Consolas, Menlo, monospace" font-size="11" fill="#1F2933" text-anchor="start">add_member C01</text>
+<rect x="184" y="201" width="69" height="16" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1"/>
+<text x="259.3628503424491" y="213" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5F6B76" text-anchor="start">10,765</text>
+<text x="95" y="241" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5F6B76" text-anchor="middle">...</text>
+<rect x="20" y="254" width="150" height="22" fill="#DCEBF7" stroke="#0072B2" stroke-width="1.2"/>
+<text x="28" y="269" font-family="Consolas, Menlo, monospace" font-size="11" fill="#1F2933" text-anchor="start">set_support N00</text>
+<rect x="184" y="257" width="187" height="16" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1"/>
+<text x="377.4470782532666" y="269" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5F6B76" text-anchor="start">30,213</text>
+<text x="95" y="297" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5F6B76" text-anchor="middle">...</text>
+<rect x="20" y="310" width="150" height="22" fill="#DCEBF7" stroke="#0072B2" stroke-width="1.2"/>
+<text x="28" y="325" font-family="Consolas, Menlo, monospace" font-size="11" fill="#1F2933" text-anchor="start">add_load B54</text>
+<rect x="184" y="313" width="252" height="16" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1"/>
+<text x="441.9902365570506" y="325" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5F6B76" text-anchor="start">40,843</text>
+<text x="184" y="350" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5F6B76" text-anchor="start" font-style="italic">context sent with this call, characters</text>
+<text x="20" y="378" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933" text-anchor="start" font-weight="bold">Sent in total over 106 model calls: 2,176,609 characters</text>
+<path d="M 530,16 L 530,388" stroke="#5F6B76" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="560" y="26" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1F2933" text-anchor="start" font-weight="bold">One coarse tool: 1 tool call</text>
+<text x="560" y="44" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#5F6B76" text-anchor="start">the model supplies nine values; code builds the frame</text>
+<rect x="560" y="70" width="300" height="62" rx="14" fill="#FCE8CC" stroke="#C8730A" stroke-width="1.8"/>
+<text x="853" y="82" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#C8730A" text-anchor="end" font-weight="bold">LLM</text>
+<text x="710.0" y="101.5" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933" text-anchor="middle">create_frame</text>
+<text x="710.0" y="116.5" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76" text-anchor="middle">bays=5, stories=4, ... (9 values)</text>
+<path d="M 710,132 L 710,168" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="560" y="170" width="300" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="1.8"/>
+<text x="853" y="182" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#0072B2" text-anchor="end" font-weight="bold">Python</text>
+<text x="710.0" y="201.5" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933" text-anchor="middle">make_frame</text>
+<text x="710.0" y="216.5" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76" text-anchor="middle">30 nodes, 44 members, 6 supports</text>
+<path d="M 710,232 L 710,268" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="560" y="270" width="300" height="54" rx="0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.8"/>
+<text x="710.0" y="293.5" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933" text-anchor="middle">read-back</text>
+<text x="710.0" y="308.5" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76" text-anchor="middle">revision 1</text>
+<text x="560" y="378" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933" text-anchor="start" font-weight="bold">Sent in total over 2 model calls: 1,325 characters</text>
+</svg>

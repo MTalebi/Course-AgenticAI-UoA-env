@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="954" height="186" viewBox="0 -0 954 186" role="img"><title>F1.4 The writing loop</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F2933"/></marker><marker id="arrow_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5F6B76"/></marker><marker id="arrow_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#B3261E"/></marker></defs><rect x="0" y="-0" width="954" height="186" fill="#FFFFFF"/>
+<path d="M 195.0,80.0 L 235.0,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 365.0,80.0 L 402.5,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 567.5,80.0 L 604.2,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 754.2,80.0 L 804.2,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 864.2,111.0 L 864.2,151.0 L 115.0,151.0 L 115.0,107.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="489.6" y="167.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">add the token to the text, and repeat until the end token is picked</text>
+<polygon points="35.0,53.0 183.0,53.0 195.0,65.0 195.0,107.0 35.0,107.0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.5"/>
+<path d="M 183.0,53.0 v 12 h 12" fill="none" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="115" y="76.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">text so far</text>
+<text x="115" y="91.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">&quot;The beam is simply&quot;</text>
+<rect x="235.0" y="49.0" width="130" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="358.0" y="61.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="300" y="80.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">tokenizer</text>
+<text x="300" y="95.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">text -&gt; tokens</text>
+<rect x="402.5" y="49.0" width="165" height="62" rx="16" fill="#FCE8CC" stroke="#C8730A" stroke-width="2"/>
+<text x="560.5" y="61.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#C8730A">LLM</text>
+<text x="485" y="80.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">language model</text>
+<text x="485" y="95.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">tokens -&gt; probabilities</text>
+<polygon points="604.25,49.0 742.25,49.0 754.25,61.0 754.25,111.0 604.25,111.0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.5"/>
+<path d="M 742.25,49.0 v 12 h 12" fill="none" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="679.25" y="76.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">a probability for</text>
+<text x="679.25" y="91.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">every next token</text>
+<rect x="804.25" y="49.0" width="120" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="917.25" y="61.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="864.25" y="80.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">pick one</text>
+<text x="864.25" y="95.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">(sampling)</text>
+</svg>

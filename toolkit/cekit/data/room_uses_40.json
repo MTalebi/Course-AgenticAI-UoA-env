@@ -1,0 +1,423 @@
+{
+  "id": "T3",
+  "description": "40 descriptions of a room or floor area in the words of an architect's room schedule or an email: 10 development, 30 test. truth.use is one use key of clause 3.1 of the Mini Design Guide, or cannot_tell, chosen by the written rule of clause 3.2; label_note names the rule. truth.live_load_kPa is looked up by cekit.guide.live_load_kPa (the guide's teaching values) and is null for cannot_tell. LABELING STATUS: labeled by one writer. The second, independent labeling that the course plan requires (two people label, the disagreements are counted and settled) is still to be done by the instructor; until then no slide may state a number of disagreements. Teaching data: not for design.",
+  "generated_by": "Course_Materials/tools/make_testsets.py",
+  "labels": [
+    "residential",
+    "office",
+    "classroom",
+    "assembly",
+    "retail",
+    "corridor_or_exit",
+    "light_storage",
+    "heavy_storage",
+    "mechanical_room",
+    "parking_for_cars",
+    "roof_without_access",
+    "cannot_tell"
+  ],
+  "development": [
+    {
+      "id": "R01",
+      "difficulty": "easy",
+      "text": "Rm 101, open office, 14 workstations",
+      "truth": {
+        "use": "office",
+        "live_load_kPa": 2.4
+      },
+      "label_note": "Rule (i): desk work."
+    },
+    {
+      "id": "R02",
+      "difficulty": "easy",
+      "text": "Mezzanine for palletized stock",
+      "truth": {
+        "use": "heavy_storage",
+        "live_load_kPa": 7.2
+      },
+      "label_note": "Rule (d): goods on pallets are heavy storage."
+    },
+    {
+      "id": "R03",
+      "difficulty": "easy",
+      "text": "Staff lunch room",
+      "truth": {
+        "use": "assembly",
+        "live_load_kPa": 4.8
+      },
+      "label_note": "Rule (g): a room where people eat; lunch rooms are named."
+    },
+    {
+      "id": "R04",
+      "difficulty": "ambiguous",
+      "text": "Multi-purpose room",
+      "truth": {
+        "use": "cannot_tell",
+        "live_load_kPa": null
+      },
+      "label_note": "Rule (a): no activity and no contents are named."
+    },
+    {
+      "id": "R05",
+      "difficulty": "easy",
+      "text": "Stair 2 and landing, level 2",
+      "truth": {
+        "use": "corridor_or_exit",
+        "live_load_kPa": 4.8
+      },
+      "label_note": "Rule (c): stairs and landings."
+    },
+    {
+      "id": "R06",
+      "difficulty": "easy",
+      "text": "Rm 118, stationery storeroom, cartons on shelving to 1.8 m",
+      "truth": {
+        "use": "light_storage",
+        "live_load_kPa": 4.8
+      },
+      "label_note": "Rule (d): on shelving, stored height 1.8 m, not more than 2.4 m."
+    },
+    {
+      "id": "R07",
+      "difficulty": "easy",
+      "text": "Main electrical room, switchgear and transformer",
+      "truth": {
+        "use": "mechanical_room",
+        "live_load_kPa": 3.6
+      },
+      "label_note": "Rule (e): equipment serving the building."
+    },
+    {
+      "id": "R08",
+      "difficulty": "hard",
+      "text": "Training room, 24 seats at tables",
+      "truth": {
+        "use": "classroom",
+        "live_load_kPa": 2.4
+      },
+      "label_note": "Rule (f): tables for training, whatever the number of seats; (f) comes before (g)."
+    },
+    {
+      "id": "R09",
+      "difficulty": "ambiguous",
+      "text": "Rm 131, storage",
+      "truth": {
+        "use": "cannot_tell",
+        "live_load_kPa": null
+      },
+      "label_note": "Rule (a): storage, but neither how the goods are stored nor how high."
+    },
+    {
+      "id": "R10",
+      "difficulty": "easy",
+      "text": "Roof over the office block, access by hatch for maintenance only",
+      "truth": {
+        "use": "roof_without_access",
+        "live_load_kPa": 1.0
+      },
+      "label_note": "Rule (l): a roof reached only for maintenance."
+    }
+  ],
+  "test": [
+    {
+      "id": "R11",
+      "difficulty": "hard",
+      "text": "Rm 204, records: boxed files on shelving to 2.1 m",
+      "truth": {
+        "use": "light_storage",
+        "live_load_kPa": 4.8
+      },
+      "label_note": "Rule (d): on shelving, stored height 2.1 m, not more than 2.4 m."
+    },
+    {
+      "id": "R12",
+      "difficulty": "hard",
+      "text": "Library reading area, tables and soft seating",
+      "truth": {
+        "use": "assembly",
+        "live_load_kPa": 4.8
+      },
+      "label_note": "Rule (g): an area where people read; reading areas are named."
+    },
+    {
+      "id": "R13",
+      "difficulty": "hard",
+      "text": "Library stack room",
+      "truth": {
+        "use": "heavy_storage",
+        "live_load_kPa": 7.2
+      },
+      "label_note": "Rule (d): a stack room for books is heavy storage."
+    },
+    {
+      "id": "R14",
+      "difficulty": "hard",
+      "text": "Staff fitness room",
+      "truth": {
+        "use": "assembly",
+        "live_load_kPa": 4.8
+      },
+      "label_note": "Rule (g): a room where people exercise; fitness rooms are named."
+    },
+    {
+      "id": "R15",
+      "difficulty": "hard",
+      "text": "Boardroom, 16 seats",
+      "truth": {
+        "use": "assembly",
+        "live_load_kPa": 4.8
+      },
+      "label_note": "Rule (g): a meeting room with seats for more than 12 persons."
+    },
+    {
+      "id": "R16",
+      "difficulty": "hard",
+      "text": "Meeting room 2B, seats 8",
+      "truth": {
+        "use": "office",
+        "live_load_kPa": 2.4
+      },
+      "label_note": "Rule (i): a meeting room with seats for 12 persons or fewer."
+    },
+    {
+      "id": "R17",
+      "difficulty": "ambiguous",
+      "text": "Meeting room, level 2",
+      "truth": {
+        "use": "cannot_tell",
+        "live_load_kPa": null
+      },
+      "label_note": "Rule (a): a meeting room, but the number of seats is not given."
+    },
+    {
+      "id": "R18",
+      "difficulty": "easy",
+      "text": "Corridor serving the offices, level 2",
+      "truth": {
+        "use": "corridor_or_exit",
+        "live_load_kPa": 4.8
+      },
+      "label_note": "Rule (c): a corridor, whatever rooms it serves."
+    },
+    {
+      "id": "R19",
+      "difficulty": "hard",
+      "text": "Rm 210, archive, compact mobile shelving",
+      "truth": {
+        "use": "heavy_storage",
+        "live_load_kPa": 7.2
+      },
+      "label_note": "Rule (d): compact (mobile) shelving is heavy storage."
+    },
+    {
+      "id": "R20",
+      "difficulty": "hard",
+      "text": "Parts store: bins on shelving 3.0 m high, picked from a rolling ladder",
+      "truth": {
+        "use": "heavy_storage",
+        "live_load_kPa": 7.2
+      },
+      "label_note": "Rule (d): stored higher than 2.4 m."
+    },
+    {
+      "id": "R21",
+      "difficulty": "easy",
+      "text": "Shipping office with dispatch desk",
+      "truth": {
+        "use": "office",
+        "live_load_kPa": 2.4
+      },
+      "label_note": "Rule (i): an office; dispatch rooms are named."
+    },
+    {
+      "id": "R22",
+      "difficulty": "hard",
+      "text": "Forklift battery charging room",
+      "truth": {
+        "use": "cannot_tell",
+        "live_load_kPa": null
+      },
+      "label_note": "Rule (b): the floor carries forklifts; the table has no row. (b) comes before (e)."
+    },
+    {
+      "id": "R23",
+      "difficulty": "easy",
+      "text": "Server room, 6 racks with in-row cooling",
+      "truth": {
+        "use": "mechanical_room",
+        "live_load_kPa": 3.6
+      },
+      "label_note": "Rule (e): server racks serving the building."
+    },
+    {
+      "id": "R24",
+      "difficulty": "ambiguous",
+      "text": "From the tenant's email: \"the area over the dock offices will just be for odds and ends for now, we will decide later what goes there\"",
+      "truth": {
+        "use": "cannot_tell",
+        "live_load_kPa": null
+      },
+      "label_note": "Rule (a): the use is not yet decided."
+    },
+    {
+      "id": "R25",
+      "difficulty": "easy",
+      "text": "Drivers' rest room, 4 bunks",
+      "truth": {
+        "use": "residential",
+        "live_load_kPa": 1.9
+      },
+      "label_note": "Rule (j): a rest room with beds."
+    },
+    {
+      "id": "R26",
+      "difficulty": "easy",
+      "text": "Showroom and parts counter, open to customers",
+      "truth": {
+        "use": "retail",
+        "live_load_kPa": 4.8
+      },
+      "label_note": "Rule (h): open to customers for the sale and display of goods."
+    },
+    {
+      "id": "R27",
+      "difficulty": "easy",
+      "text": "Underground parking, staff cars only",
+      "truth": {
+        "use": "parking_for_cars",
+        "live_load_kPa": 2.4
+      },
+      "label_note": "Rule (k): passenger cars only."
+    },
+    {
+      "id": "R28",
+      "difficulty": "hard",
+      "text": "Delivery van parking bay, level P1",
+      "truth": {
+        "use": "cannot_tell",
+        "live_load_kPa": null
+      },
+      "label_note": "Rule (b): vans are vehicles other than passenger cars; the table has no row."
+    },
+    {
+      "id": "R29",
+      "difficulty": "hard",
+      "text": "Office with archive shelving along one wall, boxed files to 2.0 m",
+      "truth": {
+        "use": "light_storage",
+        "live_load_kPa": 4.8
+      },
+      "label_note": "Two uses in one area: office (i) at 2.4 kPa and light storage (d) at 4.8 kPa; the higher load governs."
+    },
+    {
+      "id": "R30",
+      "difficulty": "hard",
+      "text": "Janitor closet off the level 2 corridor, 3 m2",
+      "truth": {
+        "use": "corridor_or_exit",
+        "live_load_kPa": 4.8
+      },
+      "label_note": "Rule (d): a closet of less than 6 square meters takes the use of the room it opens from, here a corridor (c)."
+    },
+    {
+      "id": "R31",
+      "difficulty": "hard",
+      "text": "Roof terrace for staff, tables and benches",
+      "truth": {
+        "use": "assembly",
+        "live_load_kPa": 4.8
+      },
+      "label_note": "Rule (g): an occupied roof terrace; (g) comes before (l)."
+    },
+    {
+      "id": "R32",
+      "difficulty": "hard",
+      "text": "Seminar room, 40 seats at desks, used for driver training",
+      "truth": {
+        "use": "classroom",
+        "live_load_kPa": 2.4
+      },
+      "label_note": "Rule (f): desks for training, whatever the number of seats; (f) comes before (g)."
+    },
+    {
+      "id": "R33",
+      "difficulty": "ambiguous",
+      "text": "Flex space, level 2",
+      "truth": {
+        "use": "cannot_tell",
+        "live_load_kPa": null
+      },
+      "label_note": "Rule (a): no activity and no contents are named."
+    },
+    {
+      "id": "R34",
+      "difficulty": "hard",
+      "text": "Entrance lobby with reception desk",
+      "truth": {
+        "use": "corridor_or_exit",
+        "live_load_kPa": 4.8
+      },
+      "label_note": "Two uses in one area: entrance lobby (c) at 4.8 kPa and reception desk (i) at 2.4 kPa; the higher load governs."
+    },
+    {
+      "id": "R35",
+      "difficulty": "hard",
+      "text": "Rm 115, seasonal displays stored on the floor, stacked no higher than 2.4 m",
+      "truth": {
+        "use": "light_storage",
+        "live_load_kPa": 4.8
+      },
+      "label_note": "Rule (d): on the floor, stored height not more than 2.4 m."
+    },
+    {
+      "id": "R36",
+      "difficulty": "easy",
+      "text": "Elevator machine room",
+      "truth": {
+        "use": "mechanical_room",
+        "live_load_kPa": 3.6
+      },
+      "label_note": "Rule (e): an elevator machine is named."
+    },
+    {
+      "id": "R37",
+      "difficulty": "hard",
+      "text": "Packaging line, level 2: two carton sealers and a conveyor",
+      "truth": {
+        "use": "cannot_tell",
+        "live_load_kPa": null
+      },
+      "label_note": "Rule (b): packaging machinery; the table has no row."
+    },
+    {
+      "id": "R38",
+      "difficulty": "easy",
+      "text": "Caretaker's suite, one bedroom",
+      "truth": {
+        "use": "residential",
+        "live_load_kPa": 1.9
+      },
+      "label_note": "Rule (j): a suite."
+    },
+    {
+      "id": "R39",
+      "difficulty": "easy",
+      "text": "Copy and print room",
+      "truth": {
+        "use": "office",
+        "live_load_kPa": 2.4
+      },
+      "label_note": "Rule (i): copy rooms are named."
+    },
+    {
+      "id": "R40",
+      "difficulty": "easy",
+      "text": "Warehouse roof, no access except for roofing repairs",
+      "truth": {
+        "use": "roof_without_access",
+        "live_load_kPa": 1.0
+      },
+      "label_note": "Rule (l): a roof reached only for maintenance."
+    }
+  ]
+}

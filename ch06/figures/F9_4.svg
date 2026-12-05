@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="330" viewBox="0 0 930 330" role="img"><title>F9.4 Echo against read-back: a tool that repeats the request, and a tool that changes the program, reads it, and returns what it read</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F2933"/></marker></defs><rect width="930" height="330" fill="#FFFFFF"/>
+<text x="20" y="24" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1F2933" text-anchor="start" font-weight="bold">An echo</text>
+<rect x="20" y="44" width="190" height="62" rx="0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.8"/>
+<text x="115.0" y="71.5" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933" text-anchor="middle">request</text>
+<text x="115.0" y="86.5" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76" text-anchor="middle">set B1 to W410x46</text>
+<path d="M 210,75 L 268,75" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="270" y="44" width="170" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="1.8"/>
+<text x="433" y="56" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#0072B2" text-anchor="end" font-weight="bold">Python</text>
+<text x="355.0" y="75.5" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933" text-anchor="middle">tool repeats</text>
+<text x="355.0" y="90.5" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933" text-anchor="middle">the request</text>
+<path d="M 440,75 L 498,75" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="500" y="44" width="230" height="62" rx="0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.8"/>
+<text x="615.0" y="71.5" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933" text-anchor="middle">result</text>
+<text x="615.0" y="86.5" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76" text-anchor="middle">&quot;section of B1 set to W410x46&quot;</text>
+<text x="745" y="70" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#B3261E" text-anchor="start">The same words back.</text>
+<text x="745" y="88" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#B3261E" text-anchor="start">Did the program accept it?</text>
+<text x="20" y="160" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1F2933" text-anchor="start" font-weight="bold">Read-back</text>
+<rect x="20" y="180" width="190" height="62" rx="0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.8"/>
+<text x="115.0" y="207.5" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933" text-anchor="middle">request</text>
+<text x="115.0" y="222.5" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76" text-anchor="middle">B11 to W410x46, revision 1</text>
+<path d="M 210,211 L 248,211" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="250" y="180" width="140" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="1.8"/>
+<text x="383" y="192" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#0072B2" text-anchor="end" font-weight="bold">Python</text>
+<text x="320.0" y="211.5" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933" text-anchor="middle">change</text>
+<text x="320.0" y="226.5" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933" text-anchor="middle">the program</text>
+<path d="M 390,211 L 428,211" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="430" y="180" width="130" height="62" rx="0" fill="#FFFFFF" stroke="#5F6B76" stroke-width="1.8"/>
+<text x="495.0" y="207.5" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933" text-anchor="middle">the program</text>
+<text x="495.0" y="222.5" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76" text-anchor="middle">PyNite</text>
+<path d="M 560,211 L 598,211" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="600" y="180" width="140" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="1.8"/>
+<text x="733" y="192" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#0072B2" text-anchor="end" font-weight="bold">Python</text>
+<text x="670.0" y="211.5" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933" text-anchor="middle">read</text>
+<text x="670.0" y="226.5" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933" text-anchor="middle">the program</text>
+<path d="M 670,242 L 670,268" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="430" y="270" width="480" height="46" rx="0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.8"/>
+<text x="670.0" y="297.0" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76" text-anchor="middle">B11 is now W410x46 (was W410x60); revision 2</text>
+<text x="755" y="206" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#0072B2" text-anchor="start">What the program</text>
+<text x="755" y="224" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#0072B2" text-anchor="start">now holds, and</text>
+<text x="755" y="242" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#0072B2" text-anchor="start">the new revision.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1095" height="141" viewBox="0 -0 1095 141" role="img"><title>F4.2a The model picks the row of the table; code reads the number and computes the rest</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F2933"/></marker><marker id="arrow_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5F6B76"/></marker><marker id="arrow_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#B3261E"/></marker></defs><rect x="0" y="-0" width="1095" height="141" fill="#FFFFFF"/>
+<path d="M 171.0,80.0 L 203.0,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 327.0,80.0 L 351.5,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 463.5,80.0 L 493.5,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 621.5,80.0 L 648.5,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 766.5,80.0 L 796.0,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 928.0,80.0 L 959.0,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polygon points="59.0,53.0 159.0,53.0 171.0,65.0 171.0,107.0 59.0,107.0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.5"/>
+<path d="M 159.0,53.0 v 12 h 12" fill="none" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="115" y="76.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">description</text>
+<text x="115" y="91.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">str</text>
+<rect x="203.0" y="49.0" width="124" height="62" rx="16" fill="#FCE8CC" stroke="#C8730A" stroke-width="2"/>
+<text x="320.0" y="61.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#C8730A">LLM</text>
+<text x="265" y="80.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">pick the row</text>
+<text x="265" y="95.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">one API call</text>
+<polygon points="351.5,53.0 451.5,53.0 463.5,65.0 463.5,107.0 351.5,107.0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.5"/>
+<path d="M 451.5,53.0 v 12 h 12" fill="none" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="407.5" y="76.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">use</text>
+<text x="407.5" y="91.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">UseDecision</text>
+<rect x="493.5" y="49.0" width="128" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="614.5" y="61.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="557.5" y="80.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">read the table</text>
+<text x="557.5" y="95.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">live_load_kPa</text>
+<rect x="648.5" y="49.0" width="118" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="759.5" y="61.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="707.5" y="80.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">line loads</text>
+<text x="707.5" y="95.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">line_loads</text>
+<rect x="796.0000000000001" y="49.0" width="132" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="921.0000000000001" y="61.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="862.0000000000001" y="80.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">select and check</text>
+<text x="862.0000000000001" y="95.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">select_beam</text>
+<polygon points="959.0000000000001,53.0 1053.0,53.0 1065.0,65.0 1065.0,107.0 959.0000000000001,107.0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.5"/>
+<path d="M 1053.0,53.0 v 12 h 12" fill="none" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="1012.0000000000001" y="76.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">section</text>
+<text x="1012.0000000000001" y="91.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">BeamCheck</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1085" height="495" viewBox="0 -0 1085 495" role="img"><title>F11.1 Retrieve, then answer</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F2933"/></marker><marker id="arrow_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5F6B76"/></marker><marker id="arrow_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#B3261E"/></marker></defs><rect x="0" y="-0" width="1085" height="495" fill="#FFFFFF"/>
+<path d="M 175.0,80.0 L 255.0,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 405.0,80.0 L 465.0,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="435.0" y="73.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">50</text>
+<path d="M 625.0,80.0 L 685.0,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175.0,198.0 L 465.0,198.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 625.0,198.0 L 685.0,198.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 760.0,107.0 L 760.0,165.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 835.0,198.0 L 900.0,198.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 975.0,229.0 L 975.0,283.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 895.0,316.0 L 763.2,316.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="829.1" y="309.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">Answer</text>
+<path d="M 563.2,316.0 L 405.0,316.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="484.1" y="309.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">yes</text>
+<path d="M 663.2,368.0 L 663.2,434.0 L 410.0,434.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="663.2" y="394.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">no</text>
+<polygon points="55.0,53.0 163.0,53.0 175.0,65.0 175.0,107.0 55.0,107.0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.5"/>
+<path d="M 163.0,53.0 v 12 h 12" fill="none" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="115" y="76.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">the guide</text>
+<text x="115" y="91.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">str</text>
+<rect x="255.0" y="49.0" width="150" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="398.0" y="61.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="330" y="80.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">cut into clauses</text>
+<text x="330" y="95.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">load_clauses()</text>
+<rect x="465.0" y="47.0" width="160" height="66" rx="16" fill="#FCE8CC" stroke="#C8730A" stroke-width="2"/>
+<text x="618.0" y="59.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#C8730A">embedding model</text>
+<text x="545" y="73.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">embed each clause</text>
+<text x="545" y="88.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">once, save</text>
+<text x="545" y="103.0" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">embed_content</text>
+<polygon points="685.0,53.0 823.0,53.0 835.0,65.0 835.0,107.0 685.0,107.0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.5"/>
+<path d="M 823.0,53.0 v 12 h 12" fill="none" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="760" y="76.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">embeddings table</text>
+<text x="760" y="91.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">50 x 768 floats</text>
+<polygon points="55.0,171.0 163.0,171.0 175.0,183.0 175.0,225.0 55.0,225.0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.5"/>
+<path d="M 163.0,171.0 v 12 h 12" fill="none" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="115" y="194.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">the question</text>
+<text x="115" y="209.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">str</text>
+<rect x="465.0" y="165.0" width="160" height="66" rx="16" fill="#FCE8CC" stroke="#C8730A" stroke-width="2"/>
+<text x="618.0" y="177.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#C8730A">embedding model</text>
+<text x="545" y="191.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">embed the</text>
+<text x="545" y="206.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">question</text>
+<text x="545" y="221.0" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">768 floats</text>
+<rect x="685.0" y="165.0" width="150" height="66" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="828.0" y="177.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="760" y="191.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">cosine similarity,</text>
+<text x="760" y="206.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">take the top 5</text>
+<text x="760" y="221.0" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">numpy</text>
+<polygon points="900.0,167.0 1038.0,167.0 1050.0,179.0 1050.0,229.0 900.0,229.0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.5"/>
+<path d="M 1038.0,167.0 v 12 h 12" fill="none" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="975" y="187.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">the question and</text>
+<text x="975" y="202.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">the top clauses</text>
+<text x="975" y="217.0" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">str</text>
+<rect x="895.0" y="283.0" width="160" height="66" rx="16" fill="#FCE8CC" stroke="#C8730A" stroke-width="2"/>
+<text x="1048.0" y="295.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#C8730A">LLM</text>
+<text x="975" y="309.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">answer only from</text>
+<text x="975" y="324.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">these clauses</text>
+<text x="975" y="339.0" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">Answer</text>
+<polygon points="663.25,264.0 763.25,316 663.25,368.0 563.25,316" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="663.25" y="259.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python decides</text>
+<text x="663.25" y="305.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">every clause cited</text>
+<text x="663.25" y="320.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">was sent? every</text>
+<text x="663.25" y="335.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">number in it?</text>
+<rect x="255.0" y="285.0" width="150" height="62" rx="0" fill="#FFFFFF" stroke="#5F6B76" stroke-width="2"/>
+<text x="330.0" y="312.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">the answer, its</text>
+<text x="330.0" y="327.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">clauses, found</text>
+<rect x="250.0" y="403.0" width="160" height="62" rx="0" fill="#FADBD8" stroke="#B3261E" stroke-width="2"/>
+<rect x="254.0" y="407.0" width="152" height="54" fill="none" stroke="#B3261E" stroke-width="1"/>
+<text x="403.0" y="415.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#B3261E">STOP</text>
+<text x="330.0" y="434.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">not supported by</text>
+<text x="330.0" y="449.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">the provided text</text>
+</svg>

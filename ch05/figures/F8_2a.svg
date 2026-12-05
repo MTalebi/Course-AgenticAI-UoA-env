@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1055" height="478" viewBox="0 -10 1055 478" role="img"><title>F8.2 The agent loop inside its harness</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F2933"/></marker><marker id="arrow_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5F6B76"/></marker><marker id="arrow_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#B3261E"/></marker></defs><rect x="0" y="-10" width="1055" height="478" fill="#FFFFFF"/>
+<path d="M 580.0,80.0 L 625.0,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710.0,126.0 L 710.0,201.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="720.0" y="162.0" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">tool call</text>
+<path d="M 710.0,259.0 L 710.0,344.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="710.0" y="294.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">valid, allowed</text>
+<path d="M 810.0,230.0 L 875.0,230.0" fill="none" stroke="#5F6B76" stroke-width="1.6" marker-end="url(#arrow_gray)"/>
+<text x="842.5" y="223.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#5F6B76" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">irreversible</text>
+<path d="M 950.0,259.0 L 950.0,375.0 L 805.0,375.0" fill="none" stroke="#5F6B76" stroke-width="1.6" marker-end="url(#arrow_gray)"/>
+<text x="958.0" y="325.0" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#5F6B76" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">yes</text>
+<path d="M 615.0,375.0 L 555.0,375.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="585.0" y="368.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">result</text>
+<path d="M 365.0,375.0 L 305.0,375.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="335.0" y="368.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">envelope</text>
+<path d="M 125.0,375.0 L 115.0,375.0 L 115.0,111.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="160.0" y="255.0" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1F2933" font-weight="bold" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">step k of N</text>
+<text x="825.0" y="185.0" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#0072B2" font-weight="bold" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">2  before the tool runs</text>
+<text x="460.0" y="322.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#0072B2" font-weight="bold" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">3  after the tool runs</text>
+<path d="M 185.0,80.0 L 430.0,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 795.0,80.0 L 875.0,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="835.0" y="73.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">words</text>
+<polygon points="45.0,49.0 173.0,49.0 185.0,61.0 185.0,111.0 45.0,111.0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.5"/>
+<path d="M 173.0,49.0 v 12 h 12" fill="none" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="115" y="76.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">context</text>
+<text x="115" y="91.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">list[Content]</text>
+<rect x="430.0" y="49.0" width="150" height="62" rx="16" fill="#FCE8CC" stroke="#C8730A" stroke-width="2"/>
+<text x="573.0" y="61.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#C8730A">LLM</text>
+<text x="505.0" y="80.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">one API call</text>
+<text x="505.0" y="95.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">generate_content</text>
+<polygon points="710.0,34.0 795.0,80 710.0,126.0 625.0,80" fill="#FCE8CC" stroke="#C8730A" stroke-width="2"/>
+<text x="710.0" y="29.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#C8730A">LLM decides</text>
+<text x="710.0" y="76.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">tool call or</text>
+<text x="710.0" y="91.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">final answer?</text>
+<rect x="610.0" y="201.0" width="200" height="58" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="803.0" y="213.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="710.0" y="230.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">validate the arguments,</text>
+<text x="710.0" y="245.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">check the permission level</text>
+<rect x="615.0" y="344.0" width="190" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="798.0" y="356.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="710.0" y="375.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">run the tool</text>
+<text x="710.0" y="390.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">tool.run(**kwargs)</text>
+<rect x="365.0" y="344.0" width="190" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="548.0" y="356.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="460.0" y="375.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">result envelope,</text>
+<text x="460.0" y="390.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">read back after a change</text>
+<rect x="125.0" y="342.0" width="180" height="66" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="298.0" y="354.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="215.0" y="375.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">add the call and its</text>
+<text x="215.0" y="390.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">result to the context</text>
+<rect x="875.0" y="201.0" width="150" height="58" rx="0" fill="#D9F0E8" stroke="#00795C" stroke-width="2"/>
+<text x="1018.0" y="213.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#00795C">Person</text>
+<text x="950.0" y="230.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">a person approves</text>
+<text x="950.0" y="245.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">or refuses</text>
+<polygon points="875.0,47.0 1013.0,47.0 1025.0,59.0 1025.0,113.0 875.0,113.0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.5"/>
+<path d="M 1013.0,47.0 v 12 h 12" fill="none" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="950.0" y="69.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">final answer</text>
+<text x="950.0" y="84.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">in words</text>
+<text x="950.0" y="99.0" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">str</text>
+</svg>

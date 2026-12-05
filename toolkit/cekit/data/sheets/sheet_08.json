@@ -1,0 +1,254 @@
+{
+ "id": "sheet_08",
+ "file": "sheet_08.png",
+ "part": "test",
+ "title": "GIRDER G1",
+ "image_width_px": 1400,
+ "image_height_px": 1000,
+ "b_mm": 500,
+ "h_mm": 750,
+ "cover_mm": 40,
+ "stirrup": "10M",
+ "stirrup_spacing_mm": 150,
+ "stirrup_callout": "10M @ 150",
+ "bottom_bars": {
+  "count": 6,
+  "size": "25M",
+  "callout": "6-25M BOT"
+ },
+ "top_bars": {
+  "count": 2,
+  "size": "20M",
+  "callout": "2-20M TOP"
+ },
+ "bar_count": 8,
+ "bars": [
+  {
+   "position": "bottom",
+   "size": "25M",
+   "cx_px": 316.49,
+   "cy_px": 759.75,
+   "diameter_px": 17.64
+  },
+  {
+   "position": "bottom",
+   "size": "25M",
+   "cx_px": 368.59,
+   "cy_px": 759.29,
+   "diameter_px": 17.64
+  },
+  {
+   "position": "bottom",
+   "size": "25M",
+   "cx_px": 420.7,
+   "cy_px": 758.84,
+   "diameter_px": 17.64
+  },
+  {
+   "position": "bottom",
+   "size": "25M",
+   "cx_px": 472.8,
+   "cy_px": 758.38,
+   "diameter_px": 17.64
+  },
+  {
+   "position": "bottom",
+   "size": "25M",
+   "cx_px": 524.91,
+   "cy_px": 757.93,
+   "diameter_px": 17.64
+  },
+  {
+   "position": "bottom",
+   "size": "25M",
+   "cx_px": 577.02,
+   "cy_px": 757.47,
+   "diameter_px": 17.64
+  },
+  {
+   "position": "top",
+   "size": "20M",
+   "cx_px": 310.67,
+   "cy_px": 322.25,
+   "diameter_px": 13.65
+  },
+  {
+   "position": "top",
+   "size": "20M",
+   "cx_px": 575.19,
+   "cy_px": 319.94,
+   "diameter_px": 13.65
+  }
+ ],
+ "clear_spacing_mm": 49.24,
+ "px_per_mm": 0.7,
+ "rotation_deg": -0.5,
+ "section_box_px": [
+  266,
+  275,
+  625,
+  808
+ ],
+ "section_box_2d": [
+  275,
+  190,
+  808,
+  447
+ ],
+ "marks": {
+  "section_outline": {
+   "box_px": [
+    266,
+    275,
+    625,
+    808
+   ],
+   "box_2d": [
+    275,
+    190,
+    808,
+    447
+   ]
+  },
+  "bar_callout": {
+   "box_px": [
+    100,
+    718,
+    195,
+    737
+   ],
+   "box_2d": [
+    718,
+    71,
+    737,
+    140
+   ]
+  },
+  "width_label": {
+   "box_px": [
+    426,
+    194,
+    459,
+    212
+   ],
+   "box_2d": [
+    194,
+    304,
+    212,
+    328
+   ]
+  },
+  "depth_label": {
+   "box_px": [
+    689,
+    522,
+    707,
+    556
+   ],
+   "box_2d": [
+    522,
+    492,
+    556,
+    505
+   ]
+  }
+ },
+ "fc_MPa": 30,
+ "fy_MPa": 400,
+ "As_mm2": 3000,
+ "d_mm": 686.1,
+ "Mr_kNm": 633.54,
+ "other_circles": [
+  {
+   "kind": "dimension dot",
+   "cx_px": 267.08,
+   "cy_px": 223.89,
+   "diameter_px": 8.4,
+   "filled": true
+  },
+  {
+   "kind": "dimension dot",
+   "cx_px": 617.07,
+   "cy_px": 220.83,
+   "diameter_px": 8.4,
+   "filled": true
+  },
+  {
+   "kind": "dimension dot",
+   "cx_px": 675.55,
+   "cy_px": 276.33,
+   "diameter_px": 8.4,
+   "filled": true
+  },
+  {
+   "kind": "dimension dot",
+   "cx_px": 680.13,
+   "cy_px": 801.31,
+   "diameter_px": 8.4,
+   "filled": true
+  },
+  {
+   "kind": "grid bubble",
+   "cx_px": 831.73,
+   "cy_px": 143.37,
+   "diameter_px": 50.2,
+   "filled": false
+  },
+  {
+   "kind": "grid bubble",
+   "cx_px": 981.73,
+   "cy_px": 142.06,
+   "diameter_px": 50.2,
+   "filled": false
+  },
+  {
+   "kind": "section-cut symbol",
+   "cx_px": 1147.17,
+   "cy_px": 156.55,
+   "diameter_px": 43.98,
+   "filled": false
+  },
+  {
+   "kind": "detail marker",
+   "cx_px": 1139.61,
+   "cy_px": 287.26,
+   "diameter_px": 36.64,
+   "filled": false
+  },
+  {
+   "kind": "bar of the small detail",
+   "cx_px": 873.3,
+   "cy_px": 470.06,
+   "diameter_px": 11.0,
+   "filled": true
+  },
+  {
+   "kind": "bar of the small detail",
+   "cx_px": 873.84,
+   "cy_px": 531.06,
+   "diameter_px": 11.0,
+   "filled": true
+  },
+  {
+   "kind": "bar of the small detail",
+   "cx_px": 934.3,
+   "cy_px": 469.53,
+   "diameter_px": 11.0,
+   "filled": true
+  },
+  {
+   "kind": "bar of the small detail",
+   "cx_px": 934.83,
+   "cy_px": 530.53,
+   "diameter_px": 11.0,
+   "filled": true
+  }
+ ],
+ "style": {
+  "font": "DejaVu Sans",
+  "line_weight_factor": 1.1,
+  "layout": "left",
+  "seed": 7898
+ },
+ "conventions": "Pixel boxes are [left, top, right, bottom]; box_2d is [ymin, xmin, ymax, xmax] on 0 to 1000. Pixel centers are at whole numbers, origin top left. section_box_px is the upright box around the outer edge of the outline, plus 2 px on each side."
+}

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440" role="img"><title>F4.4 A floor as a graph: the framing plan and its load path, with the loads after the takedown</title><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5F6B76"/></marker></defs><rect width="880" height="440" fill="#FFFFFF"/>
+<text x="20.0" y="24.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933" text-anchor="start" font-weight="bold">The framing plan (E6b, B2 off center)</text>
+<text x="330.0" y="24.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933" text-anchor="start" font-weight="bold">The load path as a graph: an arrow means &quot;is supported by&quot;</text>
+<rect x="50" y="70" width="68.0" height="272" fill="#F1F3F5"/>
+<text x="84.0" y="202.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933" text-anchor="middle" font-weight="bold">S1</text>
+<text x="84.0" y="219.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#0072B2" text-anchor="middle">8.6 kPa</text>
+<text x="84.0" y="234.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5F6B76" text-anchor="middle" font-style="italic">office</text>
+<rect x="118.0" y="70" width="136.0" height="272" fill="#D5DADF"/>
+<text x="186.0" y="202.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933" text-anchor="middle" font-weight="bold">S2</text>
+<text x="186.0" y="219.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#0072B2" text-anchor="middle">12.2 kPa</text>
+<text x="186.0" y="234.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5F6B76" text-anchor="middle" font-style="italic">storage</text>
+<line x1="50" y1="342" x2="50" y2="70" stroke="#1F2933" stroke-width="3"/>
+<text x="56.0" y="117.6" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" text-anchor="start">B1</text>
+<line x1="118.0" y1="342" x2="118.0" y2="70" stroke="#1F2933" stroke-width="3"/>
+<text x="124.0" y="117.6" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" text-anchor="start">B2</text>
+<line x1="254" y1="342" x2="254" y2="70" stroke="#1F2933" stroke-width="3"/>
+<text x="260.0" y="117.6" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" text-anchor="start">B3</text>
+<line x1="50" y1="342" x2="254" y2="342" stroke="#1F2933" stroke-width="5"/>
+<text x="206.4" y="360.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" text-anchor="start">G1</text>
+<line x1="50" y1="70" x2="254" y2="70" stroke="#1F2933" stroke-width="5"/>
+<text x="206.4" y="61.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" text-anchor="start">G2</text>
+<rect x="43" y="335" width="14" height="14" fill="#1F2933"/>
+<text x="38.0" y="362.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" text-anchor="end">C1</text>
+<rect x="247" y="335" width="14" height="14" fill="#1F2933"/>
+<text x="266.0" y="362.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" text-anchor="start">C2</text>
+<rect x="43" y="63" width="14" height="14" fill="#1F2933"/>
+<text x="38.0" y="60.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" text-anchor="end">C3</text>
+<rect x="247" y="63" width="14" height="14" fill="#1F2933"/>
+<text x="266.0" y="60.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" text-anchor="start">C4</text>
+<text x="84.0" y="376.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5F6B76" text-anchor="middle">2 m</text>
+<text x="186.0" y="376.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5F6B76" text-anchor="middle">4 m</text>
+<text x="20.0" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5F6B76" text-anchor="middle">8 m</text>
+<line x1="500" y1="92.0" x2="400" y2="141.0" stroke="#5F6B76" stroke-width="1.4" marker-end="url(#tip)"/>
+<line x1="500" y1="92.0" x2="590" y2="141.0" stroke="#5F6B76" stroke-width="1.4" marker-end="url(#tip)"/>
+<line x1="680" y1="92.0" x2="590" y2="141.0" stroke="#5F6B76" stroke-width="1.4" marker-end="url(#tip)"/>
+<line x1="680" y1="92.0" x2="780" y2="141.0" stroke="#5F6B76" stroke-width="1.4" marker-end="url(#tip)"/>
+<line x1="400" y1="187.0" x2="390" y2="351.0" stroke="#5F6B76" stroke-width="1.4" marker-end="url(#tip)"/>
+<line x1="400" y1="187.0" x2="520" y2="351.0" stroke="#5F6B76" stroke-width="1.4" marker-end="url(#tip)"/>
+<line x1="780" y1="187.0" x2="660" y2="351.0" stroke="#5F6B76" stroke-width="1.4" marker-end="url(#tip)"/>
+<line x1="780" y1="187.0" x2="790" y2="351.0" stroke="#5F6B76" stroke-width="1.4" marker-end="url(#tip)"/>
+<line x1="590" y1="187.0" x2="525" y2="241.0" stroke="#5F6B76" stroke-width="1.4" marker-end="url(#tip)"/>
+<rect x="535.5" y="204.0" width="44" height="17" fill="#FFFFFF"/>
+<text x="557.5" y="217.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5F6B76" text-anchor="middle">at 2 m</text>
+<line x1="590" y1="187.0" x2="655" y2="241.0" stroke="#5F6B76" stroke-width="1.4" marker-end="url(#tip)"/>
+<rect x="600.5" y="204.0" width="44" height="17" fill="#FFFFFF"/>
+<text x="622.5" y="217.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5F6B76" text-anchor="middle">at 2 m</text>
+<line x1="525" y1="287.0" x2="390" y2="351.0" stroke="#5F6B76" stroke-width="1.4" marker-end="url(#tip)"/>
+<line x1="525" y1="287.0" x2="660" y2="351.0" stroke="#5F6B76" stroke-width="1.4" marker-end="url(#tip)"/>
+<line x1="655" y1="287.0" x2="520" y2="351.0" stroke="#5F6B76" stroke-width="1.4" marker-end="url(#tip)"/>
+<line x1="655" y1="287.0" x2="790" y2="351.0" stroke="#5F6B76" stroke-width="1.4" marker-end="url(#tip)"/>
+<rect x="457.0" y="48.0" width="86" height="44" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.4"/>
+<text x="500.0" y="66.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F2933" text-anchor="middle" font-weight="bold">S1</text>
+<text x="500.0" y="84.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0072B2" text-anchor="middle">137.6 kN</text>
+<rect x="637.0" y="48.0" width="86" height="44" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.4"/>
+<text x="680.0" y="66.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F2933" text-anchor="middle" font-weight="bold">S2</text>
+<text x="680.0" y="84.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0072B2" text-anchor="middle">390.4 kN</text>
+<rect x="357.0" y="143.0" width="86" height="44" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.4"/>
+<text x="400.0" y="161.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F2933" text-anchor="middle" font-weight="bold">B1</text>
+<text x="400.0" y="179.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0072B2" text-anchor="middle">68.8 kN</text>
+<rect x="547.0" y="143.0" width="86" height="44" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.4"/>
+<text x="590.0" y="161.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F2933" text-anchor="middle" font-weight="bold">B2</text>
+<text x="590.0" y="179.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0072B2" text-anchor="middle">264.0 kN</text>
+<rect x="737.0" y="143.0" width="86" height="44" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.4"/>
+<text x="780.0" y="161.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F2933" text-anchor="middle" font-weight="bold">B3</text>
+<text x="780.0" y="179.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0072B2" text-anchor="middle">195.2 kN</text>
+<rect x="482.0" y="243.0" width="86" height="44" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.4"/>
+<text x="525.0" y="261.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F2933" text-anchor="middle" font-weight="bold">G1</text>
+<text x="525.0" y="279.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0072B2" text-anchor="middle">132.0 kN</text>
+<rect x="612.0" y="243.0" width="86" height="44" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.4"/>
+<text x="655.0" y="261.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F2933" text-anchor="middle" font-weight="bold">G2</text>
+<text x="655.0" y="279.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0072B2" text-anchor="middle">132.0 kN</text>
+<rect x="347.0" y="353.0" width="86" height="44" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.4"/>
+<text x="390.0" y="371.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F2933" text-anchor="middle" font-weight="bold">C1</text>
+<text x="390.0" y="389.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0072B2" text-anchor="middle">122.4 kN</text>
+<rect x="477.0" y="353.0" width="86" height="44" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.4"/>
+<text x="520.0" y="371.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F2933" text-anchor="middle" font-weight="bold">C3</text>
+<text x="520.0" y="389.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0072B2" text-anchor="middle">122.4 kN</text>
+<rect x="617.0" y="353.0" width="86" height="44" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.4"/>
+<text x="660.0" y="371.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F2933" text-anchor="middle" font-weight="bold">C2</text>
+<text x="660.0" y="389.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0072B2" text-anchor="middle">141.6 kN</text>
+<rect x="747.0" y="353.0" width="86" height="44" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.4"/>
+<text x="790.0" y="371.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F2933" text-anchor="middle" font-weight="bold">C4</text>
+<text x="790.0" y="389.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#0072B2" text-anchor="middle">141.6 kN</text>
+<text x="350.0" y="426.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#5F6B76" text-anchor="start">Names and arrows: read from the text by the model.  Numbers in blue: computed by code (takedown).</text>
+</svg>

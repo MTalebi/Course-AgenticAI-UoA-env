@@ -1,0 +1,82 @@
+{
+ "id": "T5-01",
+ "file": "sketch_01_beam.png",
+ "structure": "E1, the simply supported floor beam",
+ "source": "drawn by code in a hand-drawn style (matplotlib xkcd); not a hand sketch",
+ "model": {
+  "nodes": [
+   {
+    "id": "N1",
+    "x_m": 0.0,
+    "y_m": 0.0
+   },
+   {
+    "id": "N2",
+    "x_m": 8.0,
+    "y_m": 0.0
+   }
+  ],
+  "members": [
+   {
+    "id": "B1",
+    "start": "N1",
+    "end": "N2",
+    "section": "W410x46",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   }
+  ],
+  "supports": [
+   {
+    "node": "N1",
+    "ux": true,
+    "uy": true,
+    "rz": false
+   },
+   {
+    "node": "N2",
+    "ux": false,
+    "uy": true,
+    "rz": false
+   }
+  ],
+  "node_loads": [],
+  "member_loads": [
+   {
+    "member": "B1",
+    "w_kN_m": 30.0
+   }
+  ],
+  "E_MPa": 200000
+ },
+ "solved": {
+  "reactions_kN_kNm": {
+   "N1": {
+    "rx_kN": 0.0,
+    "ry_kN": 120.0,
+    "mz_kNm": 0.0
+   },
+   "N2": {
+    "rx_kN": 0.0,
+    "ry_kN": 120.0,
+    "mz_kNm": 0.0
+   }
+  },
+  "sum_of_reactions_kN": {
+   "rx_kN": 0.0,
+   "ry_kN": 240.0
+  },
+  "displacements_mm": {
+   "N1": {
+    "ux_mm": 0.0,
+    "uy_mm": 0.0
+   }
+  },
+  "largest_displacement": {
+   "node": "N1",
+   "mm": 0.0
+  },
+  "equilibrium_error_kN": 0.0
+ }
+}

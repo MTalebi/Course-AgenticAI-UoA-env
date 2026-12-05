@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1142" height="370" viewBox="0 -95 1142 370" role="img"><title>F10.2 Detect, diagnose, repair, retest</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F2933"/></marker><marker id="arrow_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5F6B76"/></marker><marker id="arrow_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#B3261E"/></marker></defs><rect x="0" y="-95" width="1142" height="370" fill="#FFFFFF"/>
+<path d="M 190.0,80.0 L 231.0,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="210.5" y="73.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">fired</text>
+<path d="M 409.0,80.0 L 465.5,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="437.2" y="73.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">facts</text>
+<path d="M 625.5,80.0 L 691.0,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="658.2" y="73.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">Repair</text>
+<path d="M 545.5,-12.4 L 545.5,45.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 771.0,115.0 L 630.5,212.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 545.5,179.0 L 545.5,115.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="535.5" y="149.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1F2933" font-weight="bold" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">attempt k of 3</text>
+<path d="M 851.0,80.0 L 932.0,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="891.5" y="73.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">passes</text>
+<path d="M 771.0,115.0 L 1017.0,179.0" fill="none" stroke="#B3261E" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#arrow_red)"/>
+<text x="689.0" y="151.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">fails, k &lt; 3</text>
+<text x="899.0" y="133.0" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#B3261E" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">fails, k = 3</text>
+<path d="M 600.5,45.0 L 600.5,5.0 L 1127.0,5.0 L 1127.0,212.0 L 1102.0,212.0" fill="none" stroke="#B3261E" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#arrow_red)"/>
+<text x="863.8" y="-2.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#B3261E" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">ask_engineer</text>
+<path d="M 115.0,111.0 L 115.0,181.0" fill="none" stroke="#5F6B76" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#arrow_gray)"/>
+<rect x="40.0" y="49.0" width="150" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="183.0" y="61.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="115" y="80.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">detect</text>
+<text x="115" y="95.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">detectors(model)</text>
+<rect x="231.0" y="49.0" width="178" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="402.0" y="61.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="320" y="80.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">diagnose</text>
+<text x="320" y="95.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">diagnosis_record(model)</text>
+<rect x="465.5" y="45.0" width="160" height="70" rx="16" fill="#FCE8CC" stroke="#C8730A" stroke-width="2"/>
+<text x="618.5" y="57.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#C8730A">LLM</text>
+<text x="545.5" y="73.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">choose a repair</text>
+<text x="545.5" y="88.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">from the menu</text>
+<text x="545.5" y="103.0" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">Repair</text>
+<rect x="691.0" y="45.0" width="160" height="70" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="844.0" y="57.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="771.0" y="73.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">apply to a copy,</text>
+<text x="771.0" y="88.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">run the detectors</text>
+<text x="771.0" y="103.0" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">apply_repair</text>
+<polygon points="460.5,-78.39999999999999 618.5,-78.39999999999999 630.5,-66.39999999999999 630.5,-12.399999999999991 460.5,-12.399999999999991" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.5"/>
+<path d="M 618.5,-78.39999999999999 v 12 h 12" fill="none" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="545.5" y="-56.4" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">the request that</text>
+<text x="545.5" y="-41.4" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">produced the model</text>
+<text x="545.5" y="-26.4" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">str</text>
+<polygon points="460.5,179.0 618.5,179.0 630.5,191.0 630.5,245.0 460.5,245.0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.5"/>
+<path d="M 618.5,179.0 v 12 h 12" fill="none" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="545.5" y="201.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">repairs tried,</text>
+<text x="545.5" y="216.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">and why each failed</text>
+<text x="545.5" y="231.0" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">list[dict]</text>
+<rect x="932.0000000000001" y="47.0" width="170" height="66" rx="0" fill="#FFFFFF" stroke="#5F6B76" stroke-width="2"/>
+<text x="1017.0000000000001" y="76.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">passed: the model and</text>
+<text x="1017.0000000000001" y="91.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">the list of changes</text>
+<rect x="932.0000000000001" y="179.0" width="170" height="66" rx="0" fill="#FADBD8" stroke="#B3261E" stroke-width="2"/>
+<rect x="936.0000000000001" y="183.0" width="162" height="58" fill="none" stroke="#B3261E" stroke-width="1"/>
+<text x="1095.0" y="191.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#B3261E">STOP</text>
+<text x="1017.0000000000001" y="212.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">stopped:</text>
+<text x="1017.0000000000001" y="227.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">ask the engineer</text>
+<rect x="40.0" y="181.0" width="150" height="62" rx="0" fill="#FFFFFF" stroke="#5F6B76" stroke-width="2"/>
+<text x="115" y="208.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">nothing fired:</text>
+<text x="115" y="223.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">model unchanged</text>
+</svg>

@@ -1,0 +1,243 @@
+[
+ {
+  "slot": "9.5-1 loop call 1",
+  "note": "a scripted tool choice through the tool server",
+  "match": [
+   "The beam is to become W410x46"
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "get_summary",
+      "args": {
+       "model_id": "portal"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "9.5-1 loop call 2",
+  "note": "a scripted tool choice through the tool server",
+  "match": [
+   "The beam is to become W410x46"
+  ],
+  "turn": 1,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "run_analysis",
+      "args": {
+       "model_id": "portal",
+       "expected_revision": 1
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "9.5-1 loop call 3",
+  "note": "a scripted tool choice through the tool server",
+  "match": [
+   "The beam is to become W410x46"
+  ],
+  "turn": 2,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "set_section",
+      "args": {
+       "model_id": "portal",
+       "member": "B11",
+       "section": "W410x46",
+       "expected_revision": 1
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "9.5-1 loop call 4",
+  "note": "a scripted tool choice through the tool server",
+  "match": [
+   "The beam is to become W410x46"
+  ],
+  "turn": 3,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "run_analysis",
+      "args": {
+       "model_id": "portal",
+       "expected_revision": 2
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "9.5-1 loop answer",
+  "note": "the closing words of the scripted run",
+  "match": [
+   "The beam is to become W410x46"
+  ],
+  "turn": 4,
+  "replies": [
+   {
+    "text": "(stand-in) The beam B11 is now W410x46 (was W410x60), at revision 2. The sway at the beam level went from 6.44 mm to 6.99 mm. Both analyses came back verified."
+   }
+  ]
+ },
+ {
+  "slot": "Lab 9.3 call 1",
+  "note": "a scripted tool choice through the tool server",
+  "match": [
+   "no deeper than 320 mm"
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "get_summary",
+      "args": {
+       "model_id": "lab"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "Lab 9.3 call 2",
+  "note": "a scripted tool choice through the tool server",
+  "match": [
+   "no deeper than 320 mm"
+  ],
+  "turn": 1,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "list_sections",
+      "args": {
+       "max_depth_mm": 320
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "Lab 9.3 call 3",
+  "note": "a scripted tool choice through the tool server",
+  "match": [
+   "no deeper than 320 mm"
+  ],
+  "turn": 2,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "set_section",
+      "args": {
+       "model_id": "lab",
+       "member": "C01",
+       "section": "W250x33",
+       "expected_revision": 1
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "Lab 9.3 call 4",
+  "note": "a scripted tool choice through the tool server",
+  "match": [
+   "no deeper than 320 mm"
+  ],
+  "turn": 3,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "set_section",
+      "args": {
+       "model_id": "lab",
+       "member": "C11",
+       "section": "W250x33",
+       "expected_revision": 2
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "Lab 9.3 call 5",
+  "note": "a scripted tool choice through the tool server",
+  "match": [
+   "no deeper than 320 mm"
+  ],
+  "turn": 4,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "run_analysis",
+      "args": {
+       "model_id": "lab",
+       "expected_revision": 3
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "Lab 9.3 call 6",
+  "note": "a scripted tool choice through the tool server",
+  "match": [
+   "no deeper than 320 mm"
+  ],
+  "turn": 5,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "check_members",
+      "args": {
+       "model_id": "lab",
+       "expected_revision": 3,
+       "drift_limit_mm": 8.0,
+       "drift_factor": 0.625
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "Lab 9.3 answer",
+  "note": "the closing words of the scripted run",
+  "match": [
+   "no deeper than 320 mm"
+  ],
+  "turn": 6,
+  "replies": [
+   {
+    "text": "(stand-in) W250x33 is the lightest shape of the list no deeper than 320 mm. With both columns W250x33 and the beam kept, the checks pass and the service drift is 7.95 mm against 8 mm."
+   }
+  ]
+ }
+]

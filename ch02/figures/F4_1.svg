@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1084" height="284" viewBox="0 -92 1084 284" role="img"><title>F4.1 Five places for a model call in the beam program of example E1</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F2933"/></marker><marker id="arrow_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5F6B76"/></marker><marker id="arrow_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#B3261E"/></marker></defs><rect x="0" y="-92" width="1084" height="284" fill="#FFFFFF"/>
+<path d="M 175.0,80.0 L 217.6,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 349.6,80.0 L 387.4,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 537.4,80.0 L 566.3,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 716.3,80.0 L 748.6,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 898.6,80.0 L 930.2,80.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="914.4" y="73.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">yes</text>
+<path d="M 823.6,126.0 L 823.6,156.0 L 641.3,156.0 L 641.3,111.0" fill="none" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="732.5" y="172.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" paint-order="stroke" stroke="#FFFFFF" stroke-width="3">no: the next shape</text>
+<polygon points="55.0,53.0 163.0,53.0 175.0,65.0 175.0,107.0 55.0,107.0" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.5"/>
+<path d="M 163.0,53.0 v 12 h 12" fill="none" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="115" y="76.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">inputs</text>
+<text x="115" y="91.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">span, loads, room</text>
+<polygon points="283.56,38.0 349.56,80 283.56,122.0 217.56,80" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="283.56" y="33.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python decides</text>
+<text x="283.56" y="84.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">which use?</text>
+<rect x="387.44" y="49.0" width="150" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="530.44" y="61.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="462.44" y="80.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">compute the demand</text>
+<text x="462.44" y="95.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">table, line_loads</text>
+<rect x="566.32" y="49.0" width="150" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="709.32" y="61.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="641.32" y="80.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">take the next shape</text>
+<text x="641.32" y="95.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">lightest first</text>
+<polygon points="823.64,34.0 898.64,80 823.64,126.0 748.64,80" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="823.64" y="29.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python decides</text>
+<text x="823.64" y="76.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">passes</text>
+<text x="823.64" y="91.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">check_beam?</text>
+<rect x="930.1999999999999" y="49.0" width="124" height="62" rx="0" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="1047.1999999999998" y="61.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0072B2">Python</text>
+<text x="992.1999999999999" y="80.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">report</text>
+<text x="992.1999999999999" y="95.5" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">section, checks</text>
+<circle cx="115" cy="-62" r="13" fill="#FCE8CC" stroke="#C8730A" stroke-width="2"/>
+<text x="115.0" y="-57.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#C8730A" text-anchor="middle" font-weight="bold">1</text>
+<text x="115.0" y="-32.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#C8730A" text-anchor="middle" font-weight="bold">front door</text>
+<text x="115.0" y="-17.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5F6B76" text-anchor="middle">read words or pictures</text>
+<text x="115.0" y="-82.0" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#C8730A" text-anchor="middle" font-weight="bold">LLM</text>
+<circle cx="283.56" cy="-62" r="13" fill="#FCE8CC" stroke="#C8730A" stroke-width="2"/>
+<text x="283.6" y="-57.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#C8730A" text-anchor="middle" font-weight="bold">2</text>
+<text x="283.6" y="-32.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#C8730A" text-anchor="middle" font-weight="bold">decision point</text>
+<text x="283.6" y="-17.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5F6B76" text-anchor="middle">choose among options</text>
+<text x="283.6" y="-82.0" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#C8730A" text-anchor="middle" font-weight="bold">LLM</text>
+<circle cx="462.44" cy="-62" r="13" fill="#FCE8CC" stroke="#C8730A" stroke-width="2"/>
+<text x="462.4" y="-57.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#C8730A" text-anchor="middle" font-weight="bold">3</text>
+<text x="462.4" y="-32.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#C8730A" text-anchor="middle" font-weight="bold">generator</text>
+<text x="462.4" y="-17.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5F6B76" text-anchor="middle">produce a model, drawing, code</text>
+<text x="462.4" y="-82.0" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#C8730A" text-anchor="middle" font-weight="bold">LLM</text>
+<circle cx="823.64" cy="-62" r="13" fill="#FCE8CC" stroke="#C8730A" stroke-width="2"/>
+<text x="823.6" y="-57.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#C8730A" text-anchor="middle" font-weight="bold">4</text>
+<text x="823.6" y="-32.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#C8730A" text-anchor="middle" font-weight="bold">checker</text>
+<text x="823.6" y="-17.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5F6B76" text-anchor="middle">review against criteria</text>
+<text x="823.6" y="-82.0" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#C8730A" text-anchor="middle" font-weight="bold">LLM</text>
+<circle cx="992.1999999999999" cy="-62" r="13" fill="#FCE8CC" stroke="#C8730A" stroke-width="2"/>
+<text x="992.2" y="-57.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#C8730A" text-anchor="middle" font-weight="bold">5</text>
+<text x="992.2" y="-32.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#C8730A" text-anchor="middle" font-weight="bold">back door</text>
+<text x="992.2" y="-17.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5F6B76" text-anchor="middle">word the report</text>
+<text x="992.2" y="-82.0" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#C8730A" text-anchor="middle" font-weight="bold">LLM</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="450" viewBox="0 0 980 450" role="img"><title>F2.4 Anatomy of a request and a response: two cards with the Python name of every field</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F2933"/></marker></defs><rect width="980" height="450" fill="#FFFFFF"/>
+<rect x="20" y="50" width="420" height="350" rx="6" fill="#FFFFFF" stroke="#0072B2" stroke-width="2"/>
+<rect x="20" y="50" width="420" height="38" rx="6" fill="#DCEBF7" stroke="#0072B2" stroke-width="2"/>
+<text x="34" y="75" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1F2933" font-weight="bold">The request (your program builds it)</text>
+<text x="34" y="108" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933" font-weight="bold">model name</text>
+<text x="34" y="126" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933">which model answers</text>
+<text x="428" y="108" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">model=MODEL</text>
+<line x1="20" y1="140" x2="440" y2="140" stroke="#5F6B76" stroke-width="0.8"/>
+<text x="34" y="160" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933" font-weight="bold">system instruction</text>
+<text x="34" y="178" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933">task, rules, and style for every turn</text>
+<text x="428" y="160" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">config.system_instruction</text>
+<line x1="20" y1="192" x2="440" y2="192" stroke="#5F6B76" stroke-width="0.8"/>
+<text x="34" y="212" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933" font-weight="bold">contents</text>
+<text x="34" y="230" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933">a list of messages, each with a role</text>
+<text x="428" y="212" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">contents=[Content(role, parts)]</text>
+<line x1="20" y1="244" x2="440" y2="244" stroke="#5F6B76" stroke-width="0.8"/>
+<text x="34" y="264" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933" font-weight="bold">largest output</text>
+<text x="34" y="282" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933">a limit in tokens, thinking included</text>
+<text x="428" y="264" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">config.max_output_tokens</text>
+<line x1="20" y1="296" x2="440" y2="296" stroke="#5F6B76" stroke-width="0.8"/>
+<text x="34" y="316" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933" font-weight="bold">thinking level</text>
+<text x="34" y="334" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933">minimal, low, medium, high</text>
+<text x="428" y="316" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">config.thinking_config</text>
+<line x1="20" y1="348" x2="440" y2="348" stroke="#5F6B76" stroke-width="0.8"/>
+<text x="34" y="368" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933" font-weight="bold">output format</text>
+<text x="34" y="386" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933">plain text today; a form next week</text>
+<text x="428" y="368" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">config.response_mime_type</text>
+<rect x="540" y="50" width="420" height="246" rx="6" fill="#FFFFFF" stroke="#5F6B76" stroke-width="2"/>
+<rect x="540" y="50" width="420" height="38" rx="6" fill="#F1F3F5" stroke="#5F6B76" stroke-width="2"/>
+<text x="554" y="75" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1F2933" font-weight="bold">The response (the service returns it)</text>
+<text x="554" y="108" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933" font-weight="bold">text</text>
+<text x="554" y="126" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933">the answer as a string</text>
+<text x="948" y="108" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">response.text</text>
+<line x1="540" y1="140" x2="960" y2="140" stroke="#5F6B76" stroke-width="0.8"/>
+<text x="554" y="160" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933" font-weight="bold">the model&#x27;s whole reply</text>
+<text x="554" y="178" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933">the message to append to the history</text>
+<text x="948" y="160" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">response.candidates[0].content</text>
+<line x1="540" y1="192" x2="960" y2="192" stroke="#5F6B76" stroke-width="0.8"/>
+<text x="554" y="212" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933" font-weight="bold">stop reason</text>
+<text x="554" y="230" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933">finished, or cut at the limit</text>
+<text x="948" y="212" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">response.candidates[0].finish_reason</text>
+<line x1="540" y1="244" x2="960" y2="244" stroke="#5F6B76" stroke-width="0.8"/>
+<text x="554" y="264" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933" font-weight="bold">token counts</text>
+<text x="554" y="282" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933">input, output, thinking, cached</text>
+<text x="948" y="264" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#5F6B76">response.usage_metadata</text>
+<rect x="452" y="191.0" width="76" height="68" rx="16" fill="#FCE8CC" stroke="#C8730A" stroke-width="2"/>
+<text x="521" y="204.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#C8730A" font-weight="bold">LLM</text>
+<text x="490" y="227.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933">language</text>
+<text x="490" y="242.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933">model</text>
+<path d="M 440,225.0 L 451,225.0" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 528,225.0 L 539,225.0" stroke="#1F2933" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="490" y="179.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1F2933" font-weight="bold">one API call</text>
+<text x="20" y="30" text-anchor="start" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F2933">response = client.models.generate_content(model=MODEL, contents=..., config=...)</text>
+<text x="20" y="434" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933">Nothing else is sent, and nothing is kept by the service after the response.</text>
+</svg>

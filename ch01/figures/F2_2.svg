@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img"><title>F2.2 Attention on one sentence (illustration): arcs from the token it to the earlier tokens, the thickest to beam</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F2933"/></marker></defs><rect width="900" height="300" fill="#FFFFFF"/>
+<path d="M 578,195 C 578,23 50,23 50,195" fill="none" stroke="#C8730A" stroke-width="1.2" stroke-opacity="0.36"/>
+<text x="50" y="249" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#C8730A">0.02</text>
+<path d="M 578,195 C 578,45 138,45 138,195" fill="none" stroke="#C8730A" stroke-width="2.4" stroke-opacity="0.43"/>
+<text x="138" y="249" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#C8730A">0.12</text>
+<path d="M 578,195 C 578,67 226,67 226,195" fill="none" stroke="#C8730A" stroke-width="2.0" stroke-opacity="0.40"/>
+<text x="226" y="249" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#C8730A">0.08</text>
+<path d="M 578,195 C 578,89 314,89 314,195" fill="none" stroke="#C8730A" stroke-width="1.6" stroke-opacity="0.38"/>
+<text x="314" y="249" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#C8730A">0.05</text>
+<path d="M 578,195 C 578,111 402,111 402,195" fill="none" stroke="#C8730A" stroke-width="8.4" stroke-opacity="0.75"/>
+<text x="402" y="249" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#C8730A" font-weight="bold">0.62</text>
+<path d="M 578,195 C 578,133 490,133 490,195" fill="none" stroke="#C8730A" stroke-width="2.3" stroke-opacity="0.42"/>
+<text x="490" y="249" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#C8730A">0.11</text>
+<rect x="12" y="197" width="76" height="32" rx="4" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="50" y="218" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933">The</text>
+<rect x="100" y="197" width="76" height="32" rx="4" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="138" y="218" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933">engineer</text>
+<rect x="188" y="197" width="76" height="32" rx="4" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="226" y="218" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933">replaced</text>
+<rect x="276" y="197" width="76" height="32" rx="4" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="314" y="218" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933">the</text>
+<rect x="364" y="197" width="76" height="32" rx="4" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="402" y="218" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933">beam</text>
+<rect x="452" y="197" width="76" height="32" rx="4" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="490" y="218" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933">because</text>
+<rect x="540" y="197" width="76" height="32" rx="4" fill="#FCE8CC" stroke="#C8730A" stroke-width="2"/>
+<text x="578" y="218" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933" font-weight="bold">it</text>
+<rect x="628" y="197" width="76" height="32" rx="4" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="666" y="218" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933">had</text>
+<rect x="716" y="197" width="76" height="32" rx="4" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="754" y="218" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933">cracked</text>
+<rect x="804" y="197" width="76" height="32" rx="4" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="842" y="218" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1F2933">.</text>
+<text x="578" y="249" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#C8730A" font-weight="bold">this token</text>
+<text x="20" y="277" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1F2933">Under each earlier token: the weight it gets when the model processes &quot;it&quot;. The six weights add to 1.</text>
+<text x="20" y="24" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#5F6B76" font-style="italic">Illustration: these weights are made up to show the idea. They are not read from a model.</text>
+</svg>

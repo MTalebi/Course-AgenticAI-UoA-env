@@ -1,0 +1,117 @@
+{
+ "id": "T5-02",
+ "file": "sketch_02_portal_frame.png",
+ "structure": "E3, the portal frame",
+ "source": "drawn by code in a hand-drawn style (matplotlib xkcd); not a hand sketch",
+ "model": {
+  "nodes": [
+   {
+    "id": "N1",
+    "x_m": 0.0,
+    "y_m": 0.0
+   },
+   {
+    "id": "N2",
+    "x_m": 0.0,
+    "y_m": 4.0
+   },
+   {
+    "id": "N3",
+    "x_m": 6.0,
+    "y_m": 4.0
+   },
+   {
+    "id": "N4",
+    "x_m": 6.0,
+    "y_m": 0.0
+   }
+  ],
+  "members": [
+   {
+    "id": "C1",
+    "start": "N1",
+    "end": "N2",
+    "section": "W250x73",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   },
+   {
+    "id": "B1",
+    "start": "N2",
+    "end": "N3",
+    "section": "W410x60",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   },
+   {
+    "id": "C2",
+    "start": "N4",
+    "end": "N3",
+    "section": "W250x73",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   }
+  ],
+  "supports": [
+   {
+    "node": "N1",
+    "ux": true,
+    "uy": true,
+    "rz": true
+   },
+   {
+    "node": "N4",
+    "ux": true,
+    "uy": true,
+    "rz": true
+   }
+  ],
+  "node_loads": [
+   {
+    "node": "N2",
+    "fx_kN": 40.0,
+    "fy_kN": 0,
+    "mz_kNm": 0
+   }
+  ],
+  "member_loads": [
+   {
+    "member": "B1",
+    "w_kN_m": 24.0
+   }
+  ],
+  "E_MPa": 200000
+ },
+ "solved": {
+  "reactions_kN_kNm": {
+   "N1": {
+    "rx_kN": -3.64884,
+    "ry_kN": 60.228,
+    "mz_kNm": 23.0851
+   },
+   "N4": {
+    "rx_kN": -36.3512,
+    "ry_kN": 83.772,
+    "mz_kNm": 66.2827
+   }
+  },
+  "sum_of_reactions_kN": {
+   "rx_kN": -40.0,
+   "ry_kN": 144.0
+  },
+  "displacements_mm": {
+   "N2": {
+    "ux_mm": 6.4373,
+    "uy_mm": -0.129658
+   }
+  },
+  "largest_displacement": {
+   "node": "N2",
+   "mm": 6.43861
+  },
+  "equilibrium_error_kN": 0.0
+ }
+}

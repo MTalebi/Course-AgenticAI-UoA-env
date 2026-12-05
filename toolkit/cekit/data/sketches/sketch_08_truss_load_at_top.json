@@ -1,0 +1,162 @@
+{
+ "id": "T5-08",
+ "file": "sketch_08_truss_load_at_top.png",
+ "structure": "variation: the Warren truss with the load at a top joint",
+ "source": "drawn by code in a hand-drawn style (matplotlib xkcd); not a hand sketch",
+ "model": {
+  "nodes": [
+   {
+    "id": "N1",
+    "x_m": 0.0,
+    "y_m": 0.0
+   },
+   {
+    "id": "N2",
+    "x_m": 4.0,
+    "y_m": 0.0
+   },
+   {
+    "id": "N3",
+    "x_m": 8.0,
+    "y_m": 0.0
+   },
+   {
+    "id": "N4",
+    "x_m": 2.0,
+    "y_m": 3.0
+   },
+   {
+    "id": "N5",
+    "x_m": 6.0,
+    "y_m": 3.0
+   }
+  ],
+  "members": [
+   {
+    "id": "N1-N2",
+    "start": "N1",
+    "end": "N2",
+    "section": "BAR-2000",
+    "kind": "truss",
+    "A_mm2": 2000.0,
+    "I_mm4": null
+   },
+   {
+    "id": "N2-N3",
+    "start": "N2",
+    "end": "N3",
+    "section": "BAR-2000",
+    "kind": "truss",
+    "A_mm2": 2000.0,
+    "I_mm4": null
+   },
+   {
+    "id": "N4-N5",
+    "start": "N4",
+    "end": "N5",
+    "section": "BAR-2000",
+    "kind": "truss",
+    "A_mm2": 2000.0,
+    "I_mm4": null
+   },
+   {
+    "id": "N1-N4",
+    "start": "N1",
+    "end": "N4",
+    "section": "BAR-2000",
+    "kind": "truss",
+    "A_mm2": 2000.0,
+    "I_mm4": null
+   },
+   {
+    "id": "N4-N2",
+    "start": "N4",
+    "end": "N2",
+    "section": "BAR-2000",
+    "kind": "truss",
+    "A_mm2": 2000.0,
+    "I_mm4": null
+   },
+   {
+    "id": "N2-N5",
+    "start": "N2",
+    "end": "N5",
+    "section": "BAR-2000",
+    "kind": "truss",
+    "A_mm2": 2000.0,
+    "I_mm4": null
+   },
+   {
+    "id": "N5-N3",
+    "start": "N5",
+    "end": "N3",
+    "section": "BAR-2000",
+    "kind": "truss",
+    "A_mm2": 2000.0,
+    "I_mm4": null
+   }
+  ],
+  "supports": [
+   {
+    "node": "N1",
+    "ux": true,
+    "uy": true,
+    "rz": false
+   },
+   {
+    "node": "N3",
+    "ux": false,
+    "uy": true,
+    "rz": false
+   }
+  ],
+  "node_loads": [
+   {
+    "node": "N5",
+    "fx_kN": 0.0,
+    "fy_kN": -80.0,
+    "mz_kNm": 0
+   }
+  ],
+  "member_loads": [],
+  "E_MPa": 200000
+ },
+ "solved": {
+  "reactions_kN_kNm": {
+   "N1": {
+    "rx_kN": 0.0,
+    "ry_kN": 20.0,
+    "mz_kNm": 0.0
+   },
+   "N3": {
+    "rx_kN": 0.0,
+    "ry_kN": 60.0,
+    "mz_kNm": 0.0
+   }
+  },
+  "sum_of_reactions_kN": {
+   "rx_kN": 0.0,
+   "ry_kN": 80.0
+  },
+  "displacements_mm": {
+   "N5": {
+    "ux_mm": 0.0666667,
+    "uy_mm": -1.09231
+   }
+  },
+  "largest_displacement": {
+   "node": "N5",
+   "mm": 1.09435
+  },
+  "equilibrium_error_kN": 0.0,
+  "member_tension_kN": {
+   "N1-N2": 13.3333,
+   "N2-N3": 40.0,
+   "N4-N5": -26.6667,
+   "N1-N4": -24.037,
+   "N4-N2": 24.037,
+   "N2-N5": -24.037,
+   "N5-N3": -72.111
+  }
+ }
+}

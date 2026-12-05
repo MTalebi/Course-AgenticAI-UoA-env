@@ -1,0 +1,73 @@
+{
+ "id": "T5-07",
+ "file": "sketch_07_cantilever.png",
+ "structure": "variation: a cantilever with a tip load",
+ "source": "drawn by code in a hand-drawn style (matplotlib xkcd); not a hand sketch",
+ "model": {
+  "nodes": [
+   {
+    "id": "N1",
+    "x_m": 0.0,
+    "y_m": 0.0
+   },
+   {
+    "id": "N2",
+    "x_m": 3.0,
+    "y_m": 0.0
+   }
+  ],
+  "members": [
+   {
+    "id": "B1",
+    "start": "N1",
+    "end": "N2",
+    "section": "W410x46",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   }
+  ],
+  "supports": [
+   {
+    "node": "N1",
+    "ux": true,
+    "uy": true,
+    "rz": true
+   }
+  ],
+  "node_loads": [
+   {
+    "node": "N2",
+    "fx_kN": 0.0,
+    "fy_kN": -10.0,
+    "mz_kNm": 0
+   }
+  ],
+  "member_loads": [],
+  "E_MPa": 200000
+ },
+ "solved": {
+  "reactions_kN_kNm": {
+   "N1": {
+    "rx_kN": 0.0,
+    "ry_kN": 10.0,
+    "mz_kNm": 30.0
+   }
+  },
+  "sum_of_reactions_kN": {
+   "rx_kN": 0.0,
+   "ry_kN": 10.0
+  },
+  "displacements_mm": {
+   "N2": {
+    "ux_mm": 0.0,
+    "uy_mm": -2.88301
+   }
+  },
+  "largest_displacement": {
+   "node": "N2",
+   "mm": 2.88301
+  },
+  "equilibrium_error_kN": 0.0
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "clause": "3.1",
+  "title": "Uses and live loads (Mini Design Guide, a teaching document; not the building code's values; not for design)",
+  "uses": [
+    {"use": "residential", "live_load_kPa": 1.9},
+    {"use": "office", "live_load_kPa": 2.4},
+    {"use": "classroom", "live_load_kPa": 2.4},
+    {"use": "assembly", "live_load_kPa": 4.8},
+    {"use": "retail", "live_load_kPa": 4.8},
+    {"use": "corridor_or_exit", "live_load_kPa": 4.8},
+    {"use": "light_storage", "live_load_kPa": 4.8},
+    {"use": "heavy_storage", "live_load_kPa": 7.2},
+    {"use": "mechanical_room", "live_load_kPa": 3.6},
+    {"use": "parking_for_cars", "live_load_kPa": 2.4},
+    {"use": "roof_without_access", "live_load_kPa": 1.0}
+  ]
+}

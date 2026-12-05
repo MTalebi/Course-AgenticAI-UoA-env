@@ -1,0 +1,240 @@
+{
+ "id": "sheet_12",
+ "file": "sheet_12.png",
+ "part": "test",
+ "title": "GIRDER G2",
+ "image_width_px": 1400,
+ "image_height_px": 1000,
+ "b_mm": 400,
+ "h_mm": 800,
+ "cover_mm": 40,
+ "stirrup": "15M",
+ "stirrup_spacing_mm": 300,
+ "stirrup_callout": "15M @ 300",
+ "bottom_bars": {
+  "count": 4,
+  "size": "30M",
+  "callout": "4-30M BOT"
+ },
+ "top_bars": {
+  "count": 2,
+  "size": "20M",
+  "callout": "2-20M TOP"
+ },
+ "bar_count": 6,
+ "bars": [
+  {
+   "position": "bottom",
+   "size": "30M",
+   "cx_px": 569.24,
+   "cy_px": 765.9,
+   "diameter_px": 20.93
+  },
+  {
+   "position": "bottom",
+   "size": "30M",
+   "cx_px": 629.46,
+   "cy_px": 766.64,
+   "diameter_px": 20.93
+  },
+  {
+   "position": "bottom",
+   "size": "30M",
+   "cx_px": 689.68,
+   "cy_px": 767.38,
+   "diameter_px": 20.93
+  },
+  {
+   "position": "bottom",
+   "size": "30M",
+   "cx_px": 749.9,
+   "cy_px": 768.11,
+   "diameter_px": 20.93
+  },
+  {
+   "position": "top",
+   "size": "20M",
+   "cx_px": 571.28,
+   "cy_px": 301.58,
+   "diameter_px": 13.65
+  },
+  {
+   "position": "top",
+   "size": "20M",
+   "cx_px": 759.21,
+   "cy_px": 303.88,
+   "diameter_px": 13.65
+  }
+ ],
+ "clear_spacing_mm": 56.13,
+ "px_per_mm": 0.7,
+ "rotation_deg": 0.7,
+ "section_box_px": [
+  517,
+  253,
+  809,
+  821
+ ],
+ "section_box_2d": [
+  253,
+  369,
+  821,
+  578
+ ],
+ "marks": {
+  "section_outline": {
+   "box_px": [
+    517,
+    253,
+    809,
+    821
+   ],
+   "box_2d": [
+    253,
+    369,
+    821,
+    578
+   ]
+  },
+  "bar_callout": {
+   "box_px": [
+    878,
+    727,
+    978,
+    746
+   ],
+   "box_2d": [
+    727,
+    627,
+    746,
+    699
+   ]
+  },
+  "width_label": {
+   "box_px": [
+    650,
+    172,
+    684,
+    190
+   ],
+   "box_2d": [
+    172,
+    464,
+    190,
+    489
+   ]
+  },
+  "depth_label": {
+   "box_px": [
+    436,
+    518,
+    454,
+    551
+   ],
+   "box_2d": [
+    518,
+    311,
+    551,
+    325
+   ]
+  }
+ },
+ "fc_MPa": 35,
+ "fy_MPa": 400,
+ "As_mm2": 2800,
+ "d_mm": 729.05,
+ "Mr_kNm": 631.61,
+ "other_circles": [
+  {
+   "kind": "dimension dot",
+   "cx_px": 526.5,
+   "cy_px": 199.0,
+   "diameter_px": 8.4,
+   "filled": true
+  },
+  {
+   "kind": "dimension dot",
+   "cx_px": 806.48,
+   "cy_px": 202.42,
+   "diameter_px": 8.4,
+   "filled": true
+  },
+  {
+   "kind": "dimension dot",
+   "cx_px": 467.82,
+   "cy_px": 254.29,
+   "diameter_px": 8.4,
+   "filled": true
+  },
+  {
+   "kind": "dimension dot",
+   "cx_px": 460.98,
+   "cy_px": 814.25,
+   "diameter_px": 8.4,
+   "filled": true
+  },
+  {
+   "kind": "grid bubble",
+   "cx_px": 1139.41,
+   "cy_px": 134.46,
+   "diameter_px": 49.8,
+   "filled": false
+  },
+  {
+   "kind": "grid bubble",
+   "cx_px": 1259.4,
+   "cy_px": 135.92,
+   "diameter_px": 49.8,
+   "filled": false
+  },
+  {
+   "kind": "section-cut symbol",
+   "cx_px": 1142.01,
+   "cy_px": 345.31,
+   "diameter_px": 43.62,
+   "filled": false
+  },
+  {
+   "kind": "bar of the small detail",
+   "cx_px": 1162.39,
+   "cy_px": 541.86,
+   "diameter_px": 11.0,
+   "filled": true
+  },
+  {
+   "kind": "bar of the small detail",
+   "cx_px": 1161.65,
+   "cy_px": 602.85,
+   "diameter_px": 11.0,
+   "filled": true
+  },
+  {
+   "kind": "bar of the small detail",
+   "cx_px": 1223.39,
+   "cy_px": 542.6,
+   "diameter_px": 11.0,
+   "filled": true
+  },
+  {
+   "kind": "bar of the small detail",
+   "cx_px": 1222.64,
+   "cy_px": 603.6,
+   "diameter_px": 11.0,
+   "filled": true
+  },
+  {
+   "kind": "detail marker",
+   "cx_px": 110.3,
+   "cy_px": 380.56,
+   "diameter_px": 36.16,
+   "filled": false
+  }
+ ],
+ "style": {
+  "font": "DejaVu Serif",
+  "line_weight_factor": 0.9,
+  "layout": "center",
+  "seed": 7902
+ },
+ "conventions": "Pixel boxes are [left, top, right, bottom]; box_2d is [ymin, xmin, ymax, xmax] on 0 to 1000. Pixel centers are at whole numbers, origin top left. section_box_px is the upright box around the outer edge of the outline, plus 2 px on each side."
+}

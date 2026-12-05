@@ -1,0 +1,42 @@
+{
+ "file": "section_table_photo.png",
+ "source": "drawn and warped by code (book/ch03/make_data.py); not a photograph",
+ "rows": [
+  {
+   "section": "W200x36",
+   "mass_kg_m": 35.7,
+   "depth_mm": 201,
+   "Ix_1e6_mm4": 34.4
+  },
+  {
+   "section": "W250x33",
+   "mass_kg_m": 32.7,
+   "depth_mm": 259,
+   "Ix_1e6_mm4": 49.1
+  },
+  {
+   "section": "W310x39",
+   "mass_kg_m": 38.7,
+   "depth_mm": 310,
+   "Ix_1e6_mm4": 84.9
+  },
+  {
+   "section": "W360x45",
+   "mass_kg_m": 44.6,
+   "depth_mm": 351,
+   "Ix_1e6_mm4": 121.1
+  },
+  {
+   "section": "W410x46",
+   "mass_kg_m": 46.1,
+   "depth_mm": 404,
+   "Ix_1e6_mm4": 156.1
+  },
+  {
+   "section": "W410x60",
+   "mass_kg_m": 59.5,
+   "depth_mm": 406,
+   "Ix_1e6_mm4": 215.6
+  }
+ ]
+}

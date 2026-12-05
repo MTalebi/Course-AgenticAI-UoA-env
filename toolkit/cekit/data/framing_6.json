@@ -1,0 +1,1251 @@
+{
+  "id": "T8",
+  "description": "6 descriptions of a floor framing in words (example E6): 4 symmetric bays and 2 off-center bays in which the use of a panel decides its live load. F1 is example E6 and F5 is example E6b; they are the development part (2 cases), the other four are the test part. truth.elements and truth.edges follow cekit.graphs.Element and SupportEdge ('supported is supported by by'; at_m is measured from the first end of the member below). truth.uses holds the use key of each panel where the text gives a use and no load; truth.live_load_kPa is then looked up by cekit.guide.live_load_kPa. truth.panel_loads_kPa is 1.25 dead + 1.5 live. truth.column_loads_kN comes from the lever rule: a panel gives half to each beam, a beam or girder passes each load to its two ends by position. Teaching data: not for design.",
+  "generated_by": "Course_Materials/tools/make_testsets.py",
+  "development": [
+    {
+      "id": "F1",
+      "kind": "symmetric",
+      "text": "A floor bay is 6 m by 8 m. Two slab panels S1 and S2, each 3 m by 8 m, span 3 m between three beams B1, B2, B3 (each 8 m long; B2 is the middle one). B1 and B3 lie on the column lines and frame directly into the corner columns: B1 into C1 and C3, B3 into C2 and C4. B2 frames into two girders G1 and G2 (each 6 m long, one at each end), at their midspan, 3 m from the first end of each. The girders sit on the four corner columns: G1 on C1 and C2, G2 on C3 and C4. Dead load 4.0 kPa, which includes the framing's own weight. Live load 2.4 kPa.",
+      "truth": {
+        "elements": [
+          {
+            "id": "S1",
+            "kind": "panel",
+            "length_m": 8.0,
+            "width_m": 3.0,
+            "use": null
+          },
+          {
+            "id": "S2",
+            "kind": "panel",
+            "length_m": 8.0,
+            "width_m": 3.0,
+            "use": null
+          },
+          {
+            "id": "B1",
+            "kind": "beam",
+            "length_m": 8.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "B2",
+            "kind": "beam",
+            "length_m": 8.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "B3",
+            "kind": "beam",
+            "length_m": 8.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "G1",
+            "kind": "girder",
+            "length_m": 6.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "G2",
+            "kind": "girder",
+            "length_m": 6.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C1",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C2",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C3",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C4",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          }
+        ],
+        "edges": [
+          {
+            "supported": "S1",
+            "by": "B1",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "S1",
+            "by": "B2",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "S2",
+            "by": "B2",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "S2",
+            "by": "B3",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "B1",
+            "by": "C1",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "B1",
+            "by": "C3",
+            "end": "second",
+            "at_m": null
+          },
+          {
+            "supported": "B3",
+            "by": "C2",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "B3",
+            "by": "C4",
+            "end": "second",
+            "at_m": null
+          },
+          {
+            "supported": "B2",
+            "by": "G1",
+            "end": "first",
+            "at_m": 3.0
+          },
+          {
+            "supported": "B2",
+            "by": "G2",
+            "end": "second",
+            "at_m": 3.0
+          },
+          {
+            "supported": "G1",
+            "by": "C1",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "G1",
+            "by": "C2",
+            "end": "second",
+            "at_m": null
+          },
+          {
+            "supported": "G2",
+            "by": "C3",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "G2",
+            "by": "C4",
+            "end": "second",
+            "at_m": null
+          }
+        ],
+        "stated": {
+          "dead_kPa": 4.0,
+          "live_kPa": {
+            "S1": 2.4,
+            "S2": 2.4
+          }
+        },
+        "uses": {
+          "S1": null,
+          "S2": null
+        },
+        "live_load_kPa": {
+          "S1": 2.4,
+          "S2": 2.4
+        },
+        "panel_loads_kPa": {
+          "S1": 8.6,
+          "S2": 8.6
+        },
+        "element_loads_kN": {
+          "S1": 206.4,
+          "S2": 206.4,
+          "B1": 103.2,
+          "B2": 206.4,
+          "B3": 103.2,
+          "G1": 103.2,
+          "G2": 103.2
+        },
+        "column_loads_kN": {
+          "C1": 103.2,
+          "C2": 103.2,
+          "C3": 103.2,
+          "C4": 103.2
+        },
+        "total_kN": 412.8
+      }
+    },
+    {
+      "id": "F5",
+      "kind": "off_center",
+      "text": "A floor bay is 6 m by 8 m. Three beams B1, B2, B3, each 8 m long, carry two slab panels. B1 and B3 lie on the column lines and frame directly into the corner columns: B1 into C1 and C3, B3 into C2 and C4. B2 frames into two girders G1 and G2 (each 6 m long), 2 m from the C1 side: it lands on G1 at 2 m from C1 and on G2 at 2 m from C3. G1 sits on C1 and C2, G2 on C3 and C4. Panel S1, between B1 and B2, is 2 m by 8 m and is office floor. Panel S2, between B2 and B3, is 4 m by 8 m and is a storage area for boxed files on shelving up to 2.1 m high. Dead load 4.0 kPa, which includes the framing's own weight.",
+      "truth": {
+        "elements": [
+          {
+            "id": "S1",
+            "kind": "panel",
+            "length_m": 8.0,
+            "width_m": 2.0,
+            "use": "office"
+          },
+          {
+            "id": "S2",
+            "kind": "panel",
+            "length_m": 8.0,
+            "width_m": 4.0,
+            "use": "light_storage"
+          },
+          {
+            "id": "B1",
+            "kind": "beam",
+            "length_m": 8.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "B2",
+            "kind": "beam",
+            "length_m": 8.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "B3",
+            "kind": "beam",
+            "length_m": 8.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "G1",
+            "kind": "girder",
+            "length_m": 6.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "G2",
+            "kind": "girder",
+            "length_m": 6.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C1",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C2",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C3",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C4",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          }
+        ],
+        "edges": [
+          {
+            "supported": "S1",
+            "by": "B1",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "S1",
+            "by": "B2",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "S2",
+            "by": "B2",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "S2",
+            "by": "B3",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "B1",
+            "by": "C1",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "B1",
+            "by": "C3",
+            "end": "second",
+            "at_m": null
+          },
+          {
+            "supported": "B3",
+            "by": "C2",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "B3",
+            "by": "C4",
+            "end": "second",
+            "at_m": null
+          },
+          {
+            "supported": "B2",
+            "by": "G1",
+            "end": "first",
+            "at_m": 2.0
+          },
+          {
+            "supported": "B2",
+            "by": "G2",
+            "end": "second",
+            "at_m": 2.0
+          },
+          {
+            "supported": "G1",
+            "by": "C1",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "G1",
+            "by": "C2",
+            "end": "second",
+            "at_m": null
+          },
+          {
+            "supported": "G2",
+            "by": "C3",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "G2",
+            "by": "C4",
+            "end": "second",
+            "at_m": null
+          }
+        ],
+        "stated": {
+          "dead_kPa": 4.0,
+          "live_kPa": {
+            "S1": null,
+            "S2": null
+          }
+        },
+        "uses": {
+          "S1": "office",
+          "S2": "light_storage"
+        },
+        "live_load_kPa": {
+          "S1": 2.4,
+          "S2": 4.8
+        },
+        "panel_loads_kPa": {
+          "S1": 8.6,
+          "S2": 12.2
+        },
+        "element_loads_kN": {
+          "S1": 137.6,
+          "S2": 390.4,
+          "B1": 68.8,
+          "B2": 264.0,
+          "B3": 195.2,
+          "G1": 132.0,
+          "G2": 132.0
+        },
+        "column_loads_kN": {
+          "C1": 122.4,
+          "C2": 141.6,
+          "C3": 122.4,
+          "C4": 141.6
+        },
+        "total_kN": 528.0
+      }
+    }
+  ],
+  "test": [
+    {
+      "id": "F2",
+      "kind": "symmetric",
+      "text": "Framing of one bay, 7.5 m by 9 m. Girders G1 and G2 are 7.5 m long; G1 sits on columns C1 and C2 and G2 on columns C3 and C4. Three beams, each 9 m long, run the other way. B1 frames into columns C1 and C3 and B3 into columns C2 and C4. B2 is the middle beam and lands on G1 and G2 at midspan, 3.75 m from C1 and from C3. Slab panel S1 (3.75 m by 9 m) spans between B1 and B2, and slab panel S2 (3.75 m by 9 m) between B2 and B3. Dead load 3.5 kPa all in, live load 4.8 kPa on both panels.",
+      "truth": {
+        "elements": [
+          {
+            "id": "S1",
+            "kind": "panel",
+            "length_m": 9.0,
+            "width_m": 3.75,
+            "use": null
+          },
+          {
+            "id": "S2",
+            "kind": "panel",
+            "length_m": 9.0,
+            "width_m": 3.75,
+            "use": null
+          },
+          {
+            "id": "B1",
+            "kind": "beam",
+            "length_m": 9.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "B2",
+            "kind": "beam",
+            "length_m": 9.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "B3",
+            "kind": "beam",
+            "length_m": 9.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "G1",
+            "kind": "girder",
+            "length_m": 7.5,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "G2",
+            "kind": "girder",
+            "length_m": 7.5,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C1",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C2",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C3",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C4",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          }
+        ],
+        "edges": [
+          {
+            "supported": "S1",
+            "by": "B1",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "S1",
+            "by": "B2",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "S2",
+            "by": "B2",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "S2",
+            "by": "B3",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "B1",
+            "by": "C1",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "B1",
+            "by": "C3",
+            "end": "second",
+            "at_m": null
+          },
+          {
+            "supported": "B3",
+            "by": "C2",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "B3",
+            "by": "C4",
+            "end": "second",
+            "at_m": null
+          },
+          {
+            "supported": "B2",
+            "by": "G1",
+            "end": "first",
+            "at_m": 3.75
+          },
+          {
+            "supported": "B2",
+            "by": "G2",
+            "end": "second",
+            "at_m": 3.75
+          },
+          {
+            "supported": "G1",
+            "by": "C1",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "G1",
+            "by": "C2",
+            "end": "second",
+            "at_m": null
+          },
+          {
+            "supported": "G2",
+            "by": "C3",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "G2",
+            "by": "C4",
+            "end": "second",
+            "at_m": null
+          }
+        ],
+        "stated": {
+          "dead_kPa": 3.5,
+          "live_kPa": {
+            "S1": 4.8,
+            "S2": 4.8
+          }
+        },
+        "uses": {
+          "S1": null,
+          "S2": null
+        },
+        "live_load_kPa": {
+          "S1": 4.8,
+          "S2": 4.8
+        },
+        "panel_loads_kPa": {
+          "S1": 11.575,
+          "S2": 11.575
+        },
+        "element_loads_kN": {
+          "S1": 390.656,
+          "S2": 390.656,
+          "B1": 195.328,
+          "B2": 390.656,
+          "B3": 195.328,
+          "G1": 195.328,
+          "G2": 195.328
+        },
+        "column_loads_kN": {
+          "C1": 195.328,
+          "C2": 195.328,
+          "C3": 195.328,
+          "C4": 195.328
+        },
+        "total_kN": 781.312
+      }
+    },
+    {
+      "id": "F3",
+      "kind": "symmetric",
+      "text": "Mezzanine bay, 8 m by 10 m, used on both sides for cartons on shelving up to 2.2 m high. Columns C1, C2, C3, C4 stand at the corners. Girder G1 (8 m) spans from C1 to C2 and girder G2 (8 m) from C3 to C4. Beam B1 (10 m) spans from C1 to C3 and beam B3 (10 m) from C2 to C4. Beam B2 (10 m) spans from G1 to G2 and meets each girder 4 m from its first column (C1 on G1, C3 on G2). Deck panel S1, 4 m by 10 m, is carried by B1 and B2; deck panel S2, 4 m by 10 m, by B2 and B3. Dead load 4.5 kPa including the steel.",
+      "truth": {
+        "elements": [
+          {
+            "id": "S1",
+            "kind": "panel",
+            "length_m": 10.0,
+            "width_m": 4.0,
+            "use": "light_storage"
+          },
+          {
+            "id": "S2",
+            "kind": "panel",
+            "length_m": 10.0,
+            "width_m": 4.0,
+            "use": "light_storage"
+          },
+          {
+            "id": "B1",
+            "kind": "beam",
+            "length_m": 10.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "B2",
+            "kind": "beam",
+            "length_m": 10.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "B3",
+            "kind": "beam",
+            "length_m": 10.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "G1",
+            "kind": "girder",
+            "length_m": 8.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "G2",
+            "kind": "girder",
+            "length_m": 8.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C1",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C2",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C3",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C4",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          }
+        ],
+        "edges": [
+          {
+            "supported": "S1",
+            "by": "B1",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "S1",
+            "by": "B2",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "S2",
+            "by": "B2",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "S2",
+            "by": "B3",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "B1",
+            "by": "C1",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "B1",
+            "by": "C3",
+            "end": "second",
+            "at_m": null
+          },
+          {
+            "supported": "B3",
+            "by": "C2",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "B3",
+            "by": "C4",
+            "end": "second",
+            "at_m": null
+          },
+          {
+            "supported": "B2",
+            "by": "G1",
+            "end": "first",
+            "at_m": 4.0
+          },
+          {
+            "supported": "B2",
+            "by": "G2",
+            "end": "second",
+            "at_m": 4.0
+          },
+          {
+            "supported": "G1",
+            "by": "C1",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "G1",
+            "by": "C2",
+            "end": "second",
+            "at_m": null
+          },
+          {
+            "supported": "G2",
+            "by": "C3",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "G2",
+            "by": "C4",
+            "end": "second",
+            "at_m": null
+          }
+        ],
+        "stated": {
+          "dead_kPa": 4.5,
+          "live_kPa": {
+            "S1": null,
+            "S2": null
+          }
+        },
+        "uses": {
+          "S1": "light_storage",
+          "S2": "light_storage"
+        },
+        "live_load_kPa": {
+          "S1": 4.8,
+          "S2": 4.8
+        },
+        "panel_loads_kPa": {
+          "S1": 12.825,
+          "S2": 12.825
+        },
+        "element_loads_kN": {
+          "S1": 513.0,
+          "S2": 513.0,
+          "B1": 256.5,
+          "B2": 513.0,
+          "B3": 256.5,
+          "G1": 256.5,
+          "G2": 256.5
+        },
+        "column_loads_kN": {
+          "C1": 256.5,
+          "C2": 256.5,
+          "C3": 256.5,
+          "C4": 256.5
+        },
+        "total_kN": 1026.0
+      }
+    },
+    {
+      "id": "F4",
+      "kind": "symmetric",
+      "text": "Starting from the bottom: four columns C1 to C4. G1 is a 5 m girder on C1 and C2. G2 is a 5 m girder on C3 and C4. On top of the girders, at 2.5 m from C1 and from C3, sits beam B2, 7.2 m long. Beams B1 and B3, also 7.2 m long, are on the column lines: B1 between C1 and C3, B3 between C2 and C4. The floor is two panels, S1 between B1 and B2 and S2 between B2 and B3, each 2.5 m wide and 7.2 m long. Both panels are the floor of the caretaker's suite. Dead load 3.2 kPa with the framing.",
+      "truth": {
+        "elements": [
+          {
+            "id": "S1",
+            "kind": "panel",
+            "length_m": 7.2,
+            "width_m": 2.5,
+            "use": "residential"
+          },
+          {
+            "id": "S2",
+            "kind": "panel",
+            "length_m": 7.2,
+            "width_m": 2.5,
+            "use": "residential"
+          },
+          {
+            "id": "B1",
+            "kind": "beam",
+            "length_m": 7.2,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "B2",
+            "kind": "beam",
+            "length_m": 7.2,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "B3",
+            "kind": "beam",
+            "length_m": 7.2,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "G1",
+            "kind": "girder",
+            "length_m": 5.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "G2",
+            "kind": "girder",
+            "length_m": 5.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C1",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C2",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C3",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C4",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          }
+        ],
+        "edges": [
+          {
+            "supported": "S1",
+            "by": "B1",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "S1",
+            "by": "B2",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "S2",
+            "by": "B2",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "S2",
+            "by": "B3",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "B1",
+            "by": "C1",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "B1",
+            "by": "C3",
+            "end": "second",
+            "at_m": null
+          },
+          {
+            "supported": "B3",
+            "by": "C2",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "B3",
+            "by": "C4",
+            "end": "second",
+            "at_m": null
+          },
+          {
+            "supported": "B2",
+            "by": "G1",
+            "end": "first",
+            "at_m": 2.5
+          },
+          {
+            "supported": "B2",
+            "by": "G2",
+            "end": "second",
+            "at_m": 2.5
+          },
+          {
+            "supported": "G1",
+            "by": "C1",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "G1",
+            "by": "C2",
+            "end": "second",
+            "at_m": null
+          },
+          {
+            "supported": "G2",
+            "by": "C3",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "G2",
+            "by": "C4",
+            "end": "second",
+            "at_m": null
+          }
+        ],
+        "stated": {
+          "dead_kPa": 3.2,
+          "live_kPa": {
+            "S1": null,
+            "S2": null
+          }
+        },
+        "uses": {
+          "S1": "residential",
+          "S2": "residential"
+        },
+        "live_load_kPa": {
+          "S1": 1.9,
+          "S2": 1.9
+        },
+        "panel_loads_kPa": {
+          "S1": 6.85,
+          "S2": 6.85
+        },
+        "element_loads_kN": {
+          "S1": 123.3,
+          "S2": 123.3,
+          "B1": 61.65,
+          "B2": 123.3,
+          "B3": 61.65,
+          "G1": 61.65,
+          "G2": 61.65
+        },
+        "column_loads_kN": {
+          "C1": 61.65,
+          "C2": 61.65,
+          "C3": 61.65,
+          "C4": 61.65
+        },
+        "total_kN": 246.6
+      }
+    },
+    {
+      "id": "F6",
+      "kind": "off_center",
+      "text": "Bay 9 m by 7.5 m at the mezzanine. Girders G1 (on columns C1 and C2) and G2 (on columns C3 and C4) are 9 m long. Beams B1, B2, and B3 are 7.5 m long. B1 frames into C1 and C3, B3 into C2 and C4. B2 is not in the middle: it lands on each girder 3 m from its first column, C1 on G1 and C3 on G2. Panel S1 (3 m by 7.5 m, between B1 and B2) holds palletized stock. Panel S2 (6 m by 7.5 m, between B2 and B3) is open-plan office. Dead load 3.8 kPa including the framing.",
+      "truth": {
+        "elements": [
+          {
+            "id": "S1",
+            "kind": "panel",
+            "length_m": 7.5,
+            "width_m": 3.0,
+            "use": "heavy_storage"
+          },
+          {
+            "id": "S2",
+            "kind": "panel",
+            "length_m": 7.5,
+            "width_m": 6.0,
+            "use": "office"
+          },
+          {
+            "id": "B1",
+            "kind": "beam",
+            "length_m": 7.5,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "B2",
+            "kind": "beam",
+            "length_m": 7.5,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "B3",
+            "kind": "beam",
+            "length_m": 7.5,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "G1",
+            "kind": "girder",
+            "length_m": 9.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "G2",
+            "kind": "girder",
+            "length_m": 9.0,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C1",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C2",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C3",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          },
+          {
+            "id": "C4",
+            "kind": "column",
+            "length_m": null,
+            "width_m": null,
+            "use": null
+          }
+        ],
+        "edges": [
+          {
+            "supported": "S1",
+            "by": "B1",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "S1",
+            "by": "B2",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "S2",
+            "by": "B2",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "S2",
+            "by": "B3",
+            "end": null,
+            "at_m": null
+          },
+          {
+            "supported": "B1",
+            "by": "C1",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "B1",
+            "by": "C3",
+            "end": "second",
+            "at_m": null
+          },
+          {
+            "supported": "B3",
+            "by": "C2",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "B3",
+            "by": "C4",
+            "end": "second",
+            "at_m": null
+          },
+          {
+            "supported": "B2",
+            "by": "G1",
+            "end": "first",
+            "at_m": 3.0
+          },
+          {
+            "supported": "B2",
+            "by": "G2",
+            "end": "second",
+            "at_m": 3.0
+          },
+          {
+            "supported": "G1",
+            "by": "C1",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "G1",
+            "by": "C2",
+            "end": "second",
+            "at_m": null
+          },
+          {
+            "supported": "G2",
+            "by": "C3",
+            "end": "first",
+            "at_m": null
+          },
+          {
+            "supported": "G2",
+            "by": "C4",
+            "end": "second",
+            "at_m": null
+          }
+        ],
+        "stated": {
+          "dead_kPa": 3.8,
+          "live_kPa": {
+            "S1": null,
+            "S2": null
+          }
+        },
+        "uses": {
+          "S1": "heavy_storage",
+          "S2": "office"
+        },
+        "live_load_kPa": {
+          "S1": 7.2,
+          "S2": 2.4
+        },
+        "panel_loads_kPa": {
+          "S1": 15.55,
+          "S2": 8.35
+        },
+        "element_loads_kN": {
+          "S1": 349.875,
+          "S2": 375.75,
+          "B1": 174.938,
+          "B2": 362.812,
+          "B3": 187.875,
+          "G1": 181.406,
+          "G2": 181.406
+        },
+        "column_loads_kN": {
+          "C1": 208.406,
+          "C2": 154.406,
+          "C3": 208.406,
+          "C4": 154.406
+        },
+        "total_kN": 725.625
+      }
+    }
+  ]
+}

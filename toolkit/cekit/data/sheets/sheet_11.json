@@ -1,0 +1,229 @@
+{
+ "id": "sheet_11",
+ "file": "sheet_11.png",
+ "part": "test",
+ "title": "BEAM B8",
+ "image_width_px": 1400,
+ "image_height_px": 1000,
+ "b_mm": 450,
+ "h_mm": 650,
+ "cover_mm": 50,
+ "stirrup": "10M",
+ "stirrup_spacing_mm": 200,
+ "stirrup_callout": "10M @ 200",
+ "bottom_bars": {
+  "count": 5,
+  "size": "25M",
+  "callout": "5-25M BOT"
+ },
+ "top_bars": null,
+ "bar_count": 5,
+ "bars": [
+  {
+   "position": "bottom",
+   "size": "25M",
+   "cx_px": 844.51,
+   "cy_px": 681.57,
+   "diameter_px": 18.9
+  },
+  {
+   "position": "bottom",
+   "size": "25M",
+   "cx_px": 901.16,
+   "cy_px": 680.58,
+   "diameter_px": 18.9
+  },
+  {
+   "position": "bottom",
+   "size": "25M",
+   "cx_px": 957.81,
+   "cy_px": 679.59,
+   "diameter_px": 18.9
+  },
+  {
+   "position": "bottom",
+   "size": "25M",
+   "cx_px": 1014.47,
+   "cy_px": 678.6,
+   "diameter_px": 18.9
+  },
+  {
+   "position": "bottom",
+   "size": "25M",
+   "cx_px": 1071.12,
+   "cy_px": 677.61,
+   "diameter_px": 18.9
+  }
+ ],
+ "clear_spacing_mm": 50.35,
+ "px_per_mm": 0.75,
+ "rotation_deg": -1.0,
+ "section_box_px": [
+  780,
+  243,
+  1131,
+  741
+ ],
+ "section_box_2d": [
+  243,
+  557,
+  741,
+  808
+ ],
+ "marks": {
+  "section_outline": {
+   "box_px": [
+    780,
+    243,
+    1131,
+    741
+   ],
+   "box_2d": [
+    243,
+    557,
+    741,
+    808
+   ]
+  },
+  "bar_callout": {
+   "box_px": [
+    1204,
+    631,
+    1299,
+    651
+   ],
+   "box_2d": [
+    631,
+    860,
+    651,
+    928
+   ]
+  },
+  "width_label": {
+   "box_px": [
+    933,
+    163,
+    966,
+    181
+   ],
+   "box_2d": [
+    163,
+    666,
+    181,
+    690
+   ]
+  },
+  "depth_label": {
+   "box_px": [
+    699,
+    479,
+    718,
+    513
+   ],
+   "box_2d": [
+    479,
+    499,
+    513,
+    513
+   ]
+  }
+ },
+ "fc_MPa": 25,
+ "fy_MPa": 400,
+ "As_mm2": 2500,
+ "d_mm": 576.1,
+ "Mr_kNm": 428.88,
+ "other_circles": [
+  {
+   "kind": "dimension dot",
+   "cx_px": 780.57,
+   "cy_px": 194.53,
+   "diameter_px": 8.4,
+   "filled": true
+  },
+  {
+   "kind": "dimension dot",
+   "cx_px": 1118.02,
+   "cy_px": 188.64,
+   "diameter_px": 8.4,
+   "filled": true
+  },
+  {
+   "kind": "dimension dot",
+   "cx_px": 723.56,
+   "cy_px": 251.54,
+   "diameter_px": 8.4,
+   "filled": true
+  },
+  {
+   "kind": "dimension dot",
+   "cx_px": 732.06,
+   "cy_px": 738.96,
+   "diameter_px": 8.4,
+   "filled": true
+  },
+  {
+   "kind": "grid bubble",
+   "cx_px": 385.85,
+   "cy_px": 148.4,
+   "diameter_px": 50.5,
+   "filled": false
+  },
+  {
+   "kind": "grid bubble",
+   "cx_px": 535.83,
+   "cy_px": 145.78,
+   "diameter_px": 50.5,
+   "filled": false
+  },
+  {
+   "kind": "section-cut symbol",
+   "cx_px": 168.42,
+   "cy_px": 160.66,
+   "diameter_px": 44.25,
+   "filled": false
+  },
+  {
+   "kind": "detail marker",
+   "cx_px": 160.87,
+   "cy_px": 297.03,
+   "diameter_px": 37.0,
+   "filled": false
+  },
+  {
+   "kind": "bar of the small detail",
+   "cx_px": 459.69,
+   "cy_px": 482.29,
+   "diameter_px": 11.0,
+   "filled": true
+  },
+  {
+   "kind": "bar of the small detail",
+   "cx_px": 460.75,
+   "cy_px": 543.28,
+   "diameter_px": 11.0,
+   "filled": true
+  },
+  {
+   "kind": "bar of the small detail",
+   "cx_px": 520.68,
+   "cy_px": 481.22,
+   "diameter_px": 11.0,
+   "filled": true
+  },
+  {
+   "kind": "bar of the small detail",
+   "cx_px": 521.74,
+   "cy_px": 542.21,
+   "diameter_px": 11.0,
+   "filled": true
+  }
+ ],
+ "style": {
+  "font": "DejaVu Sans",
+  "line_weight_factor": 1.25,
+  "layout": "right",
+  "seed": 7901
+ },
+ "conventions": "Pixel boxes are [left, top, right, bottom]; box_2d is [ymin, xmin, ymax, xmax] on 0 to 1000. Pixel centers are at whole numbers, origin top left. section_box_px is the upright box around the outer edge of the outline, plus 2 px on each side."
+}

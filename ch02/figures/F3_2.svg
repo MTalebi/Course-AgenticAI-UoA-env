@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="356" viewBox="0 0 860 356" role="img"><title>F3.2 Constrained decoding: only tokens that keep the output valid for the schema can be picked</title><rect width="860" height="356" fill="#FFFFFF"/>
+<text x="20" y="28" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#5F6B76" text-anchor="start">The schema says: span_m is a number</text>
+<rect x="20" y="40" width="330" height="40" fill="#F1F3F5" stroke="#5F6B76" stroke-width="1.2"/>
+<text x="32" y="66" font-family="Consolas, Menlo, monospace" font-size="16" fill="#1F2933" text-anchor="start">{&quot;span_m&quot;: </text>
+<rect x="146" y="50" width="34" height="22" fill="#FFFFFF" stroke="#C8730A" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="190" y="66" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#C8730A" text-anchor="start" font-weight="bold">next token?</text>
+<text x="20" y="112" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#5F6B76" text-anchor="start">Next-token probabilities (made-up values, an illustration)</text>
+<text x="110" y="141" font-family="Consolas, Menlo, monospace" font-size="13" fill="#1F2933" text-anchor="end">8</text>
+<rect x="120" y="126" width="414" height="20" fill="#FCE8CC" stroke="#C8730A" stroke-width="1.2"/>
+<text x="544.0" y="141" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" text-anchor="start">allowed: keeps the output a number</text>
+<text x="110" y="168" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8A939C" text-anchor="end">&quot;</text>
+<rect x="120" y="153" width="189" height="20" fill="#ECEEF0" stroke="#B6BDC4" stroke-width="1.2"/>
+<text x="319.0" y="168" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#8A939C" text-anchor="start">not allowed: would break the schema</text>
+<path d="M 120,163.0 h 189" stroke="#8A939C" stroke-width="1.2"/>
+<text x="110" y="195" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8A939C" text-anchor="end">about</text>
+<rect x="120" y="180" width="108" height="20" fill="#ECEEF0" stroke="#B6BDC4" stroke-width="1.2"/>
+<text x="238.0" y="195" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#8A939C" text-anchor="start">not allowed: would break the schema</text>
+<path d="M 120,190.0 h 108" stroke="#8A939C" stroke-width="1.2"/>
+<text x="110" y="222" font-family="Consolas, Menlo, monospace" font-size="13" fill="#1F2933" text-anchor="end">7</text>
+<rect x="120" y="207" width="72" height="20" fill="#FCE8CC" stroke="#C8730A" stroke-width="1.2"/>
+<text x="202.0" y="222" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" text-anchor="start">allowed: keeps the output a number</text>
+<text x="110" y="249" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8A939C" text-anchor="end">eight</text>
+<rect x="120" y="234" width="54" height="20" fill="#ECEEF0" stroke="#B6BDC4" stroke-width="1.2"/>
+<text x="184.0" y="249" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#8A939C" text-anchor="start">not allowed: would break the schema</text>
+<path d="M 120,244.0 h 54" stroke="#8A939C" stroke-width="1.2"/>
+<text x="110" y="276" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8A939C" text-anchor="end">null</text>
+<rect x="120" y="261" width="36" height="20" fill="#ECEEF0" stroke="#B6BDC4" stroke-width="1.2"/>
+<text x="166.0" y="276" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#8A939C" text-anchor="start">not allowed: would break the schema</text>
+<path d="M 120,271.0 h 36" stroke="#8A939C" stroke-width="1.2"/>
+<text x="110" y="303" font-family="Consolas, Menlo, monospace" font-size="13" fill="#1F2933" text-anchor="end">26</text>
+<rect x="120" y="288" width="27" height="20" fill="#FCE8CC" stroke="#C8730A" stroke-width="1.2"/>
+<text x="157.0" y="303" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1F2933" text-anchor="start">allowed: keeps the output a number</text>
+<text x="20" y="342" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1F2933" text-anchor="start" font-weight="bold">One of the allowed tokens is picked. A wrong number (7, 26) is as valid for the schema as the right one.</text>
+</svg>
