@@ -1,0 +1,15 @@
+{
+ "name": "lab11_embedding_hits",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "embedding_model": "gemini-embedding-2",
+ "guide": [
+  14,
+  15
+ ],
+ "100 pages": [
+  12,
+  15
+ ]
+}

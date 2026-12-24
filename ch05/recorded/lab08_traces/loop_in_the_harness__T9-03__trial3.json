@@ -1,0 +1,112 @@
+{
+ "task": "T9-03",
+ "kind": "A",
+ "condition": "loop in the harness",
+ "trial": 3,
+ "passed": true,
+ "why": "Column W250x73 passes the teaching checks; mass 72.9 against the least mass 72.9.",
+ "stopped": "submitted",
+ "submission": {
+  "summary": "The lightest W shape for the 4.0 m column with factored axial load of 1900 kN is W250x73.",
+  "values": [
+   {
+    "name": "column_section",
+    "value": "W250x73",
+    "unit": ""
+   }
+  ],
+  "no_design_passes": false
+ },
+ "answer": null,
+ "steps": 3,
+ "tokens_in": 6374,
+ "tokens_out": 333,
+ "cost_usd": 0.0027446999999999997,
+ "seconds": 2.3560133000137284,
+ "guards": [],
+ "trace": [
+  {
+   "step": 1,
+   "context_tokens": 1914,
+   "tool": "factored_axial",
+   "args": {
+    "live_kN": 600,
+    "dead_kN": 800
+   },
+   "status": "ok",
+   "result": {
+    "status": "ok",
+    "value": {
+     "Cf_kN": 1900.0,
+     "rule": "1.25 dead + 1.5 live"
+    },
+    "unit": "units are in the names",
+    "source": "cekit, teaching check",
+    "note": ""
+   },
+   "guard": ""
+  },
+  {
+   "step": 2,
+   "context_tokens": 2152,
+   "tool": "select_column",
+   "args": {
+    "length_m": 4,
+    "Cf_kN": 1900
+   },
+   "status": "ok",
+   "result": {
+    "status": "ok",
+    "value": {
+     "section": "W250x73",
+     "mass_kg_m": 72.9,
+     "passes": true,
+     "Cf_kN": 1900.0,
+     "Cr_kN": 2062.4,
+     "ratio": 0.921
+    },
+    "unit": "units are in the names",
+    "source": "cekit, teaching check",
+    "note": ""
+   },
+   "guard": ""
+  },
+  {
+   "step": 3,
+   "context_tokens": 2308,
+   "tool": "submit",
+   "args": {
+    "values": [
+     {
+      "value": "W250x73",
+      "name": "column_section"
+     }
+    ],
+    "summary": "The lightest W shape for the 4.0 m column with factored axial load of 1900 kN is W250x73."
+   },
+   "status": "ok",
+   "result": {
+    "status": "ok",
+    "value": {
+     "summary": "The lightest W shape for the 4.0 m column with factored axial load of 1900 kN is W250x73.",
+     "values": [
+      {
+       "name": "column_section",
+       "value": "W250x73",
+       "unit": ""
+      }
+     ],
+     "no_design_passes": false
+    },
+    "unit": "",
+    "source": "the harness",
+    "note": "Accepted."
+   },
+   "guard": ""
+  }
+ ],
+ "source": "live replies",
+ "standin": false,
+ "final_model": null,
+ "context_tokens": 2308
+}

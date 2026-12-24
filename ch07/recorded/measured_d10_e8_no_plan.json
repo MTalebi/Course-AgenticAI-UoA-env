@@ -1,0 +1,76 @@
+{
+ "name": "d10_e8_no_plan",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "answered",
+ "api_calls": 5,
+ "tokens": 6190,
+ "tool_calls": [
+  {
+   "name": "check_design",
+   "args": {},
+   "mass_kg": 3178.7
+  },
+  {
+   "name": "lightest_passing",
+   "args": {
+    "group": "roof_beams"
+   },
+   "mass_kg": 2857.3
+  },
+  {
+   "name": "lightest_passing",
+   "args": {
+    "group": "floor_beams"
+   },
+   "mass_kg": 2535.8
+  },
+  {
+   "name": "lightest_passing",
+   "args": {
+    "group": "exterior_columns"
+   },
+   "mass_kg": 1892.9
+  },
+  {
+   "name": "lightest_passing",
+   "args": {
+    "group": "interior_columns"
+   },
+   "mass_kg": 1619.1
+  },
+  {
+   "name": "lightest_passing",
+   "args": {
+    "group": "roof_beams"
+   },
+   "mass_kg": 1619.1
+  },
+  {
+   "name": "lightest_passing",
+   "args": {
+    "group": "floor_beams"
+   },
+   "mass_kg": 1619.1
+  },
+  {
+   "name": "lightest_passing",
+   "args": {
+    "group": "exterior_columns"
+   },
+   "mass_kg": 1619.1
+  },
+  {
+   "name": "lightest_passing",
+   "args": {
+    "group": "interior_columns"
+   },
+   "mass_kg": 1619.1
+  },
+  {
+   "name": "check_design",
+   "args": {},
+   "mass_kg": 1619.1
+  }
+ ]
+}

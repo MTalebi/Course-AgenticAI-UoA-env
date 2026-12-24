@@ -1,0 +1,91 @@
+{
+ "name": "s12_formulation",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "runs": 10,
+ "problem_right": 10,
+ "designs_meeting_brief": 10,
+ "rows": [
+  {
+   "run": 1,
+   "valid": true,
+   "differences": [],
+   "mass_kg": 1619.1,
+   "analyses": 200,
+   "meets_brief": true
+  },
+  {
+   "run": 2,
+   "valid": true,
+   "differences": [],
+   "mass_kg": 1726.3,
+   "analyses": 200,
+   "meets_brief": true
+  },
+  {
+   "run": 3,
+   "valid": true,
+   "differences": [],
+   "mass_kg": 1619.1,
+   "analyses": 200,
+   "meets_brief": true
+  },
+  {
+   "run": 4,
+   "valid": true,
+   "differences": [],
+   "mass_kg": 1619.1,
+   "analyses": 200,
+   "meets_brief": true
+  },
+  {
+   "run": 5,
+   "valid": true,
+   "differences": [],
+   "mass_kg": 1619.1,
+   "analyses": 200,
+   "meets_brief": true
+  },
+  {
+   "run": 6,
+   "valid": true,
+   "differences": [],
+   "mass_kg": 1619.1,
+   "analyses": 200,
+   "meets_brief": true
+  },
+  {
+   "run": 7,
+   "valid": true,
+   "differences": [],
+   "mass_kg": 1690.6,
+   "analyses": 200,
+   "meets_brief": true
+  },
+  {
+   "run": 8,
+   "valid": true,
+   "differences": [],
+   "mass_kg": 1690.6,
+   "analyses": 200,
+   "meets_brief": true
+  },
+  {
+   "run": 9,
+   "valid": true,
+   "differences": [],
+   "mass_kg": 1619.1,
+   "analyses": 200,
+   "meets_brief": true
+  },
+  {
+   "run": 10,
+   "valid": true,
+   "differences": [],
+   "mass_kg": 1619.1,
+   "analyses": 200,
+   "meets_brief": true
+  }
+ ]
+}

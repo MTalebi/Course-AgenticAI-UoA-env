@@ -1,0 +1,2265 @@
+[
+ {
+  "slot": "D5.1",
+  "note": "a description of the sketch of beam E1",
+  "match": [
+   "sha256:f3377825b31f8d454f7945945adc1900b061455c668ca7d119faff416061d4a6",
+   "Describe what you see"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) A horizontal beam on two supports, with a pin at the left end (N1) and a roller at the right end (N2). A uniform load of 30 kN/m acts downward along the whole beam. The beam is labeled W410x46 and the span is dimensioned as 8 m."
+   }
+  ]
+ },
+ {
+  "slot": "C5.1 T5-01",
+  "note": "the sketch of E1, the simply supported floor beam returned as a filled form",
+  "match": [
+   "sha256:f3377825b31f8d454f7945945adc1900b061455c668ca7d119faff416061d4a6",
+   "Fill the form for the structure in this sketch"
+  ],
+  "replies": [
+   {
+    "json": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 8.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "B1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W410x46",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N2",
+       "ux": false,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 30.0
+      }
+     ],
+     "E_MPa": 200000,
+     "unreadable": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "C5.1 T5-02",
+  "note": "the sketch of E3, the portal frame returned as a filled form",
+  "match": [
+   "sha256:1be11f991e811e27edb0fb2c39d5d5151948f9cca0121b93cf7969328a3c25ac",
+   "Fill the form for the structure in this sketch"
+  ],
+  "replies": [
+   {
+    "json": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000,
+     "unreadable": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "C5.1 T5-03",
+  "note": "the sketch of E4, the Warren truss returned as a filled form",
+  "match": [
+   "sha256:f3d4b760bb4e828da91dda9caf559a8ef69184a9544e3938a2be81720c676de7",
+   "Fill the form for the structure in this sketch"
+  ],
+  "replies": [
+   {
+    "json": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 4.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N3",
+       "x_m": 8.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N4",
+       "x_m": 2.0,
+       "y_m": 3.0
+      },
+      {
+       "id": "N5",
+       "x_m": 6.0,
+       "y_m": 3.0
+      }
+     ],
+     "members": [
+      {
+       "id": "N1-N2",
+       "start": "N1",
+       "end": "N2",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N2-N3",
+       "start": "N2",
+       "end": "N3",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N4-N5",
+       "start": "N4",
+       "end": "N5",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N1-N4",
+       "start": "N1",
+       "end": "N4",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N4-N2",
+       "start": "N4",
+       "end": "N2",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N2-N5",
+       "start": "N2",
+       "end": "N5",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N5-N3",
+       "start": "N5",
+       "end": "N3",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N3",
+       "ux": false,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 0,
+       "fy_kN": -100.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [],
+     "E_MPa": 200000,
+     "unreadable": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "C5.1 T5-04",
+  "note": "the sketch of variation: E3 with pinned bases returned as a filled form",
+  "match": [
+   "sha256:a7402834ebd47f99376f3a5d51b137e5693d4dfaedee8ffed4c6fbc0223762a9",
+   "Fill the form for the structure in this sketch"
+  ],
+  "replies": [
+   {
+    "json": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000,
+     "unreadable": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "C5.1 T5-05",
+  "note": "the sketch of variation: a two-bay frame returned as a filled form",
+  "match": [
+   "sha256:258f1295a2b5ce405acc0d058a6a42545c013b84e5e6ef20bd8770e859db6d66",
+   "Fill the form for the structure in this sketch"
+  ],
+  "replies": [
+   {
+    "json": {
+     "nodes": [
+      {
+       "id": "N00",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N01",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N10",
+       "x_m": 6.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N11",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N20",
+       "x_m": 12.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N21",
+       "x_m": 12.0,
+       "y_m": 4.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C01",
+       "start": "N00",
+       "end": "N01",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C11",
+       "start": "N10",
+       "end": "N11",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C21",
+       "start": "N20",
+       "end": "N21",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B11",
+       "start": "N01",
+       "end": "N11",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B21",
+       "start": "N11",
+       "end": "N21",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N00",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N10",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N20",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N01",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B11",
+       "w_kN_m": 24.0
+      },
+      {
+       "member": "B21",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000,
+     "unreadable": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "C5.1 T5-06",
+  "note": "the sketch of variation: E3 with a different load returned as a filled form",
+  "match": [
+   "sha256:021cfd95eec79533ee90199afb85cdad00b2a7d65783fe0f51eac60eab565e03",
+   "Fill the form for the structure in this sketch"
+  ],
+  "replies": [
+   {
+    "json": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 60.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 36.0
+      }
+     ],
+     "E_MPa": 200000,
+     "unreadable": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "C5.1 T5-07",
+  "note": "the sketch of variation: a cantilever with a tip load returned as a filled form",
+  "match": [
+   "sha256:4b40daa43cd1c1eff11f36a0a1ea0f9884d8eba27c5e6fea07555dd5c76e077a",
+   "Fill the form for the structure in this sketch"
+  ],
+  "replies": [
+   {
+    "json": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 3.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "B1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W410x46",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 0.0,
+       "fy_kN": -10.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [],
+     "E_MPa": 200000,
+     "unreadable": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "C5.1 T5-08",
+  "note": "the sketch of variation: the Warren truss with the load at a top joint returned as a filled form",
+  "match": [
+   "sha256:336f69040154ede68faa79b58999b46c3d4af5fd07b1ad3d0c0bb959bdf67c4f",
+   "Fill the form for the structure in this sketch"
+  ],
+  "replies": [
+   {
+    "json": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 4.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N3",
+       "x_m": 8.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N4",
+       "x_m": 2.0,
+       "y_m": 3.0
+      },
+      {
+       "id": "N5",
+       "x_m": 6.0,
+       "y_m": 3.0
+      }
+     ],
+     "members": [
+      {
+       "id": "N1-N2",
+       "start": "N1",
+       "end": "N2",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N2-N3",
+       "start": "N2",
+       "end": "N3",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N4-N5",
+       "start": "N4",
+       "end": "N5",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N1-N4",
+       "start": "N1",
+       "end": "N4",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N4-N2",
+       "start": "N4",
+       "end": "N2",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N2-N5",
+       "start": "N2",
+       "end": "N5",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N5-N3",
+       "start": "N5",
+       "end": "N3",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N3",
+       "ux": false,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N5",
+       "fx_kN": 0.0,
+       "fy_kN": -80.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [],
+     "E_MPa": 200000,
+     "unreadable": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "P9 marks sheet_01",
+  "note": "four labeled boxes on the drawing sheet",
+  "match": [
+   "sha256:64c1fb9e3dc702f3ef22932683b274d4ac343f37d89bcc63f9b3e83a8ad860e7",
+   "Mark these four items"
+  ],
+  "replies": [
+   {
+    "json": {
+     "marks": [
+      {
+       "box_2d": [
+        203,
+        235,
+        688,
+        411
+       ],
+       "label": "section_outline"
+      },
+      {
+       "box_2d": [
+        591,
+        114,
+        609,
+        183
+       ],
+       "label": "bar_callout"
+      },
+      {
+       "box_2d": [
+        120,
+        311,
+        138,
+        335
+       ],
+       "label": "width_label"
+      },
+      {
+       "box_2d": [
+        429,
+        458,
+        462,
+        472
+       ],
+       "label": "depth_label"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "notes sheet_01",
+  "note": "the general notes and the stirrup size of the sheet",
+  "match": [
+   "sha256:64c1fb9e3dc702f3ef22932683b274d4ac343f37d89bcc63f9b3e83a8ad860e7",
+   "general notes"
+  ],
+  "replies": [
+   {
+    "json": {
+     "fc_MPa": 30,
+     "fy_MPa": 400,
+     "cover_mm": 40,
+     "stirrup_size": "10M"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "width sheet_01",
+  "note": "the width label read from its crop",
+  "match": [
+   "sheet sheet_01 shows the width dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 300
+    }
+   }
+  ]
+ },
+ {
+  "slot": "depth sheet_01",
+  "note": "the depth label read from its crop",
+  "match": [
+   "sheet sheet_01 shows the depth dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 600
+    }
+   }
+  ]
+ },
+ {
+  "slot": "callout sheet_01",
+  "note": "the bar callout read from its crop",
+  "match": [
+   "sheet sheet_01 shows a bar callout"
+  ],
+  "replies": [
+   {
+    "json": {
+     "count": 3,
+     "size": "25M",
+     "position": "bottom"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "P9 marks sheet_02",
+  "note": "four labeled boxes on the drawing sheet",
+  "match": [
+   "sha256:3f558522c1b54d9a0dfa908c3c29a880db3cd0bef8c65518061285eceaf3b740",
+   "Mark these four items"
+  ],
+  "replies": [
+   {
+    "json": {
+     "marks": [
+      {
+       "box_2d": [
+        226,
+        647,
+        661,
+        824
+       ],
+       "label": "section_outline"
+      },
+      {
+       "box_2d": [
+        554,
+        522,
+        573,
+        595
+       ],
+       "label": "bar_callout"
+      },
+      {
+       "box_2d": [
+        145,
+        725,
+        163,
+        750
+       ],
+       "label": "width_label"
+      },
+      {
+       "box_2d": [
+        429,
+        869,
+        463,
+        883
+       ],
+       "label": "depth_label"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "notes sheet_02",
+  "note": "the general notes and the stirrup size of the sheet",
+  "match": [
+   "sha256:3f558522c1b54d9a0dfa908c3c29a880db3cd0bef8c65518061285eceaf3b740",
+   "general notes"
+  ],
+  "replies": [
+   {
+    "json": {
+     "fc_MPa": 30,
+     "fy_MPa": 400,
+     "cover_mm": 40,
+     "stirrup_size": "10M"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "width sheet_02",
+  "note": "the width label read from its crop",
+  "match": [
+   "sheet sheet_02 shows the width dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 250
+    }
+   }
+  ]
+ },
+ {
+  "slot": "depth sheet_02",
+  "note": "the depth label read from its crop",
+  "match": [
+   "sheet sheet_02 shows the depth dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 450
+    }
+   }
+  ]
+ },
+ {
+  "slot": "callout sheet_02",
+  "note": "the bar callout read from its crop",
+  "match": [
+   "sheet sheet_02 shows a bar callout"
+  ],
+  "replies": [
+   {
+    "json": {
+     "count": 2,
+     "size": "20M",
+     "position": "bottom"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "P9 marks sheet_03",
+  "note": "four labeled boxes on the drawing sheet",
+  "match": [
+   "sha256:116a74a8c1f35f98d0db8157ee1e6d7246a285a8a8f70c65258642d419743da0",
+   "Mark these four items"
+  ],
+  "replies": [
+   {
+    "json": {
+     "marks": [
+      {
+       "box_2d": [
+        233,
+        443,
+        722,
+        653
+       ],
+       "label": "section_outline"
+      },
+      {
+       "box_2d": [
+        629,
+        327,
+        648,
+        395
+       ],
+       "label": "bar_callout"
+      },
+      {
+       "box_2d": [
+        153,
+        533,
+        171,
+        557
+       ],
+       "label": "width_label"
+      },
+      {
+       "box_2d": [
+        459,
+        697,
+        491,
+        710
+       ],
+       "label": "depth_label"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "notes sheet_03",
+  "note": "the general notes and the stirrup size of the sheet",
+  "match": [
+   "sha256:116a74a8c1f35f98d0db8157ee1e6d7246a285a8a8f70c65258642d419743da0",
+   "general notes"
+  ],
+  "replies": [
+   {
+    "json": {
+     "fc_MPa": 30,
+     "fy_MPa": 400,
+     "cover_mm": 40,
+     "stirrup_size": "10M"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "width sheet_03",
+  "note": "the width label read from its crop",
+  "match": [
+   "sheet sheet_03 shows the width dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 350
+    }
+   }
+  ]
+ },
+ {
+  "slot": "depth sheet_03",
+  "note": "the depth label read from its crop",
+  "match": [
+   "sheet sheet_03 shows the depth dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 600
+    }
+   }
+  ]
+ },
+ {
+  "slot": "callout sheet_03",
+  "note": "the bar callout read from its crop",
+  "match": [
+   "sheet sheet_03 shows a bar callout"
+  ],
+  "replies": [
+   {
+    "json": {
+     "count": 4,
+     "size": "20M",
+     "position": "bottom"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "P9 marks sheet_04",
+  "note": "four labeled boxes on the drawing sheet",
+  "match": [
+   "sha256:41b5a2d99c2438bf506518b8afed16ce2fe8028ecc15913d780163f1429fce25",
+   "Mark these four items"
+  ],
+  "replies": [
+   {
+    "json": {
+     "marks": [
+      {
+       "box_2d": [
+        270,
+        139,
+        784,
+        355
+       ],
+       "label": "section_outline"
+      },
+      {
+       "box_2d": [
+        696,
+        402,
+        716,
+        475
+       ],
+       "label": "bar_callout"
+      },
+      {
+       "box_2d": [
+        190,
+        239,
+        209,
+        263
+       ],
+       "label": "width_label"
+      },
+      {
+       "box_2d": [
+        507,
+        81,
+        540,
+        95
+       ],
+       "label": "depth_label"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "notes sheet_04",
+  "note": "the general notes and the stirrup size of the sheet",
+  "match": [
+   "sha256:41b5a2d99c2438bf506518b8afed16ce2fe8028ecc15913d780163f1429fce25",
+   "general notes"
+  ],
+  "replies": [
+   {
+    "json": {
+     "fc_MPa": 30,
+     "fy_MPa": 400,
+     "cover_mm": 40,
+     "stirrup_size": "10M"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "width sheet_04",
+  "note": "the width label read from its crop",
+  "match": [
+   "sheet sheet_04 shows the width dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 400
+    }
+   }
+  ]
+ },
+ {
+  "slot": "depth sheet_04",
+  "note": "the depth label read from its crop",
+  "match": [
+   "sheet sheet_04 shows the depth dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 700
+    }
+   }
+  ]
+ },
+ {
+  "slot": "callout sheet_04",
+  "note": "the bar callout read from its crop",
+  "match": [
+   "sheet sheet_04 shows a bar callout"
+  ],
+  "replies": [
+   {
+    "json": {
+     "count": 5,
+     "size": "20M",
+     "position": "bottom"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "P9 marks sheet_05",
+  "note": "four labeled boxes on the drawing sheet",
+  "match": [
+   "sha256:d202c56fccea00986ec10d6e2fb342b2e39364ca2c3c73d88b58f28b0cddaf95",
+   "Mark these four items"
+  ],
+  "replies": [
+   {
+    "json": {
+     "marks": [
+      {
+       "box_2d": [
+        331,
+        665,
+        791,
+        868
+       ],
+       "label": "section_outline"
+      },
+      {
+       "box_2d": [
+        690,
+        548,
+        710,
+        618
+       ],
+       "label": "bar_callout"
+      },
+      {
+       "box_2d": [
+        251,
+        750,
+        269,
+        775
+       ],
+       "label": "width_label"
+      },
+      {
+       "box_2d": [
+        540,
+        912,
+        573,
+        925
+       ],
+       "label": "depth_label"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "notes sheet_05",
+  "note": "the general notes and the stirrup size of the sheet",
+  "match": [
+   "sha256:d202c56fccea00986ec10d6e2fb342b2e39364ca2c3c73d88b58f28b0cddaf95",
+   "general notes"
+  ],
+  "replies": [
+   {
+    "json": {
+     "fc_MPa": 25,
+     "fy_MPa": 400,
+     "cover_mm": 40,
+     "stirrup_size": "10M"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "width sheet_05",
+  "note": "the width label read from its crop",
+  "match": [
+   "sheet sheet_05 shows the width dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 300
+    }
+   }
+  ]
+ },
+ {
+  "slot": "depth sheet_05",
+  "note": "the depth label read from its crop",
+  "match": [
+   "sheet sheet_05 shows the depth dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 500
+    }
+   }
+  ]
+ },
+ {
+  "slot": "callout sheet_05",
+  "note": "the bar callout read from its crop",
+  "match": [
+   "sheet sheet_05 shows a bar callout"
+  ],
+  "replies": [
+   {
+    "json": {
+     "count": 2,
+     "size": "25M",
+     "position": "bottom"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "P9 marks sheet_06",
+  "note": "four labeled boxes on the drawing sheet",
+  "match": [
+   "sha256:cb07611411ba9d09b2df32191086c95c776a1c1237465548997012865d4fa77d",
+   "Mark these four items"
+  ],
+  "replies": [
+   {
+    "json": {
+     "marks": [
+      {
+       "box_2d": [
+        274,
+        419,
+        806,
+        650
+       ],
+       "label": "section_outline"
+      },
+      {
+       "box_2d": [
+        715,
+        297,
+        733,
+        366
+       ],
+       "label": "bar_callout"
+      },
+      {
+       "box_2d": [
+        193,
+        524,
+        211,
+        549
+       ],
+       "label": "width_label"
+      },
+      {
+       "box_2d": [
+        525,
+        696,
+        559,
+        710
+       ],
+       "label": "depth_label"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "notes sheet_06",
+  "note": "the general notes and the stirrup size of the sheet",
+  "match": [
+   "sha256:cb07611411ba9d09b2df32191086c95c776a1c1237465548997012865d4fa77d",
+   "general notes"
+  ],
+  "replies": [
+   {
+    "json": {
+     "fc_MPa": 30,
+     "fy_MPa": 400,
+     "cover_mm": 40,
+     "stirrup_size": "10M"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "width sheet_06",
+  "note": "the width label read from its crop",
+  "match": [
+   "sheet sheet_06 shows the width dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 450
+    }
+   }
+  ]
+ },
+ {
+  "slot": "depth sheet_06",
+  "note": "the depth label read from its crop",
+  "match": [
+   "sheet sheet_06 shows the depth dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 750
+    }
+   }
+  ]
+ },
+ {
+  "slot": "callout sheet_06",
+  "note": "the bar callout read from its crop",
+  "match": [
+   "sheet sheet_06 shows a bar callout"
+  ],
+  "replies": [
+   {
+    "json": {
+     "count": 6,
+     "size": "20M",
+     "position": "bottom"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "P9 marks sheet_07",
+  "note": "four labeled boxes on the drawing sheet",
+  "match": [
+   "sha256:39dc79c1d51b9b31fe7cf8aa9cdfe91040a5eed17b8ccb488550d29016a2f0a1",
+   "Mark these four items"
+  ],
+  "replies": [
+   {
+    "json": {
+     "marks": [
+      {
+       "box_2d": [
+        307,
+        637,
+        780,
+        864
+       ],
+       "label": "section_outline"
+      },
+      {
+       "box_2d": [
+        684,
+        517,
+        702,
+        584
+       ],
+       "label": "bar_callout"
+      },
+      {
+       "box_2d": [
+        224,
+        738,
+        242,
+        762
+       ],
+       "label": "width_label"
+      },
+      {
+       "box_2d": [
+        527,
+        910,
+        559,
+        924
+       ],
+       "label": "depth_label"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "notes sheet_07",
+  "note": "the general notes and the stirrup size of the sheet",
+  "match": [
+   "sha256:39dc79c1d51b9b31fe7cf8aa9cdfe91040a5eed17b8ccb488550d29016a2f0a1",
+   "general notes"
+  ],
+  "replies": [
+   {
+    "json": {
+     "fc_MPa": 35,
+     "fy_MPa": 400,
+     "cover_mm": 40,
+     "stirrup_size": "10M"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "width sheet_07",
+  "note": "the width label read from its crop",
+  "match": [
+   "sheet sheet_07 shows the width dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 400
+    }
+   }
+  ]
+ },
+ {
+  "slot": "depth sheet_07",
+  "note": "the depth label read from its crop",
+  "match": [
+   "sheet sheet_07 shows the depth dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 600
+    }
+   }
+  ]
+ },
+ {
+  "slot": "callout sheet_07",
+  "note": "the bar callout read from its crop",
+  "match": [
+   "sheet sheet_07 shows a bar callout"
+  ],
+  "replies": [
+   {
+    "json": {
+     "count": 4,
+     "size": "25M",
+     "position": "bottom"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "P9 marks sheet_08",
+  "note": "four labeled boxes on the drawing sheet",
+  "match": [
+   "sha256:de3140e31e114121e4d3a7889f643325ef381decd52543d404f58cdc3fa09073",
+   "Mark these four items"
+  ],
+  "replies": [
+   {
+    "json": {
+     "marks": [
+      {
+       "box_2d": [
+        275,
+        190,
+        808,
+        447
+       ],
+       "label": "section_outline"
+      },
+      {
+       "box_2d": [
+        718,
+        71,
+        737,
+        140
+       ],
+       "label": "bar_callout"
+      },
+      {
+       "box_2d": [
+        194,
+        304,
+        212,
+        328
+       ],
+       "label": "width_label"
+      },
+      {
+       "box_2d": [
+        522,
+        492,
+        556,
+        505
+       ],
+       "label": "depth_label"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "notes sheet_08",
+  "note": "the general notes and the stirrup size of the sheet",
+  "match": [
+   "sha256:de3140e31e114121e4d3a7889f643325ef381decd52543d404f58cdc3fa09073",
+   "general notes"
+  ],
+  "replies": [
+   {
+    "json": {
+     "fc_MPa": 30,
+     "fy_MPa": 400,
+     "cover_mm": 40,
+     "stirrup_size": "10M"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "width sheet_08",
+  "note": "the width label read from its crop",
+  "match": [
+   "sheet sheet_08 shows the width dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 500
+    }
+   }
+  ]
+ },
+ {
+  "slot": "depth sheet_08",
+  "note": "the depth label read from its crop",
+  "match": [
+   "sheet sheet_08 shows the depth dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 750
+    }
+   }
+  ]
+ },
+ {
+  "slot": "callout sheet_08",
+  "note": "the bar callout read from its crop",
+  "match": [
+   "sheet sheet_08 shows a bar callout"
+  ],
+  "replies": [
+   {
+    "json": {
+     "count": 6,
+     "size": "25M",
+     "position": "bottom"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "P9 marks sheet_09",
+  "note": "four labeled boxes on the drawing sheet",
+  "match": [
+   "sha256:5379b93c1d44e22f56773947c17136c7a8346432e77b3db2511a380fa709df24",
+   "Mark these four items"
+  ],
+  "replies": [
+   {
+    "json": {
+     "marks": [
+      {
+       "box_2d": [
+        292,
+        425,
+        771,
+        649
+       ],
+       "label": "section_outline"
+      },
+      {
+       "box_2d": [
+        659,
+        301,
+        679,
+        374
+       ],
+       "label": "bar_callout"
+      },
+      {
+       "box_2d": [
+        212,
+        529,
+        231,
+        554
+       ],
+       "label": "width_label"
+      },
+      {
+       "box_2d": [
+        519,
+        692,
+        553,
+        706
+       ],
+       "label": "depth_label"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "notes sheet_09",
+  "note": "the general notes and the stirrup size of the sheet",
+  "match": [
+   "sha256:5379b93c1d44e22f56773947c17136c7a8346432e77b3db2511a380fa709df24",
+   "general notes"
+  ],
+  "replies": [
+   {
+    "json": {
+     "fc_MPa": 30,
+     "fy_MPa": 400,
+     "cover_mm": 40,
+     "stirrup_size": "10M"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "width sheet_09",
+  "note": "the width label read from its crop",
+  "match": [
+   "sheet sheet_09 shows the width dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 350
+    }
+   }
+  ]
+ },
+ {
+  "slot": "depth sheet_09",
+  "note": "the depth label read from its crop",
+  "match": [
+   "sheet sheet_09 shows the depth dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 550
+    }
+   }
+  ]
+ },
+ {
+  "slot": "callout sheet_09",
+  "note": "the bar callout read from its crop",
+  "match": [
+   "sheet sheet_09 shows a bar callout"
+  ],
+  "replies": [
+   {
+    "json": {
+     "count": 3,
+     "size": "30M",
+     "position": "bottom"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "P9 marks sheet_10",
+  "note": "four labeled boxes on the drawing sheet",
+  "match": [
+   "sha256:fef85ea518162e6c4979abc525960737a57bcae1184d6871ec61f892c34cd18b",
+   "Mark these four items"
+  ],
+  "replies": [
+   {
+    "json": {
+     "marks": [
+      {
+       "box_2d": [
+        243,
+        142,
+        680,
+        355
+       ],
+       "label": "section_outline"
+      },
+      {
+       "box_2d": [
+        587,
+        404,
+        606,
+        471
+       ],
+       "label": "bar_callout"
+      },
+      {
+       "box_2d": [
+        162,
+        240,
+        181,
+        263
+       ],
+       "label": "width_label"
+      },
+      {
+       "box_2d": [
+        442,
+        84,
+        474,
+        98
+       ],
+       "label": "depth_label"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "notes sheet_10",
+  "note": "the general notes and the stirrup size of the sheet",
+  "match": [
+   "sha256:fef85ea518162e6c4979abc525960737a57bcae1184d6871ec61f892c34cd18b",
+   "general notes"
+  ],
+  "replies": [
+   {
+    "json": {
+     "fc_MPa": 30,
+     "fy_MPa": 400,
+     "cover_mm": 30,
+     "stirrup_size": "10M"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "width sheet_10",
+  "note": "the width label read from its crop",
+  "match": [
+   "sheet sheet_10 shows the width dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 300
+    }
+   }
+  ]
+ },
+ {
+  "slot": "depth sheet_10",
+  "note": "the depth label read from its crop",
+  "match": [
+   "sheet sheet_10 shows the depth dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 450
+    }
+   }
+  ]
+ },
+ {
+  "slot": "callout sheet_10",
+  "note": "the bar callout read from its crop",
+  "match": [
+   "sheet sheet_10 shows a bar callout"
+  ],
+  "replies": [
+   {
+    "json": {
+     "count": 3,
+     "size": "20M",
+     "position": "bottom"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "P9 marks sheet_11",
+  "note": "four labeled boxes on the drawing sheet",
+  "match": [
+   "sha256:a66cf52042a320ad986166de961e467428ecee2dec04c8557c0b5fb60ccfcf74",
+   "Mark these four items"
+  ],
+  "replies": [
+   {
+    "json": {
+     "marks": [
+      {
+       "box_2d": [
+        243,
+        557,
+        741,
+        808
+       ],
+       "label": "section_outline"
+      },
+      {
+       "box_2d": [
+        631,
+        860,
+        651,
+        928
+       ],
+       "label": "bar_callout"
+      },
+      {
+       "box_2d": [
+        163,
+        666,
+        181,
+        690
+       ],
+       "label": "width_label"
+      },
+      {
+       "box_2d": [
+        479,
+        499,
+        513,
+        513
+       ],
+       "label": "depth_label"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "notes sheet_11",
+  "note": "the general notes and the stirrup size of the sheet",
+  "match": [
+   "sha256:a66cf52042a320ad986166de961e467428ecee2dec04c8557c0b5fb60ccfcf74",
+   "general notes"
+  ],
+  "replies": [
+   {
+    "json": {
+     "fc_MPa": 25,
+     "fy_MPa": 400,
+     "cover_mm": 50,
+     "stirrup_size": "10M"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "width sheet_11",
+  "note": "the width label read from its crop",
+  "match": [
+   "sheet sheet_11 shows the width dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 450
+    }
+   }
+  ]
+ },
+ {
+  "slot": "depth sheet_11",
+  "note": "the depth label read from its crop",
+  "match": [
+   "sheet sheet_11 shows the depth dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 650
+    }
+   }
+  ]
+ },
+ {
+  "slot": "callout sheet_11",
+  "note": "the bar callout read from its crop",
+  "match": [
+   "sheet sheet_11 shows a bar callout"
+  ],
+  "replies": [
+   {
+    "json": {
+     "count": 5,
+     "size": "25M",
+     "position": "bottom"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "P9 marks sheet_12",
+  "note": "four labeled boxes on the drawing sheet",
+  "match": [
+   "sha256:4e533823f1af4ee371025515405284d26c6f0a34c7b61bbf9edc02bb51dee630",
+   "Mark these four items"
+  ],
+  "replies": [
+   {
+    "json": {
+     "marks": [
+      {
+       "box_2d": [
+        253,
+        369,
+        821,
+        578
+       ],
+       "label": "section_outline"
+      },
+      {
+       "box_2d": [
+        727,
+        627,
+        746,
+        699
+       ],
+       "label": "bar_callout"
+      },
+      {
+       "box_2d": [
+        172,
+        464,
+        190,
+        489
+       ],
+       "label": "width_label"
+      },
+      {
+       "box_2d": [
+        518,
+        311,
+        551,
+        325
+       ],
+       "label": "depth_label"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "notes sheet_12",
+  "note": "the general notes and the stirrup size of the sheet",
+  "match": [
+   "sha256:4e533823f1af4ee371025515405284d26c6f0a34c7b61bbf9edc02bb51dee630",
+   "general notes"
+  ],
+  "replies": [
+   {
+    "json": {
+     "fc_MPa": 35,
+     "fy_MPa": 400,
+     "cover_mm": 40,
+     "stirrup_size": "15M"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "width sheet_12",
+  "note": "the width label read from its crop",
+  "match": [
+   "sheet sheet_12 shows the width dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 400
+    }
+   }
+  ]
+ },
+ {
+  "slot": "depth sheet_12",
+  "note": "the depth label read from its crop",
+  "match": [
+   "sheet sheet_12 shows the depth dimension"
+  ],
+  "replies": [
+   {
+    "json": {
+     "value_mm": 800
+    }
+   }
+  ]
+ },
+ {
+  "slot": "callout sheet_12",
+  "note": "the bar callout read from its crop",
+  "match": [
+   "sheet sheet_12 shows a bar callout"
+  ],
+  "replies": [
+   {
+    "json": {
+     "count": 4,
+     "size": "30M",
+     "position": "bottom"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "D5.4 marks",
+  "note": "a box around the crack and a box around the scale card",
+  "match": [
+   "sha256:9d309926889703aaf6ffd7576765dafde029f044ef5802df27138c5ab51e999a",
+   "Mark the crack"
+  ],
+  "replies": [
+   {
+    "json": {
+     "marks": [
+      {
+       "box_2d": [
+        315,
+        130,
+        605,
+        665
+       ],
+       "label": "crack"
+      },
+      {
+       "box_2d": [
+        685,
+        673,
+        835,
+        827
+       ],
+       "label": "scale_card"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "3.2 table rows",
+  "note": "the rows of the pictured section table",
+  "match": [
+   "sha256:80f234242c2e2c64dad97cf270f4e5c89277cbf7e84bd341d21fc400215e548e",
+   "rows of the table"
+  ],
+  "replies": [
+   {
+    "json": {
+     "rows": [
+      {
+       "section": "W200x36",
+       "mass_kg_m": 35.7,
+       "depth_mm": 201,
+       "Ix_1e6_mm4": 34.4
+      },
+      {
+       "section": "W250x33",
+       "mass_kg_m": 32.7,
+       "depth_mm": 259,
+       "Ix_1e6_mm4": 49.1
+      },
+      {
+       "section": "W310x39",
+       "mass_kg_m": 38.7,
+       "depth_mm": 310,
+       "Ix_1e6_mm4": 84.9
+      },
+      {
+       "section": "W360x45",
+       "mass_kg_m": 44.6,
+       "depth_mm": 351,
+       "Ix_1e6_mm4": 121.1
+      },
+      {
+       "section": "W410x46",
+       "mass_kg_m": 46.1,
+       "depth_mm": 404,
+       "Ix_1e6_mm4": 156.1
+      },
+      {
+       "section": "W410x60",
+       "mass_kg_m": 59.5,
+       "depth_mm": 406,
+       "Ix_1e6_mm4": 215.6
+      }
+     ]
+    }
+   }
+  ]
+ }
+]

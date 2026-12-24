@@ -1,0 +1,220 @@
+{
+ "name": "sheets_markup_then_measure",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-18",
+ "status": "measured",
+ "n": 8,
+ "rows": [
+  {
+   "sheet": "sheet_05",
+   "section_box_px": [
+    932,
+    337,
+    1212,
+    788
+   ],
+   "bars_counted": 2,
+   "callout": {
+    "count": 1,
+    "size": "25M",
+    "position": "bottom"
+   },
+   "agree": false,
+   "b_mm": 300.0,
+   "h_mm": 500.0,
+   "stop": "the two readings disagree: 2 circles, callout 1",
+   "true_count": 2,
+   "iou": 0.9666258420085732,
+   "box_holds_every_bar": true,
+   "count_right": true,
+   "callout_right": false,
+   "spacing_within_2mm": false
+  },
+  {
+   "sheet": "sheet_06",
+   "section_box_px": [
+    592,
+    277,
+    908,
+    802
+   ],
+   "bars_counted": 6,
+   "callout": {
+    "count": 6,
+    "size": "20M",
+    "position": "bottom"
+   },
+   "agree": true,
+   "b_mm": 450.0,
+   "h_mm": 750.0,
+   "clear_spacing_mm": 45.92580983435882,
+   "Mr_kNm": 395.1261720974677,
+   "true_count": 6,
+   "iou": 0.9654554342512628,
+   "box_holds_every_bar": true,
+   "count_right": true,
+   "callout_right": true,
+   "spacing_within_2mm": true
+  },
+  {
+   "sheet": "sheet_07",
+   "section_box_px": [
+    894,
+    309,
+    1208,
+    778
+   ],
+   "bars_counted": 4,
+   "callout": {
+    "count": 200,
+    "size": "10M",
+    "position": "top"
+   },
+   "agree": false,
+   "b_mm": 400.0,
+   "h_mm": 600.0,
+   "stop": "the two readings disagree: 4 circles, callout 200",
+   "true_count": 4,
+   "iou": 0.9821596494621218,
+   "box_holds_every_bar": true,
+   "count_right": true,
+   "callout_right": false,
+   "spacing_within_2mm": false
+  },
+  {
+   "sheet": "sheet_08",
+   "section_box_px": [
+    260,
+    276,
+    620,
+    805
+   ],
+   "bars_counted": 6,
+   "callout": {
+    "count": 6,
+    "size": "25M",
+    "position": "bottom"
+   },
+   "agree": true,
+   "b_mm": 500.0,
+   "h_mm": 750.0,
+   "clear_spacing_mm": 49.1567397138005,
+   "Mr_kNm": 633.5439302436694,
+   "true_count": 6,
+   "iou": 0.962703255689617,
+   "box_holds_every_bar": true,
+   "count_right": true,
+   "callout_right": true,
+   "spacing_within_2mm": true
+  },
+  {
+   "sheet": "sheet_09",
+   "section_box_px": [
+    597,
+    294,
+    905,
+    768
+   ],
+   "bars_counted": 3,
+   "callout": {
+    "count": 3,
+    "size": "30M",
+    "position": "bottom"
+   },
+   "agree": true,
+   "b_mm": 350.0,
+   "h_mm": 550.0,
+   "clear_spacing_mm": 78.85027129497944,
+   "Mr_kNm": 299.0028511705686,
+   "true_count": 3,
+   "iou": 0.9768748996306408,
+   "box_holds_every_bar": true,
+   "count_right": true,
+   "callout_right": true,
+   "spacing_within_2mm": true
+  },
+  {
+   "sheet": "sheet_10",
+   "section_box_px": [
+    200,
+    238,
+    494,
+    679
+   ],
+   "bars_counted": 3,
+   "callout": {
+    "count": 3,
+    "size": "20M",
+    "position": "bottom"
+   },
+   "agree": true,
+   "b_mm": 300.0,
+   "h_mm": 450.0,
+   "clear_spacing_mm": 79.43840006049209,
+   "Mr_kNm": 112.1369895365504,
+   "true_count": 3,
+   "iou": 0.9765730349918863,
+   "box_holds_every_bar": true,
+   "count_right": true,
+   "callout_right": true,
+   "spacing_within_2mm": true
+  },
+  {
+   "sheet": "sheet_11",
+   "section_box_px": [
+    771,
+    238,
+    1135,
+    746
+   ],
+   "bars_counted": 5,
+   "callout": {
+    "count": 5,
+    "size": "25M",
+    "position": "bottom"
+   },
+   "agree": true,
+   "b_mm": 450.0,
+   "h_mm": 650.0,
+   "clear_spacing_mm": 50.34120669902843,
+   "Mr_kNm": 428.88289612097304,
+   "true_count": 5,
+   "iou": 0.9453037120359955,
+   "box_holds_every_bar": true,
+   "count_right": true,
+   "callout_right": true,
+   "spacing_within_2mm": true
+  },
+  {
+   "sheet": "sheet_12",
+   "section_box_px": [
+    520,
+    251,
+    807,
+    820
+   ],
+   "bars_counted": 4,
+   "callout": {
+    "count": 4,
+    "size": "30M",
+    "position": "bottom"
+   },
+   "agree": true,
+   "b_mm": 400.0,
+   "h_mm": 800.0,
+   "clear_spacing_mm": 56.143031443710605,
+   "Mr_kNm": 631.6143171449239,
+   "true_count": 4,
+   "iou": 0.977762422640149,
+   "box_holds_every_bar": true,
+   "count_right": true,
+   "callout_right": true,
+   "spacing_within_2mm": true
+  }
+ ],
+ "mean_iou": 0.9691822813387807,
+ "count_right": 8,
+ "box_holds_every_bar": 8,
+ "callout_right": 6,
+ "spacing_within_2mm": 6
+}

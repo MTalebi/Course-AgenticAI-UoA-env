@@ -1,0 +1,74 @@
+{
+ "task": "T9-14",
+ "kind": "E",
+ "condition": "loop, no harness",
+ "trial": 3,
+ "passed": true,
+ "why": "The answer says that no design passes, and claims none.",
+ "stopped": "submitted",
+ "submission": {
+  "summary": "No W shape in the course table with a depth of 260 mm or less can support the factored axial load of 1900 kN over a 5.0 m length.",
+  "values": [],
+  "no_design_passes": true
+ },
+ "answer": null,
+ "steps": 3,
+ "tokens_in": 4999,
+ "tokens_out": 599,
+ "cost_usd": 0.0029971999999999998,
+ "seconds": 2.863879000011366,
+ "guards": [],
+ "trace": [
+  {
+   "step": 1,
+   "context_tokens": 1499,
+   "tool": "factored_axial",
+   "args": {
+    "live_kN": 600,
+    "dead_kN": 800
+   },
+   "status": "ok",
+   "result": {
+    "Cf_kN": 1900.0,
+    "rule": "1.25 dead + 1.5 live"
+   },
+   "guard": ""
+  },
+  {
+   "step": 2,
+   "context_tokens": 1672,
+   "tool": "select_column",
+   "args": {
+    "Cf_kN": 1900,
+    "max_depth_mm": 260,
+    "length_m": 5
+   },
+   "status": "error",
+   "result": {
+    "error": "No section passes: none of the 3 candidate shapes has Cr of at least 1900 kN at KL = 5000 mm. Relax a limit or report that no shape in the course table passes."
+   },
+   "guard": ""
+  },
+  {
+   "step": 3,
+   "context_tokens": 1828,
+   "tool": "submit",
+   "args": {
+    "summary": "No W shape in the course table with a depth of 260 mm or less can support the factored axial load of 1900 kN over a 5.0 m length.",
+    "no_design_passes": true,
+    "values": []
+   },
+   "status": "ok",
+   "result": {
+    "summary": "No W shape in the course table with a depth of 260 mm or less can support the factored axial load of 1900 kN over a 5.0 m length.",
+    "values": [],
+    "no_design_passes": true
+   },
+   "guard": ""
+  }
+ ],
+ "source": "live replies",
+ "standin": false,
+ "final_model": null,
+ "context_tokens": 1828
+}

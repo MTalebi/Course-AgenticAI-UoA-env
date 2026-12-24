@@ -1,0 +1,730 @@
+[
+ {
+  "slot": "D1.1",
+  "note": "the mezzanine email read into the six-field form",
+  "match": [
+   "floor beams sized"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span_m": 8.0,
+     "spacing_m": 2.5,
+     "dead_load_kPa": 3.6,
+     "beam_self_weight_kN_per_m": 0.6,
+     "live_load_kPa": 4.8,
+     "deflection_ratio": 360
+    }
+   }
+  ]
+ },
+ {
+  "slot": "D1.2",
+  "note": "the sketch of the portal frame E3 returned as a FrameModel",
+  "match": [
+   "frame in this sketch"
+  ],
+  "replies": [
+   {
+    "json": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    }
+   }
+  ]
+ },
+ {
+  "slot": "D1.3",
+  "note": "the box of the section on sheet 1 and its bar callout",
+  "match": [
+   "read the bar callout"
+  ],
+  "replies": [
+   {
+    "json": {
+     "box_2d": [
+      203,
+      235,
+      688,
+      411
+     ],
+     "bar_callout": "3-25M BOT"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "D1.4 French",
+  "note": "a calculation note in French",
+  "match": [
+   "calculation note",
+   "engineer, in French"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) La poutre W410x46 a une portée de 8 m et reprend une charge pondérée de 30.0 kN/m. Le moment pondéré est de 240.0 kN m pour une résistance de 278.7 kN m. La flèche sous charge vive est de 20.5 mm pour une limite de 22.2 mm."
+   }
+  ]
+ },
+ {
+  "slot": "D1.4 client",
+  "note": "a calculation note for a client",
+  "match": [
+   "calculation note",
+   "the client"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) We selected a W410x46 steel beam for the 8 m span. It carries the design load of 30.0 kN/m with a bending demand of 240.0 against a capacity of 278.7 kN m. Under everyday use it deflects 20.5 mm, within the 22.2 mm allowed."
+   }
+  ]
+ },
+ {
+  "slot": "D1.4 engineer",
+  "note": "a calculation note for a checking engineer",
+  "match": [
+   "calculation note"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) W410x46, span 8 m, factored load 30.0 kN/m. Mf = 240.0 kN m against Mr = 278.7 kN m. Live-load deflection 20.5 mm against a limit of 22.2 mm; deflection governs."
+   }
+  ]
+ },
+ {
+  "slot": "D1.5 step 1",
+  "note": "a scripted tool choice of the frame agent",
+  "match": [
+   "bases might have to be pinned"
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "get_summary",
+      "args": {}
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D1.5 step 2",
+  "note": "a scripted tool choice of the frame agent",
+  "match": [
+   "bases might have to be pinned"
+  ],
+  "turn": 1,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "run_analysis",
+      "args": {}
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D1.5 step 3",
+  "note": "a scripted tool choice of the frame agent",
+  "match": [
+   "bases might have to be pinned"
+  ],
+  "turn": 2,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "set_support",
+      "args": {
+       "base": "pinned"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D1.5 step 4",
+  "note": "a scripted tool choice of the frame agent",
+  "match": [
+   "bases might have to be pinned"
+  ],
+  "turn": 3,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "run_analysis",
+      "args": {}
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D1.5 step 5",
+  "note": "a scripted tool choice of the frame agent",
+  "match": [
+   "bases might have to be pinned"
+  ],
+  "turn": 4,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "set_support",
+      "args": {
+       "base": "fixed"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D1.5 step 6",
+  "note": "a scripted tool choice of the frame agent",
+  "match": [
+   "bases might have to be pinned"
+  ],
+  "turn": 5,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "list_sections",
+      "args": {
+       "max_depth_mm": 320
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D1.5 step 7",
+  "note": "a scripted tool choice of the frame agent",
+  "match": [
+   "bases might have to be pinned"
+  ],
+  "turn": 6,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "set_section",
+      "args": {
+       "group": "columns",
+       "section": "W250x33"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D1.5 step 8",
+  "note": "a scripted tool choice of the frame agent",
+  "match": [
+   "bases might have to be pinned"
+  ],
+  "turn": 7,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "run_analysis",
+      "args": {}
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D1.5 step 9",
+  "note": "a scripted tool choice of the frame agent",
+  "match": [
+   "bases might have to be pinned"
+  ],
+  "turn": 8,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "check_members",
+      "args": {}
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D1.5 answer",
+  "note": "the agent's answer in words",
+  "match": [
+   "bases might have to be pinned"
+  ],
+  "turn": 9,
+  "replies": [
+   {
+    "text": "(stand-in) With pinned bases the service sway rises from about 4.0 mm to about 16.5 mm, above the 8 mm limit. With fixed bases and the beam kept, W250x33 columns pass the teaching checks with a service sway of about 7.9 mm."
+   }
+  ]
+ },
+ {
+  "slot": "D1.6",
+  "note": "the repair chosen from the list",
+  "match": [
+   "Choose one repair"
+  ],
+  "replies": [
+   {
+    "json": {
+     "reason": "(stand-in) The request asks for a roller at N3, and the model has no support there.",
+     "action": "add_roller",
+     "node": "N3"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "1.5 three wordings",
+  "note": "the same question three times",
+  "match": [
+   "what is a simply supported beam"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in, wording 1) A simply supported beam rests on a pin at one end and a roller at the other."
+   },
+   {
+    "text": "(stand-in, wording 2) It is a beam held by two supports that allow its ends to rotate."
+   },
+   {
+    "text": "(stand-in, wording 3) A beam with one pinned end and one roller end, free to rotate at both."
+   }
+  ]
+ },
+ {
+  "slot": "Lab1 step1",
+  "note": "the first call of the lab",
+  "match": [
+   "In one sentence, what is"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) A one-sentence definition would appear here."
+   }
+  ]
+ },
+ {
+  "slot": "Lab1 step3a",
+  "note": "a short definition, ten times",
+  "match": [
+   "In at most eight words"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) Stress at which permanent deformation begins."
+   }
+  ]
+ },
+ {
+  "slot": "Lab1 step3b",
+  "note": "one W shape named, ten times",
+  "match": [
+   "Name one W shape"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) W000x00"
+   }
+  ]
+ },
+ {
+  "slot": "Lab1 step4 products",
+  "note": "a product of two numbers",
+  "match": [
+   "Reply with the number only",
+   "Compute"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) 0"
+   }
+  ]
+ },
+ {
+  "slot": "Lab1 step4 sums",
+  "note": "a sum of member masses",
+  "match": [
+   "Total mass in kg"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) 0"
+   }
+  ]
+ },
+ {
+  "slot": "Lab1 step5 first",
+  "note": "the statement of the span",
+  "match": [
+   "My beam spans 8 m."
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) Noted: a span of 8 m."
+   }
+  ]
+ },
+ {
+  "slot": "Lab1 step5 second",
+  "note": "the question with no context; the service is stateless, so the earlier call is not part of this request",
+  "match": [
+   "What is my beam's span?"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) This request does not state a span."
+   }
+  ]
+ },
+ {
+  "slot": "D2.4 with the system instruction",
+  "note": "the beam question under the system instruction of D2.4; also the request taken apart in 2.3",
+  "match": [
+   "Check a W410x46 floor beam on an 8 m span.",
+   "say which one is missing"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) A reply written under the system instruction would appear here. In a recorded reply, look at the units it uses and at whether it names the values the request does not give."
+   }
+  ]
+ },
+ {
+  "slot": "D2.4 no system instruction",
+  "note": "the same beam question with no system instruction",
+  "match": [
+   "Check a W410x46 floor beam on an 8 m span."
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) A reply to the bare question would appear here. In a recorded reply, compare its units and its handling of missing values with the reply above."
+   }
+  ]
+ },
+ {
+  "slot": "2.3-2 cut-off reply",
+  "note": "a reply stopped by max_output_tokens=12; the stop reason is MAX_TOKENS",
+  "match": [
+   "Explain in one paragraph how a simply supported beam carries a uniform load"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) A simply supported beam carries a uniform load by",
+    "finish_reason": "MAX_TOKENS"
+   }
+  ]
+ },
+ {
+  "slot": "D2.3 turn 1",
+  "note": "the first turn of the general chat",
+  "match": [
+   "What is the capital of Alberta?"
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "text": "(stand-in) The reply to turn 1 would appear here."
+   }
+  ]
+ },
+ {
+  "slot": "D2.3 turn 2",
+  "note": "the second turn of the general chat; the request holds three messages",
+  "match": [
+   "What is the capital of Alberta?"
+  ],
+  "turn": 1,
+  "replies": [
+   {
+    "text": "(stand-in) The reply to turn 2 would appear here. The question names no province; the request carries turn 1 with it."
+   }
+  ]
+ },
+ {
+  "slot": "2.3-5 beam chat turn 1",
+  "note": "the three-turn beam chat behind figure F2.5",
+  "match": [
+   "This floor beam spans 8 m and carries"
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "text": "(stand-in) The reply to turn 1 would appear here."
+   }
+  ]
+ },
+ {
+  "slot": "2.3-5 beam chat turn 2",
+  "note": "the three-turn beam chat behind figure F2.5",
+  "match": [
+   "This floor beam spans 8 m and carries"
+  ],
+  "turn": 1,
+  "replies": [
+   {
+    "text": "(stand-in) The reply to turn 2 would appear here."
+   }
+  ]
+ },
+ {
+  "slot": "2.3-5 beam chat turn 3",
+  "note": "the three-turn beam chat behind figure F2.5",
+  "match": [
+   "This floor beam spans 8 m and carries"
+  ],
+  "turn": 2,
+  "replies": [
+   {
+    "text": "(stand-in) The reply to turn 3 would appear here. A recorded reply shows whether it lists the values of turns 1 and 2."
+   }
+  ]
+ },
+ {
+  "slot": "2.4-3 before",
+  "note": "the recorded reply to the short request of slide 2.4-3",
+  "match": [
+   "Check this beam: W410x46, 8 m, 30 kN/m."
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) The reply to the short request would appear here. In a recorded reply, read three things: its length, what it assumes, and whether it computes."
+   }
+  ]
+ },
+ {
+  "slot": "2.4-4 after",
+  "note": "the recorded reply to the request written with the six rules (slide 2.4-4)",
+  "match": [
+   "list what a strength and deflection check of this floor beam needs"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) GIVEN: the values of the request would be listed here\nMISSING: the values the request does not give would be named here"
+   }
+  ]
+ },
+ {
+  "slot": "Lab2 step1 turn 1",
+  "note": "the chat loop of Lab 2, first turn (also served when the history holds no model turn yet)",
+  "match": [
+   "I am checking a simply supported floor beam"
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "text": "(stand-in) The reply to turn 1 would appear here."
+   }
+  ]
+ },
+ {
+  "slot": "Lab2 step1 turn 2",
+  "note": "the chat loop of Lab 2, second turn",
+  "match": [
+   "I am checking a simply supported floor beam"
+  ],
+  "turn": 1,
+  "replies": [
+   {
+    "text": "(stand-in) The reply to turn 2 would appear here."
+   }
+  ]
+ },
+ {
+  "slot": "Lab2 step1 turn 3",
+  "note": "the chat loop of Lab 2, third turn",
+  "match": [
+   "I am checking a simply supported floor beam"
+  ],
+  "turn": 2,
+  "replies": [
+   {
+    "text": "(stand-in) The reply to turn 3 would appear here. With a key, check that it uses the span from turn 1."
+   }
+  ]
+ },
+ {
+  "slot": "Lab2 step2",
+  "note": "the tutor's reply under the student's system instruction",
+  "match": [
+   "Check a W360x45 floor beam on a 7 m span"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) A reply written under your system instruction would appear here."
+   }
+  ]
+ },
+ {
+  "slot": "Lab2 step4 lookup",
+  "note": "one section named from the pasted table, ten times",
+  "match": [
+   "lightest section in this table"
+  ],
+  "replies": [
+   {
+    "text": "(stand-in) W000x00"
+   }
+  ]
+ },
+ {
+  "slot": "Lab2 step1 as given, message 2 alone",
+  "note": "the start notebook of Lab 2 before the student's fix: the request holds only the second message",
+  "match": [
+   "It carries 30 kN/m factored load and 12 kN/m live load."
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "text": "(stand-in) The reply to a request that holds only the second message would appear here."
+   }
+  ]
+ },
+ {
+  "slot": "Lab2 step1 as given, message 3 alone",
+  "note": "the start notebook of Lab 2 before the student's fix: the request holds only the third message",
+  "match": [
+   "What is the factored moment at midspan?"
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "text": "(stand-in) The reply to a request that holds only the third message would appear here."
+   }
+  ]
+ },
+ {
+  "slot": "Lab2 step3 turn 4",
+  "note": "the six-turn chat through ask() of Lab 2, turns 4 to 6",
+  "match": [
+   "I am checking a simply supported floor beam"
+  ],
+  "turn": 3,
+  "replies": [
+   {
+    "text": "(stand-in) The reply to turn 4 would appear here."
+   }
+  ]
+ },
+ {
+  "slot": "Lab2 step3 turn 5",
+  "note": "the six-turn chat through ask() of Lab 2, turns 4 to 6",
+  "match": [
+   "I am checking a simply supported floor beam"
+  ],
+  "turn": 4,
+  "replies": [
+   {
+    "text": "(stand-in) The reply to turn 5 would appear here."
+   }
+  ]
+ },
+ {
+  "slot": "Lab2 step3 turn 6",
+  "note": "the six-turn chat through ask() of Lab 2, turns 4 to 6",
+  "match": [
+   "I am checking a simply supported floor beam"
+  ],
+  "turn": 5,
+  "replies": [
+   {
+    "text": "(stand-in) The reply to turn 6 would appear here."
+   }
+  ]
+ }
+]

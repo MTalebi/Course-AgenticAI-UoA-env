@@ -1,0 +1,413 @@
+{
+ "name": "s3_first_results_table",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "weak": {
+  "rows": [
+   {
+    "id": "B11",
+    "fields_right": 1,
+    "fields": 1,
+    "wrong_fields": [],
+    "outcome": "W250x33",
+    "true_outcome": "ask: spacing",
+    "outcome_right": false
+   },
+   {
+    "id": "B12",
+    "fields_right": 2,
+    "fields": 3,
+    "wrong_fields": [
+     "factored_load_kN_per_m"
+    ],
+    "outcome": "W530x82",
+    "true_outcome": "W460x60",
+    "outcome_right": false
+   },
+   {
+    "id": "B13",
+    "fields_right": 2,
+    "fields": 3,
+    "wrong_fields": [
+     "factored_load_kN_per_m"
+    ],
+    "outcome": "W410x60",
+    "true_outcome": "W460x52",
+    "outcome_right": false
+   },
+   {
+    "id": "B14",
+    "fields_right": 2,
+    "fields": 3,
+    "wrong_fields": [
+     "factored_load_kN_per_m"
+    ],
+    "outcome": "W360x45",
+    "true_outcome": "W360x33",
+    "outcome_right": false
+   },
+   {
+    "id": "B15",
+    "fields_right": 2,
+    "fields": 3,
+    "wrong_fields": [
+     "factored_load_kN_per_m"
+    ],
+    "outcome": "W460x52",
+    "true_outcome": "W360x45",
+    "outcome_right": false
+   },
+   {
+    "id": "B16",
+    "fields_right": 2,
+    "fields": 3,
+    "wrong_fields": [
+     "factored_load_kN_per_m"
+    ],
+    "outcome": "W460x52",
+    "true_outcome": "W460x52",
+    "outcome_right": true
+   },
+   {
+    "id": "B17",
+    "fields_right": 2,
+    "fields": 3,
+    "wrong_fields": [
+     "factored_load_kN_per_m"
+    ],
+    "outcome": "W250x33",
+    "true_outcome": "W250x33",
+    "outcome_right": true
+   },
+   {
+    "id": "B18",
+    "fields_right": 2,
+    "fields": 3,
+    "wrong_fields": [
+     "factored_load_kN_per_m"
+    ],
+    "outcome": "W360x33",
+    "true_outcome": "W250x33",
+    "outcome_right": false
+   },
+   {
+    "id": "B19",
+    "fields_right": 2,
+    "fields": 3,
+    "wrong_fields": [
+     "factored_load_kN_per_m"
+    ],
+    "outcome": "W360x33",
+    "true_outcome": "W360x33",
+    "outcome_right": true
+   },
+   {
+    "id": "B20",
+    "fields_right": 1,
+    "fields": 1,
+    "wrong_fields": [],
+    "outcome": "W360x45",
+    "true_outcome": "ask: dead_load",
+    "outcome_right": false
+   },
+   {
+    "id": "B21",
+    "fields_right": 3,
+    "fields": 3,
+    "wrong_fields": [],
+    "outcome": "W460x60",
+    "true_outcome": "W460x60",
+    "outcome_right": true
+   },
+   {
+    "id": "B22",
+    "fields_right": 2,
+    "fields": 3,
+    "wrong_fields": [
+     "factored_load_kN_per_m"
+    ],
+    "outcome": "W360x39",
+    "true_outcome": "W360x33",
+    "outcome_right": false
+   },
+   {
+    "id": "B23",
+    "fields_right": 3,
+    "fields": 3,
+    "wrong_fields": [],
+    "outcome": "W250x33",
+    "true_outcome": "W250x33",
+    "outcome_right": true
+   },
+   {
+    "id": "B24",
+    "fields_right": 2,
+    "fields": 3,
+    "wrong_fields": [
+     "factored_load_kN_per_m"
+    ],
+    "outcome": "W250x33",
+    "true_outcome": "W250x33",
+    "outcome_right": true
+   },
+   {
+    "id": "B25",
+    "fields_right": 3,
+    "fields": 3,
+    "wrong_fields": [],
+    "outcome": "W410x46",
+    "true_outcome": "W410x46",
+    "outcome_right": true
+   },
+   {
+    "id": "B26",
+    "fields_right": 2,
+    "fields": 3,
+    "wrong_fields": [
+     "factored_load_kN_per_m"
+    ],
+    "outcome": "W360x45",
+    "true_outcome": "W360x45",
+    "outcome_right": true
+   },
+   {
+    "id": "B27",
+    "fields_right": 3,
+    "fields": 3,
+    "wrong_fields": [],
+    "outcome": "W410x46",
+    "true_outcome": "W410x46",
+    "outcome_right": true
+   },
+   {
+    "id": "B28",
+    "fields_right": 2,
+    "fields": 3,
+    "wrong_fields": [
+     "factored_load_kN_per_m"
+    ],
+    "outcome": "W410x46",
+    "true_outcome": "W410x46",
+    "outcome_right": true
+   },
+   {
+    "id": "B29",
+    "fields_right": 2,
+    "fields": 3,
+    "wrong_fields": [
+     "factored_load_kN_per_m"
+    ],
+    "outcome": "W360x45",
+    "true_outcome": "W360x45",
+    "outcome_right": true
+   },
+   {
+    "id": "B30",
+    "fields_right": 2,
+    "fields": 3,
+    "wrong_fields": [
+     "factored_load_kN_per_m"
+    ],
+    "outcome": "W360x39",
+    "true_outcome": "W360x39",
+    "outcome_right": true
+   }
+  ],
+  "fields_right": 42,
+  "fields": 56,
+  "outcomes_right": 12,
+  "cases": 20,
+  "cost_usd": 0.0037
+ },
+ "designed": {
+  "rows": [
+   {
+    "id": "B11",
+    "fields_right": 6,
+    "fields": 6,
+    "wrong_fields": [],
+    "outcome": "ask: spacing",
+    "true_outcome": "ask: spacing",
+    "outcome_right": true
+   },
+   {
+    "id": "B12",
+    "fields_right": 8,
+    "fields": 8,
+    "wrong_fields": [],
+    "outcome": "W460x60",
+    "true_outcome": "W460x60",
+    "outcome_right": true
+   },
+   {
+    "id": "B13",
+    "fields_right": 8,
+    "fields": 8,
+    "wrong_fields": [],
+    "outcome": "W460x52",
+    "true_outcome": "W460x52",
+    "outcome_right": true
+   },
+   {
+    "id": "B14",
+    "fields_right": 7,
+    "fields": 7,
+    "wrong_fields": [],
+    "outcome": "W360x33",
+    "true_outcome": "W360x33",
+    "outcome_right": true
+   },
+   {
+    "id": "B15",
+    "fields_right": 8,
+    "fields": 8,
+    "wrong_fields": [],
+    "outcome": "W360x45",
+    "true_outcome": "W360x45",
+    "outcome_right": true
+   },
+   {
+    "id": "B16",
+    "fields_right": 8,
+    "fields": 8,
+    "wrong_fields": [],
+    "outcome": "W460x52",
+    "true_outcome": "W460x52",
+    "outcome_right": true
+   },
+   {
+    "id": "B17",
+    "fields_right": 7,
+    "fields": 7,
+    "wrong_fields": [],
+    "outcome": "W250x33",
+    "true_outcome": "W250x33",
+    "outcome_right": true
+   },
+   {
+    "id": "B18",
+    "fields_right": 7,
+    "fields": 7,
+    "wrong_fields": [],
+    "outcome": "W250x33",
+    "true_outcome": "W250x33",
+    "outcome_right": true
+   },
+   {
+    "id": "B19",
+    "fields_right": 8,
+    "fields": 8,
+    "wrong_fields": [],
+    "outcome": "W360x33",
+    "true_outcome": "W360x33",
+    "outcome_right": true
+   },
+   {
+    "id": "B20",
+    "fields_right": 6,
+    "fields": 6,
+    "wrong_fields": [],
+    "outcome": "ask: dead_load",
+    "true_outcome": "ask: dead_load",
+    "outcome_right": true
+   },
+   {
+    "id": "B21",
+    "fields_right": 6,
+    "fields": 6,
+    "wrong_fields": [],
+    "outcome": "W460x60",
+    "true_outcome": "W460x60",
+    "outcome_right": true
+   },
+   {
+    "id": "B22",
+    "fields_right": 6,
+    "fields": 6,
+    "wrong_fields": [],
+    "outcome": "W360x33",
+    "true_outcome": "W360x33",
+    "outcome_right": true
+   },
+   {
+    "id": "B23",
+    "fields_right": 6,
+    "fields": 6,
+    "wrong_fields": [],
+    "outcome": "W250x33",
+    "true_outcome": "W250x33",
+    "outcome_right": true
+   },
+   {
+    "id": "B24",
+    "fields_right": 6,
+    "fields": 6,
+    "wrong_fields": [],
+    "outcome": "W250x33",
+    "true_outcome": "W250x33",
+    "outcome_right": true
+   },
+   {
+    "id": "B25",
+    "fields_right": 6,
+    "fields": 6,
+    "wrong_fields": [],
+    "outcome": "W410x46",
+    "true_outcome": "W410x46",
+    "outcome_right": true
+   },
+   {
+    "id": "B26",
+    "fields_right": 6,
+    "fields": 6,
+    "wrong_fields": [],
+    "outcome": "W360x45",
+    "true_outcome": "W360x45",
+    "outcome_right": true
+   },
+   {
+    "id": "B27",
+    "fields_right": 6,
+    "fields": 6,
+    "wrong_fields": [],
+    "outcome": "W410x46",
+    "true_outcome": "W410x46",
+    "outcome_right": true
+   },
+   {
+    "id": "B28",
+    "fields_right": 7,
+    "fields": 7,
+    "wrong_fields": [],
+    "outcome": "W410x46",
+    "true_outcome": "W410x46",
+    "outcome_right": true
+   },
+   {
+    "id": "B29",
+    "fields_right": 7,
+    "fields": 7,
+    "wrong_fields": [],
+    "outcome": "W360x45",
+    "true_outcome": "W360x45",
+    "outcome_right": true
+   },
+   {
+    "id": "B30",
+    "fields_right": 6,
+    "fields": 6,
+    "wrong_fields": [],
+    "outcome": "W360x39",
+    "true_outcome": "W360x39",
+    "outcome_right": true
+   }
+  ],
+  "fields_right": 135,
+  "fields": 135,
+  "outcomes_right": 20,
+  "cases": 20,
+  "cost_usd": 0.0137
+ },
+ "runs_per_email": 1
+}

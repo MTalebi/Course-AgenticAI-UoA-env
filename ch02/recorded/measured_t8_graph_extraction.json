@@ -1,0 +1,41 @@
+{
+ "name": "t8_graph_extraction",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "n": 4,
+ "rows": [
+  {
+   "id": "F2",
+   "kind": "symmetric",
+   "present": 14,
+   "found": 14,
+   "extra": 0,
+   "columns_equal": true
+  },
+  {
+   "id": "F3",
+   "kind": "symmetric",
+   "present": 14,
+   "found": 14,
+   "extra": 0,
+   "columns_equal": true
+  },
+  {
+   "id": "F4",
+   "kind": "symmetric",
+   "present": 14,
+   "found": 14,
+   "extra": 0,
+   "columns_equal": true
+  },
+  {
+   "id": "F6",
+   "kind": "off_center",
+   "present": 14,
+   "found": 10,
+   "extra": 0,
+   "columns_equal": false
+  }
+ ]
+}

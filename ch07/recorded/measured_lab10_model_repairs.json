@@ -1,0 +1,145 @@
+{
+ "name": "lab10_model_repairs",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": [
+  "repaired",
+  "repaired",
+  "nothing detected",
+  "repaired",
+  "repaired",
+  "repaired",
+  "repaired",
+  "repaired",
+  "repaired",
+  "repaired",
+  "nothing detected",
+  "stopped after 3 attempts",
+  "repaired",
+  "ask the engineer",
+  "ask the engineer"
+ ],
+ "n": 15,
+ "detected": 13,
+ "stable": 10,
+ "equal": 6,
+ "n_settled": 12,
+ "asked": 2,
+ "n_unsettled": 3,
+ "correct": 8,
+ "stable_not_correct": [
+  "T10-05",
+  "T10-06",
+  "T10-08",
+  "T10-09"
+ ],
+ "changes": [
+  [
+   {
+    "type": "add_support",
+    "nodes": [
+     "N3"
+    ],
+    "support": "roller",
+    "reason": "The structure is unstable because it has only two restrained directions at N1, so adding a roller support at N3 prevents rotation about N1 and provides the third restraint required for stability."
+   }
+  ],
+  [
+   {
+    "type": "change_support",
+    "nodes": [
+     "N1",
+     "N4"
+    ],
+    "support": "fixed",
+    "reason": "Both column bases must be fixed to prevent horizontal sliding and provide the required portal frame fixity."
+   }
+  ],
+  [],
+  [
+   {
+    "type": "merge_nodes",
+    "keep": "N3",
+    "remove": "N5",
+    "reason": "Nodes N3 and N5 are located at the same place and need to be merged."
+   }
+  ],
+  [
+   {
+    "type": "change_support",
+    "nodes": [
+     "N00",
+     "N10",
+     "N20"
+    ],
+    "support": "pin",
+    "reason": "The model is unstable because it can slide horizontally, so pinning at least one support (or all base supports) is required to restrain lateral translation."
+   }
+  ],
+  [
+   {
+    "type": "add_support",
+    "nodes": [
+     "N2"
+    ],
+    "support": "roller",
+    "reason": "Adding a roller support at N2 stabilizes the mechanism identified by the structural checks."
+   }
+  ],
+  [
+   {
+    "type": "change_support",
+    "nodes": [
+     "N1"
+    ],
+    "support": "pin",
+    "reason": "Changing the support at N1 to a pin restrains horizontal translation and fixes the instability."
+   }
+  ],
+  [
+   {
+    "type": "change_support",
+    "nodes": [
+     "N1"
+    ],
+    "support": "pin",
+    "reason": "The structure can slide horizontally because both supports are currently rollers, so changing N1 to a pin provides the necessary third restrained direction to prevent rigid body motion in the x-direction."
+   }
+  ],
+  [
+   {
+    "type": "change_support",
+    "nodes": [
+     "N1"
+    ],
+    "support": "fixed",
+    "reason": "The model is unstable because it has only two restrained directions, and changing the support at N1 to fixed will provide the necessary moment restraint."
+   }
+  ],
+  [
+   {
+    "type": "add_support",
+    "nodes": [
+     "N1"
+    ],
+    "support": "fixed",
+    "reason": "The cantilever bracket is specified to be built into the concrete wall at node N1, requiring a fixed support to prevent rigid body motion."
+   }
+  ],
+  [],
+  [],
+  [
+   {
+    "type": "add_member",
+    "start": "N2",
+    "end": "N3",
+    "section": "BAR-3000",
+    "kind": "truss",
+    "A_mm2": 3000.0,
+    "reason": "Adding the second diagonal N2-N3 completes the braced bay and stabilizes the mechanism at the top nodes."
+   }
+  ],
+  [],
+  []
+ ]
+}

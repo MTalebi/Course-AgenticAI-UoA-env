@@ -1,0 +1,16 @@
+{
+ "name": "d21_three_sentences",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "n": 3,
+ "sentences": [
+  "The beam deflects under the live load.",
+  "The girder sags when the floor is loaded.",
+  "The soup needs more salt."
+ ],
+ "numbers_per_sentence": 768,
+ "beam and girder": 0.846,
+ "beam and soup": 0.528,
+ "girder and soup": 0.573
+}

@@ -1,0 +1,1 @@
+Hi, we need the floor beams sized for the new storage mezzanine. They span 8 m, simply supported, at 2.5 m spacing. Dead load is 3.6 kPa plus the beam itself, say 0.6 kN/m. Live load 4.8 kPa. Usual L/360. Job 2217, needed by Friday the 14th.

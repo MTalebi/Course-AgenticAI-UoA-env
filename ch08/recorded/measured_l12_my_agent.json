@@ -1,0 +1,25 @@
+{
+ "name": "l12_my_agent",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "runs": 1,
+ "rows": [
+  {
+   "method": "agent",
+   "mass_kg": 1904.8,
+   "analyses": 7,
+   "above_least_percent": 17.6,
+   "design": {
+    "exterior_columns": "W250x33",
+    "interior_columns": "W310x39",
+    "floor_beams": "W250x45",
+    "roof_beams": "W250x45"
+   },
+   "run": 1,
+   "tokens": 24303,
+   "model_calls": 7,
+   "seconds": 7.6
+  }
+ ]
+}

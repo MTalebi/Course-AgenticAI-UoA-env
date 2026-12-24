@@ -1,0 +1,3187 @@
+{
+ "id": "T4",
+ "description": "12 descriptions of plane frames and trusses in words. The truth of each holds the FrameModel (cekit.frame2d), the FrameSpec where the frame is regular (else null), and the solved reactions and key displacements. Six are regular frames that FrameSpec can express; six are not. Score a model read from the text with compare_models(truth, got). Loads are factored, one load case; reactions in kN and kN m; displacements in mm at the loaded nodes and at the node that moves most. Every number under 'solved' was computed by cekit.frame2d.solve (first-order, linear elastic teaching solver).",
+ "generated_by": "Course_Materials/tools/make_frame_testsets.py",
+ "development": [
+  {
+   "id": "T4-01",
+   "kind": "regular",
+   "structure": "one-bay portal frame (E3)",
+   "text": "Loading dock canopy, one-bay portal frame. Columns are 4.0 m high, W250x73, and both bases are fixed. The beam is 6.0 m long, W410x60. Factored loads, one case: 40 kN horizontal at the top of the left column, pushing to the right, and 24 kN/m gravity on the beam.",
+   "truth": {
+    "spec": {
+     "bays": 1,
+     "stories": 1,
+     "bay_width_m": 6.0,
+     "story_height_m": 4.0,
+     "column_section": "W250x73",
+     "beam_section": "W410x60",
+     "base": "fixed",
+     "story_loads_kN": [
+      40.0
+     ],
+     "beam_loads_kN_m": [
+      24.0
+     ]
+    },
+    "model": {
+     "nodes": [
+      {
+       "id": "N00",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N01",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N10",
+       "x_m": 6.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N11",
+       "x_m": 6.0,
+       "y_m": 4.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C01",
+       "start": "N00",
+       "end": "N01",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C11",
+       "start": "N10",
+       "end": "N11",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B11",
+       "start": "N01",
+       "end": "N11",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N00",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N10",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N01",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B11",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "solved": {
+     "reactions_kN_kNm": {
+      "N00": {
+       "rx_kN": -3.64884,
+       "ry_kN": 60.228,
+       "mz_kNm": 23.0851
+      },
+      "N10": {
+       "rx_kN": -36.3512,
+       "ry_kN": 83.772,
+       "mz_kNm": 66.2827
+      }
+     },
+     "sum_of_reactions_kN": {
+      "rx_kN": -40.0,
+      "ry_kN": 144.0
+     },
+     "displacements_mm": {
+      "N01": {
+       "ux_mm": 6.4373,
+       "uy_mm": -0.129658
+      }
+     },
+     "largest_displacement": {
+      "node": "N01",
+      "mm": 6.43861
+     },
+     "equilibrium_error_kN": 0.0
+    }
+   }
+  },
+  {
+   "id": "T4-02",
+   "kind": "regular",
+   "structure": "two bays, one story, pinned bases",
+   "text": "Hi, can you run the workshop frame for me. Two equal bays of 7.5 m, one story, 4.5 m to the top of steel. All three columns W310x52 on pinned bases. Both beams W460x52. Factored: 25 kN wind at roof level applied at the left column line, acting to the right, plus 18 kN/m gravity on each beam.",
+   "truth": {
+    "spec": {
+     "bays": 2,
+     "stories": 1,
+     "bay_width_m": 7.5,
+     "story_height_m": 4.5,
+     "column_section": "W310x52",
+     "beam_section": "W460x52",
+     "base": "pinned",
+     "story_loads_kN": [
+      25.0
+     ],
+     "beam_loads_kN_m": [
+      18.0
+     ]
+    },
+    "model": {
+     "nodes": [
+      {
+       "id": "N00",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N01",
+       "x_m": 0.0,
+       "y_m": 4.5
+      },
+      {
+       "id": "N10",
+       "x_m": 7.5,
+       "y_m": 0.0
+      },
+      {
+       "id": "N11",
+       "x_m": 7.5,
+       "y_m": 4.5
+      },
+      {
+       "id": "N20",
+       "x_m": 15.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N21",
+       "x_m": 15.0,
+       "y_m": 4.5
+      }
+     ],
+     "members": [
+      {
+       "id": "C01",
+       "start": "N00",
+       "end": "N01",
+       "section": "W310x52",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C11",
+       "start": "N10",
+       "end": "N11",
+       "section": "W310x52",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C21",
+       "start": "N20",
+       "end": "N21",
+       "section": "W310x52",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B11",
+       "start": "N01",
+       "end": "N11",
+       "section": "W460x52",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B21",
+       "start": "N11",
+       "end": "N21",
+       "section": "W460x52",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N00",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N10",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N20",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N01",
+       "fx_kN": 25.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B11",
+       "w_kN_m": 18.0
+      },
+      {
+       "member": "B21",
+       "w_kN_m": 18.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "solved": {
+     "reactions_kN_kNm": {
+      "N00": {
+       "rx_kN": 0.461391,
+       "ry_kN": 50.2385,
+       "mz_kNm": 0.0
+      },
+      "N10": {
+       "rx_kN": -10.3348,
+       "ry_kN": 154.523,
+       "mz_kNm": 0.0
+      },
+      "N20": {
+       "rx_kN": -15.1266,
+       "ry_kN": 65.2385,
+       "mz_kNm": 0.0
+      }
+     },
+     "sum_of_reactions_kN": {
+      "rx_kN": -25.0,
+      "ry_kN": 270.0
+     },
+     "displacements_mm": {
+      "N01": {
+       "ux_mm": 15.1803,
+       "uy_mm": -0.170105
+      }
+     },
+     "largest_displacement": {
+      "node": "N01",
+      "mm": 15.1813
+     },
+     "equilibrium_error_kN": 0.0
+    }
+   }
+  },
+  {
+   "id": "T4-07",
+   "kind": "irregular",
+   "structure": "unequal bays",
+   "text": "Frame on line 4, one story, three columns. The first bay is 5 m and the second is 8 m, so the columns stand at 0, 5 and 13 m. All columns are 4 m high, W250x73, fixed bases. The beam over the short bay is a W360x45 and the one over the long bay is a W460x60. Factored loads: 30 kN horizontal at the top of the first column, to the right, and 20 kN/m gravity on both beams.",
+   "truth": {
+    "spec": null,
+    "model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 5.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N4",
+       "x_m": 5.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N5",
+       "x_m": 13.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N6",
+       "x_m": 13.0,
+       "y_m": 4.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N3",
+       "end": "N4",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C3",
+       "start": "N5",
+       "end": "N6",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N4",
+       "section": "W360x45",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B2",
+       "start": "N4",
+       "end": "N6",
+       "section": "W460x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N3",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N5",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 30.0,
+       "fy_kN": 0.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 20.0
+      },
+      {
+       "member": "B2",
+       "w_kN_m": 20.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "solved": {
+     "reactions_kN_kNm": {
+      "N1": {
+       "rx_kN": -1.69901,
+       "ry_kN": 34.2348,
+       "mz_kNm": 10.5028
+      },
+      "N3": {
+       "rx_kN": 1.3735,
+       "ry_kN": 148.565,
+       "mz_kNm": 6.05537
+      },
+      "N5": {
+       "rx_kN": -29.6745,
+       "ry_kN": 77.2006,
+       "mz_kNm": 47.0114
+      }
+     },
+     "sum_of_reactions_kN": {
+      "rx_kN": -30.0,
+      "ry_kN": 260.0
+     },
+     "displacements_mm": {
+      "N2": {
+       "ux_mm": 2.91037,
+       "uy_mm": -0.0737002
+      }
+     },
+     "largest_displacement": {
+      "node": "N2",
+      "mm": 2.9113
+     },
+     "equilibrium_error_kN": 0.0
+    }
+   }
+  },
+  {
+   "id": "T4-11",
+   "kind": "irregular",
+   "structure": "Warren truss (E4)",
+   "text": "Warren truss for the pipe bridge. Bottom chord joints N1 (0, 0), N2 (4, 0), N3 (8, 0); top chord joints N4 (2, 3) and N5 (6, 3); coordinates in meters. Members: bottom chord N1-N2 and N2-N3, top chord N4-N5, diagonals N1-N4, N4-N2, N2-N5, N5-N3. All members are pin-ended bars with an area of 2000 mm2. Pin at N1, roller at N3. One load: 100 kN downward at N2.",
+   "truth": {
+    "spec": null,
+    "model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 4.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N3",
+       "x_m": 8.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N4",
+       "x_m": 2.0,
+       "y_m": 3.0
+      },
+      {
+       "id": "N5",
+       "x_m": 6.0,
+       "y_m": 3.0
+      }
+     ],
+     "members": [
+      {
+       "id": "N1-N2",
+       "start": "N1",
+       "end": "N2",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N2-N3",
+       "start": "N2",
+       "end": "N3",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N4-N5",
+       "start": "N4",
+       "end": "N5",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N1-N4",
+       "start": "N1",
+       "end": "N4",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N4-N2",
+       "start": "N4",
+       "end": "N2",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N2-N5",
+       "start": "N2",
+       "end": "N5",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N5-N3",
+       "start": "N5",
+       "end": "N3",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N3",
+       "ux": false,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 0,
+       "fy_kN": -100.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [],
+     "E_MPa": 200000
+    },
+    "solved": {
+     "reactions_kN_kNm": {
+      "N1": {
+       "rx_kN": 0.0,
+       "ry_kN": 50.0,
+       "mz_kNm": 0.0
+      },
+      "N3": {
+       "rx_kN": 0.0,
+       "ry_kN": 50.0,
+       "mz_kNm": 0.0
+      }
+     },
+     "sum_of_reactions_kN": {
+      "rx_kN": 0.0,
+      "ry_kN": 100.0
+     },
+     "displacements_mm": {
+      "N2": {
+       "ux_mm": 0.333333,
+       "uy_mm": -1.96867
+      }
+     },
+     "largest_displacement": {
+      "node": "N2",
+      "mm": 1.99669
+     },
+     "equilibrium_error_kN": 0.0,
+     "member_tension_kN": {
+      "N1-N2": 33.3333,
+      "N2-N3": 33.3333,
+      "N4-N5": -66.6667,
+      "N1-N4": -60.0925,
+      "N4-N2": 60.0925,
+      "N2-N5": 60.0925,
+      "N5-N3": -60.0925
+     }
+    }
+   }
+  }
+ ],
+ "test": [
+  {
+   "id": "T4-03",
+   "kind": "regular",
+   "structure": "two bays, two stories",
+   "text": "Office annex frame on grid C: 2 bays at 6 m, 2 stories at 3.6 m each. Columns W250x73 throughout, fixed at the footings. Beams W410x54 at both levels. Factored lateral loads at the left column line, both to the right: 24 kN at the second floor and 16 kN at the roof. Factored gravity: 28 kN/m on the floor beams and 15 kN/m on the roof beams.",
+   "truth": {
+    "spec": {
+     "bays": 2,
+     "stories": 2,
+     "bay_width_m": 6.0,
+     "story_height_m": 3.6,
+     "column_section": "W250x73",
+     "beam_section": "W410x54",
+     "base": "fixed",
+     "story_loads_kN": [
+      24.0,
+      16.0
+     ],
+     "beam_loads_kN_m": [
+      28.0,
+      15.0
+     ]
+    },
+    "model": {
+     "nodes": [
+      {
+       "id": "N00",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N01",
+       "x_m": 0.0,
+       "y_m": 3.6
+      },
+      {
+       "id": "N02",
+       "x_m": 0.0,
+       "y_m": 7.2
+      },
+      {
+       "id": "N10",
+       "x_m": 6.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N11",
+       "x_m": 6.0,
+       "y_m": 3.6
+      },
+      {
+       "id": "N12",
+       "x_m": 6.0,
+       "y_m": 7.2
+      },
+      {
+       "id": "N20",
+       "x_m": 12.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N21",
+       "x_m": 12.0,
+       "y_m": 3.6
+      },
+      {
+       "id": "N22",
+       "x_m": 12.0,
+       "y_m": 7.2
+      }
+     ],
+     "members": [
+      {
+       "id": "C01",
+       "start": "N00",
+       "end": "N01",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C02",
+       "start": "N01",
+       "end": "N02",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C11",
+       "start": "N10",
+       "end": "N11",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C12",
+       "start": "N11",
+       "end": "N12",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C21",
+       "start": "N20",
+       "end": "N21",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C22",
+       "start": "N21",
+       "end": "N22",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B11",
+       "start": "N01",
+       "end": "N11",
+       "section": "W410x54",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B21",
+       "start": "N11",
+       "end": "N21",
+       "section": "W410x54",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B12",
+       "start": "N02",
+       "end": "N12",
+       "section": "W410x54",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B22",
+       "start": "N12",
+       "end": "N22",
+       "section": "W410x54",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N00",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N10",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N20",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N01",
+       "fx_kN": 24.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      },
+      {
+       "node": "N02",
+       "fx_kN": 16.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B11",
+       "w_kN_m": 28.0
+      },
+      {
+       "member": "B21",
+       "w_kN_m": 28.0
+      },
+      {
+       "member": "B12",
+       "w_kN_m": 15.0
+      },
+      {
+       "member": "B22",
+       "w_kN_m": 15.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "solved": {
+     "reactions_kN_kNm": {
+      "N00": {
+       "rx_kN": -1.60971,
+       "ry_kN": 109.771,
+       "mz_kNm": 13.8348
+      },
+      "N10": {
+       "rx_kN": -15.2367,
+       "ry_kN": 276.763,
+       "mz_kNm": 30.0564
+      },
+      "N20": {
+       "rx_kN": -23.1536,
+       "ry_kN": 129.466,
+       "mz_kNm": 39.5349
+      }
+     },
+     "sum_of_reactions_kN": {
+      "rx_kN": -40.0,
+      "ry_kN": 516.0
+     },
+     "displacements_mm": {
+      "N01": {
+       "ux_mm": 3.40645,
+       "uy_mm": -0.212681
+      },
+      "N02": {
+       "ux_mm": 5.97407,
+       "uy_mm": -0.287292
+      }
+     },
+     "largest_displacement": {
+      "node": "N02",
+      "mm": 5.98098
+     },
+     "equilibrium_error_kN": 0.0
+    }
+   }
+  },
+  {
+   "id": "T4-04",
+   "kind": "regular",
+   "structure": "three bays, two stories",
+   "text": "Retail block, line 2. Three bays of 8 m and two stories of 4 m. Every column is a W310x97 with a fixed base; every beam is a W530x66. Factored horizontal loads, applied at the left column line and acting to the right: 45 kN at the first level and 30 kN at the roof. Factored gravity on the beams: 32 kN/m at the first level, 20 kN/m at the roof.",
+   "truth": {
+    "spec": {
+     "bays": 3,
+     "stories": 2,
+     "bay_width_m": 8.0,
+     "story_height_m": 4.0,
+     "column_section": "W310x97",
+     "beam_section": "W530x66",
+     "base": "fixed",
+     "story_loads_kN": [
+      45.0,
+      30.0
+     ],
+     "beam_loads_kN_m": [
+      32.0,
+      20.0
+     ]
+    },
+    "model": {
+     "nodes": [
+      {
+       "id": "N00",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N01",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N02",
+       "x_m": 0.0,
+       "y_m": 8.0
+      },
+      {
+       "id": "N10",
+       "x_m": 8.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N11",
+       "x_m": 8.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N12",
+       "x_m": 8.0,
+       "y_m": 8.0
+      },
+      {
+       "id": "N20",
+       "x_m": 16.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N21",
+       "x_m": 16.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N22",
+       "x_m": 16.0,
+       "y_m": 8.0
+      },
+      {
+       "id": "N30",
+       "x_m": 24.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N31",
+       "x_m": 24.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N32",
+       "x_m": 24.0,
+       "y_m": 8.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C01",
+       "start": "N00",
+       "end": "N01",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C02",
+       "start": "N01",
+       "end": "N02",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C11",
+       "start": "N10",
+       "end": "N11",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C12",
+       "start": "N11",
+       "end": "N12",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C21",
+       "start": "N20",
+       "end": "N21",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C22",
+       "start": "N21",
+       "end": "N22",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C31",
+       "start": "N30",
+       "end": "N31",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C32",
+       "start": "N31",
+       "end": "N32",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B11",
+       "start": "N01",
+       "end": "N11",
+       "section": "W530x66",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B21",
+       "start": "N11",
+       "end": "N21",
+       "section": "W530x66",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B31",
+       "start": "N21",
+       "end": "N31",
+       "section": "W530x66",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B12",
+       "start": "N02",
+       "end": "N12",
+       "section": "W530x66",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B22",
+       "start": "N12",
+       "end": "N22",
+       "section": "W530x66",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B32",
+       "start": "N22",
+       "end": "N32",
+       "section": "W530x66",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N00",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N10",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N20",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N30",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N01",
+       "fx_kN": 45.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      },
+      {
+       "node": "N02",
+       "fx_kN": 30.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B11",
+       "w_kN_m": 32.0
+      },
+      {
+       "member": "B21",
+       "w_kN_m": 32.0
+      },
+      {
+       "member": "B31",
+       "w_kN_m": 32.0
+      },
+      {
+       "member": "B12",
+       "w_kN_m": 20.0
+      },
+      {
+       "member": "B22",
+       "w_kN_m": 20.0
+      },
+      {
+       "member": "B32",
+       "w_kN_m": 20.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "solved": {
+     "reactions_kN_kNm": {
+      "N00": {
+       "rx_kN": 3.42365,
+       "ry_kN": 184.474,
+       "mz_kNm": 14.7373
+      },
+      "N10": {
+       "rx_kN": -22.2922,
+       "ry_kN": 430.658,
+       "mz_kNm": 48.5975
+      },
+      "N20": {
+       "rx_kN": -18.4464,
+       "ry_kN": 426.71,
+       "mz_kNm": 43.2407
+      },
+      "N30": {
+       "rx_kN": -37.685,
+       "ry_kN": 206.158,
+       "mz_kNm": 69.0063
+      }
+     },
+     "sum_of_reactions_kN": {
+      "rx_kN": -75.0,
+      "ry_kN": 1248.0
+     },
+     "displacements_mm": {
+      "N01": {
+       "ux_mm": 3.4802,
+       "uy_mm": -0.299408
+      },
+      "N02": {
+       "ux_mm": 6.35429,
+       "uy_mm": -0.414642
+      }
+     },
+     "largest_displacement": {
+      "node": "N02",
+      "mm": 6.3678
+     },
+     "equilibrium_error_kN": 0.0
+    }
+   }
+  },
+  {
+   "id": "T4-05",
+   "kind": "regular",
+   "structure": "four bays, three stories, pinned bases",
+   "text": "Site note, lab building east frame: 4 bays x 6 m, 3 stories x 3.5 m. Cols W310x97, pinned at the base plates (no moment at the footings). Beams W460x60 all levels. Factored lateral at the left column line, to the right, going up: 36 kN, 30 kN, 18 kN at the roof. Factored gravity on beams, going up: 26 kN/m, 26 kN/m, 14 kN/m on the roof beams.",
+   "truth": {
+    "spec": {
+     "bays": 4,
+     "stories": 3,
+     "bay_width_m": 6.0,
+     "story_height_m": 3.5,
+     "column_section": "W310x97",
+     "beam_section": "W460x60",
+     "base": "pinned",
+     "story_loads_kN": [
+      36.0,
+      30.0,
+      18.0
+     ],
+     "beam_loads_kN_m": [
+      26.0,
+      26.0,
+      14.0
+     ]
+    },
+    "model": {
+     "nodes": [
+      {
+       "id": "N00",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N01",
+       "x_m": 0.0,
+       "y_m": 3.5
+      },
+      {
+       "id": "N02",
+       "x_m": 0.0,
+       "y_m": 7.0
+      },
+      {
+       "id": "N03",
+       "x_m": 0.0,
+       "y_m": 10.5
+      },
+      {
+       "id": "N10",
+       "x_m": 6.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N11",
+       "x_m": 6.0,
+       "y_m": 3.5
+      },
+      {
+       "id": "N12",
+       "x_m": 6.0,
+       "y_m": 7.0
+      },
+      {
+       "id": "N13",
+       "x_m": 6.0,
+       "y_m": 10.5
+      },
+      {
+       "id": "N20",
+       "x_m": 12.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N21",
+       "x_m": 12.0,
+       "y_m": 3.5
+      },
+      {
+       "id": "N22",
+       "x_m": 12.0,
+       "y_m": 7.0
+      },
+      {
+       "id": "N23",
+       "x_m": 12.0,
+       "y_m": 10.5
+      },
+      {
+       "id": "N30",
+       "x_m": 18.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N31",
+       "x_m": 18.0,
+       "y_m": 3.5
+      },
+      {
+       "id": "N32",
+       "x_m": 18.0,
+       "y_m": 7.0
+      },
+      {
+       "id": "N33",
+       "x_m": 18.0,
+       "y_m": 10.5
+      },
+      {
+       "id": "N40",
+       "x_m": 24.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N41",
+       "x_m": 24.0,
+       "y_m": 3.5
+      },
+      {
+       "id": "N42",
+       "x_m": 24.0,
+       "y_m": 7.0
+      },
+      {
+       "id": "N43",
+       "x_m": 24.0,
+       "y_m": 10.5
+      }
+     ],
+     "members": [
+      {
+       "id": "C01",
+       "start": "N00",
+       "end": "N01",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C02",
+       "start": "N01",
+       "end": "N02",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C03",
+       "start": "N02",
+       "end": "N03",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C11",
+       "start": "N10",
+       "end": "N11",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C12",
+       "start": "N11",
+       "end": "N12",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C13",
+       "start": "N12",
+       "end": "N13",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C21",
+       "start": "N20",
+       "end": "N21",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C22",
+       "start": "N21",
+       "end": "N22",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C23",
+       "start": "N22",
+       "end": "N23",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C31",
+       "start": "N30",
+       "end": "N31",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C32",
+       "start": "N31",
+       "end": "N32",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C33",
+       "start": "N32",
+       "end": "N33",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C41",
+       "start": "N40",
+       "end": "N41",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C42",
+       "start": "N41",
+       "end": "N42",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C43",
+       "start": "N42",
+       "end": "N43",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B11",
+       "start": "N01",
+       "end": "N11",
+       "section": "W460x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B21",
+       "start": "N11",
+       "end": "N21",
+       "section": "W460x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B31",
+       "start": "N21",
+       "end": "N31",
+       "section": "W460x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B41",
+       "start": "N31",
+       "end": "N41",
+       "section": "W460x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B12",
+       "start": "N02",
+       "end": "N12",
+       "section": "W460x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B22",
+       "start": "N12",
+       "end": "N22",
+       "section": "W460x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B32",
+       "start": "N22",
+       "end": "N32",
+       "section": "W460x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B42",
+       "start": "N32",
+       "end": "N42",
+       "section": "W460x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B13",
+       "start": "N03",
+       "end": "N13",
+       "section": "W460x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B23",
+       "start": "N13",
+       "end": "N23",
+       "section": "W460x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B33",
+       "start": "N23",
+       "end": "N33",
+       "section": "W460x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B43",
+       "start": "N33",
+       "end": "N43",
+       "section": "W460x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N00",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N10",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N20",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N30",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N40",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N01",
+       "fx_kN": 36.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      },
+      {
+       "node": "N02",
+       "fx_kN": 30.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      },
+      {
+       "node": "N03",
+       "fx_kN": 18.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B11",
+       "w_kN_m": 26.0
+      },
+      {
+       "member": "B21",
+       "w_kN_m": 26.0
+      },
+      {
+       "member": "B31",
+       "w_kN_m": 26.0
+      },
+      {
+       "member": "B41",
+       "w_kN_m": 26.0
+      },
+      {
+       "member": "B12",
+       "w_kN_m": 26.0
+      },
+      {
+       "member": "B22",
+       "w_kN_m": 26.0
+      },
+      {
+       "member": "B32",
+       "w_kN_m": 26.0
+      },
+      {
+       "member": "B42",
+       "w_kN_m": 26.0
+      },
+      {
+       "member": "B13",
+       "w_kN_m": 14.0
+      },
+      {
+       "member": "B23",
+       "w_kN_m": 14.0
+      },
+      {
+       "member": "B33",
+       "w_kN_m": 14.0
+      },
+      {
+       "member": "B43",
+       "w_kN_m": 14.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "solved": {
+     "reactions_kN_kNm": {
+      "N00": {
+       "rx_kN": -8.25433,
+       "ry_kN": 166.331,
+       "mz_kNm": 0.0
+      },
+      "N10": {
+       "rx_kN": -18.9091,
+       "ry_kN": 407.71,
+       "mz_kNm": 0.0
+      },
+      "N20": {
+       "rx_kN": -17.9472,
+       "ry_kN": 395.307,
+       "mz_kNm": 0.0
+      },
+      "N30": {
+       "rx_kN": -17.935,
+       "ry_kN": 401.432,
+       "mz_kNm": 0.0
+      },
+      "N40": {
+       "rx_kN": -20.9544,
+       "ry_kN": 213.22,
+       "mz_kNm": 0.0
+      }
+     },
+     "sum_of_reactions_kN": {
+      "rx_kN": -84.0,
+      "ry_kN": 1584.0
+     },
+     "displacements_mm": {
+      "N01": {
+       "ux_mm": 8.59964,
+       "uy_mm": -0.236215
+      },
+      "N02": {
+       "ux_mm": 11.6678,
+       "uy_mm": -0.389242
+      },
+      "N03": {
+       "ux_mm": 12.8382,
+       "uy_mm": -0.443152
+      }
+     },
+     "largest_displacement": {
+      "node": "N03",
+      "mm": 12.8458
+     },
+     "equilibrium_error_kN": 0.0
+    }
+   }
+  },
+  {
+   "id": "T4-06",
+   "kind": "regular",
+   "structure": "five bays, four stories",
+   "text": "Please set up the long frame of the parkade stair block: five bays of 7 m, four stories of 3.6 m. W310x97 columns, fixed bases. W530x74 beams at every level. Factored horizontal loads at the left column line, to the right, from the first level up: 40, 36, 30, and 16 kN. Factored gravity on the beams: 30 kN/m at each of the three floors and 18 kN/m at the roof.",
+   "truth": {
+    "spec": {
+     "bays": 5,
+     "stories": 4,
+     "bay_width_m": 7.0,
+     "story_height_m": 3.6,
+     "column_section": "W310x97",
+     "beam_section": "W530x74",
+     "base": "fixed",
+     "story_loads_kN": [
+      40.0,
+      36.0,
+      30.0,
+      16.0
+     ],
+     "beam_loads_kN_m": [
+      30.0,
+      30.0,
+      30.0,
+      18.0
+     ]
+    },
+    "model": {
+     "nodes": [
+      {
+       "id": "N00",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N01",
+       "x_m": 0.0,
+       "y_m": 3.6
+      },
+      {
+       "id": "N02",
+       "x_m": 0.0,
+       "y_m": 7.2
+      },
+      {
+       "id": "N03",
+       "x_m": 0.0,
+       "y_m": 10.8
+      },
+      {
+       "id": "N04",
+       "x_m": 0.0,
+       "y_m": 14.4
+      },
+      {
+       "id": "N10",
+       "x_m": 7.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N11",
+       "x_m": 7.0,
+       "y_m": 3.6
+      },
+      {
+       "id": "N12",
+       "x_m": 7.0,
+       "y_m": 7.2
+      },
+      {
+       "id": "N13",
+       "x_m": 7.0,
+       "y_m": 10.8
+      },
+      {
+       "id": "N14",
+       "x_m": 7.0,
+       "y_m": 14.4
+      },
+      {
+       "id": "N20",
+       "x_m": 14.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N21",
+       "x_m": 14.0,
+       "y_m": 3.6
+      },
+      {
+       "id": "N22",
+       "x_m": 14.0,
+       "y_m": 7.2
+      },
+      {
+       "id": "N23",
+       "x_m": 14.0,
+       "y_m": 10.8
+      },
+      {
+       "id": "N24",
+       "x_m": 14.0,
+       "y_m": 14.4
+      },
+      {
+       "id": "N30",
+       "x_m": 21.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N31",
+       "x_m": 21.0,
+       "y_m": 3.6
+      },
+      {
+       "id": "N32",
+       "x_m": 21.0,
+       "y_m": 7.2
+      },
+      {
+       "id": "N33",
+       "x_m": 21.0,
+       "y_m": 10.8
+      },
+      {
+       "id": "N34",
+       "x_m": 21.0,
+       "y_m": 14.4
+      },
+      {
+       "id": "N40",
+       "x_m": 28.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N41",
+       "x_m": 28.0,
+       "y_m": 3.6
+      },
+      {
+       "id": "N42",
+       "x_m": 28.0,
+       "y_m": 7.2
+      },
+      {
+       "id": "N43",
+       "x_m": 28.0,
+       "y_m": 10.8
+      },
+      {
+       "id": "N44",
+       "x_m": 28.0,
+       "y_m": 14.4
+      },
+      {
+       "id": "N50",
+       "x_m": 35.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N51",
+       "x_m": 35.0,
+       "y_m": 3.6
+      },
+      {
+       "id": "N52",
+       "x_m": 35.0,
+       "y_m": 7.2
+      },
+      {
+       "id": "N53",
+       "x_m": 35.0,
+       "y_m": 10.8
+      },
+      {
+       "id": "N54",
+       "x_m": 35.0,
+       "y_m": 14.4
+      }
+     ],
+     "members": [
+      {
+       "id": "C01",
+       "start": "N00",
+       "end": "N01",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C02",
+       "start": "N01",
+       "end": "N02",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C03",
+       "start": "N02",
+       "end": "N03",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C04",
+       "start": "N03",
+       "end": "N04",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C11",
+       "start": "N10",
+       "end": "N11",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C12",
+       "start": "N11",
+       "end": "N12",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C13",
+       "start": "N12",
+       "end": "N13",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C14",
+       "start": "N13",
+       "end": "N14",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C21",
+       "start": "N20",
+       "end": "N21",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C22",
+       "start": "N21",
+       "end": "N22",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C23",
+       "start": "N22",
+       "end": "N23",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C24",
+       "start": "N23",
+       "end": "N24",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C31",
+       "start": "N30",
+       "end": "N31",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C32",
+       "start": "N31",
+       "end": "N32",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C33",
+       "start": "N32",
+       "end": "N33",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C34",
+       "start": "N33",
+       "end": "N34",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C41",
+       "start": "N40",
+       "end": "N41",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C42",
+       "start": "N41",
+       "end": "N42",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C43",
+       "start": "N42",
+       "end": "N43",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C44",
+       "start": "N43",
+       "end": "N44",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C51",
+       "start": "N50",
+       "end": "N51",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C52",
+       "start": "N51",
+       "end": "N52",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C53",
+       "start": "N52",
+       "end": "N53",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C54",
+       "start": "N53",
+       "end": "N54",
+       "section": "W310x97",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B11",
+       "start": "N01",
+       "end": "N11",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B21",
+       "start": "N11",
+       "end": "N21",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B31",
+       "start": "N21",
+       "end": "N31",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B41",
+       "start": "N31",
+       "end": "N41",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B51",
+       "start": "N41",
+       "end": "N51",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B12",
+       "start": "N02",
+       "end": "N12",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B22",
+       "start": "N12",
+       "end": "N22",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B32",
+       "start": "N22",
+       "end": "N32",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B42",
+       "start": "N32",
+       "end": "N42",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B52",
+       "start": "N42",
+       "end": "N52",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B13",
+       "start": "N03",
+       "end": "N13",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B23",
+       "start": "N13",
+       "end": "N23",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B33",
+       "start": "N23",
+       "end": "N33",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B43",
+       "start": "N33",
+       "end": "N43",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B53",
+       "start": "N43",
+       "end": "N53",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B14",
+       "start": "N04",
+       "end": "N14",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B24",
+       "start": "N14",
+       "end": "N24",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B34",
+       "start": "N24",
+       "end": "N34",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B44",
+       "start": "N34",
+       "end": "N44",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B54",
+       "start": "N44",
+       "end": "N54",
+       "section": "W530x74",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N00",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N10",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N20",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N30",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N40",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N50",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N01",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      },
+      {
+       "node": "N02",
+       "fx_kN": 36.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      },
+      {
+       "node": "N03",
+       "fx_kN": 30.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      },
+      {
+       "node": "N04",
+       "fx_kN": 16.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B11",
+       "w_kN_m": 30.0
+      },
+      {
+       "member": "B21",
+       "w_kN_m": 30.0
+      },
+      {
+       "member": "B31",
+       "w_kN_m": 30.0
+      },
+      {
+       "member": "B41",
+       "w_kN_m": 30.0
+      },
+      {
+       "member": "B51",
+       "w_kN_m": 30.0
+      },
+      {
+       "member": "B12",
+       "w_kN_m": 30.0
+      },
+      {
+       "member": "B22",
+       "w_kN_m": 30.0
+      },
+      {
+       "member": "B32",
+       "w_kN_m": 30.0
+      },
+      {
+       "member": "B42",
+       "w_kN_m": 30.0
+      },
+      {
+       "member": "B52",
+       "w_kN_m": 30.0
+      },
+      {
+       "member": "B13",
+       "w_kN_m": 30.0
+      },
+      {
+       "member": "B23",
+       "w_kN_m": 30.0
+      },
+      {
+       "member": "B33",
+       "w_kN_m": 30.0
+      },
+      {
+       "member": "B43",
+       "w_kN_m": 30.0
+      },
+      {
+       "member": "B53",
+       "w_kN_m": 30.0
+      },
+      {
+       "member": "B14",
+       "w_kN_m": 18.0
+      },
+      {
+       "member": "B24",
+       "w_kN_m": 18.0
+      },
+      {
+       "member": "B34",
+       "w_kN_m": 18.0
+      },
+      {
+       "member": "B44",
+       "w_kN_m": 18.0
+      },
+      {
+       "member": "B54",
+       "w_kN_m": 18.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "solved": {
+     "reactions_kN_kNm": {
+      "N00": {
+       "rx_kN": -2.08693,
+       "ry_kN": 339.786,
+       "mz_kNm": 21.3809
+      },
+      "N10": {
+       "rx_kN": -23.5393,
+       "ry_kN": 775.819,
+       "mz_kNm": 46.6676
+      },
+      "N20": {
+       "rx_kN": -21.1842,
+       "ry_kN": 755.416,
+       "mz_kNm": 43.5176
+      },
+      "N30": {
+       "rx_kN": -21.2993,
+       "ry_kN": 755.925,
+       "mz_kNm": 43.4749
+      },
+      "N40": {
+       "rx_kN": -20.3071,
+       "ry_kN": 769.407,
+       "mz_kNm": 42.2489
+      },
+      "N50": {
+       "rx_kN": -33.5832,
+       "ry_kN": 383.646,
+       "mz_kNm": 58.3026
+      }
+     },
+     "sum_of_reactions_kN": {
+      "rx_kN": -122.0,
+      "ry_kN": 3780.0
+     },
+     "displacements_mm": {
+      "N01": {
+       "ux_mm": 2.75681,
+       "uy_mm": -0.496336
+      },
+      "N02": {
+       "ux_mm": 5.55458,
+       "uy_mm": -0.862689
+      },
+      "N03": {
+       "ux_mm": 7.1365,
+       "uy_mm": -1.09128
+      },
+      "N04": {
+       "ux_mm": 7.95839,
+       "uy_mm": -1.17651
+      },
+      "N14": {
+       "ux_mm": 7.79969,
+       "uy_mm": -2.63859
+      }
+     },
+     "largest_displacement": {
+      "node": "N14",
+      "mm": 8.23391
+     },
+     "equilibrium_error_kN": 0.0
+    }
+   }
+  },
+  {
+   "id": "T4-08",
+   "kind": "irregular",
+   "structure": "columns of unequal height",
+   "text": "Entrance frame on the sloping side of the site. One bay, 7 m between columns. The beam is level, 5 m above the left footing. The right footing sits 1.5 m higher than the left one, so the left column is 5 m long and the right column 3.5 m. Columns W310x52, both fixed at the footings. Beam W460x52. Factored: 20 kN horizontal at the top of the left column, to the right, and 22 kN/m gravity on the beam.",
+   "truth": {
+    "spec": null,
+    "model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 5.0
+      },
+      {
+       "id": "N3",
+       "x_m": 7.0,
+       "y_m": 5.0
+      },
+      {
+       "id": "N4",
+       "x_m": 7.0,
+       "y_m": 1.5
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W310x52",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W460x52",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W310x52",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 20.0,
+       "fy_kN": 0.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 22.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "solved": {
+     "reactions_kN_kNm": {
+      "N1": {
+       "rx_kN": 13.1063,
+       "ry_kN": 73.2544,
+       "mz_kNm": -19.2075
+      },
+      "N4": {
+       "rx_kN": -33.1063,
+       "ry_kN": 80.7456,
+       "mz_kNm": 43.329
+      }
+     },
+     "sum_of_reactions_kN": {
+      "rx_kN": -20.0,
+      "ry_kN": 154.0
+     },
+     "displacements_mm": {
+      "N2": {
+       "ux_mm": 1.38903,
+       "uy_mm": -0.275596
+      }
+     },
+     "largest_displacement": {
+      "node": "N2",
+      "mm": 1.41611
+     },
+     "equilibrium_error_kN": 0.0
+    }
+   }
+  },
+  {
+   "id": "T4-09",
+   "kind": "irregular",
+   "structure": "gable frame",
+   "text": "Storage shed gable frame, 12 m span. Eaves at 4 m, ridge at 6 m at midspan. Columns W310x52 on pinned bases. The two rafters are W410x54 and run straight from each eave to the ridge. The roof load comes in through the purlins, so take it as factored point loads, all downward: 40 kN at the ridge and 20 kN at each eave. Factored wind: 15 kN horizontal at the left eave, to the right.",
+   "truth": {
+    "spec": null,
+    "model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 6.0
+      },
+      {
+       "id": "N4",
+       "x_m": 12.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N5",
+       "x_m": 12.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W310x52",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "R1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x54",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "R2",
+       "start": "N3",
+       "end": "N4",
+       "section": "W410x54",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N5",
+       "end": "N4",
+       "section": "W310x52",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N5",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 15.0,
+       "fy_kN": -20.0,
+       "mz_kNm": 0
+      },
+      {
+       "node": "N3",
+       "fx_kN": 0.0,
+       "fy_kN": -40.0,
+       "mz_kNm": 0
+      },
+      {
+       "node": "N4",
+       "fx_kN": 0.0,
+       "fy_kN": -20.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [],
+     "E_MPa": 200000
+    },
+    "solved": {
+     "reactions_kN_kNm": {
+      "N1": {
+       "rx_kN": 1.62104,
+       "ry_kN": 35.0,
+       "mz_kNm": 0.0
+      },
+      "N5": {
+       "rx_kN": -16.621,
+       "ry_kN": 45.0,
+       "mz_kNm": 0.0
+      }
+     },
+     "sum_of_reactions_kN": {
+      "rx_kN": -15.0,
+      "ry_kN": 80.0
+     },
+     "displacements_mm": {
+      "N2": {
+       "ux_mm": 10.0144,
+       "uy_mm": -0.105341
+      },
+      "N3": {
+       "ux_mm": 13.5516,
+       "uy_mm": -11.0169
+      },
+      "N4": {
+       "ux_mm": 17.0633,
+       "uy_mm": -0.135438
+      }
+     },
+     "largest_displacement": {
+      "node": "N3",
+      "mm": 17.4647
+     },
+     "equilibrium_error_kN": 0.0
+    }
+   }
+  },
+  {
+   "id": "T4-10",
+   "kind": "irregular",
+   "structure": "setback",
+   "text": "Two-bay frame with a setback. Bays are 6 m, stories are 4 m. The first story covers both bays; the second story stands over the left bay only, so there is no column or beam above the right bay. All columns W250x73, the three bases fixed. All beams W410x54. Factored horizontal loads at the left column line, to the right: 30 kN at the first level and 15 kN at the roof. Factored gravity: 28 kN/m on the two first-level beams and 16 kN/m on the roof beam.",
+   "truth": {
+    "spec": null,
+    "model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 6.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N3",
+       "x_m": 12.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N4",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N5",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N6",
+       "x_m": 12.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N7",
+       "x_m": 0.0,
+       "y_m": 8.0
+      },
+      {
+       "id": "N8",
+       "x_m": 6.0,
+       "y_m": 8.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N4",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N2",
+       "end": "N5",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C3",
+       "start": "N3",
+       "end": "N6",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C4",
+       "start": "N4",
+       "end": "N7",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C5",
+       "start": "N5",
+       "end": "N8",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N4",
+       "end": "N5",
+       "section": "W410x54",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B2",
+       "start": "N5",
+       "end": "N6",
+       "section": "W410x54",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B3",
+       "start": "N7",
+       "end": "N8",
+       "section": "W410x54",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N2",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N3",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N4",
+       "fx_kN": 30.0,
+       "fy_kN": 0.0,
+       "mz_kNm": 0
+      },
+      {
+       "node": "N7",
+       "fx_kN": 15.0,
+       "fy_kN": 0.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 28.0
+      },
+      {
+       "member": "B2",
+       "w_kN_m": 28.0
+      },
+      {
+       "member": "B3",
+       "w_kN_m": 16.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "solved": {
+     "reactions_kN_kNm": {
+      "N1": {
+       "rx_kN": -2.76051,
+       "ry_kN": 107.354,
+       "mz_kNm": 17.2762
+      },
+      "N2": {
+       "rx_kN": -12.3197,
+       "ry_kN": 241.947,
+       "mz_kNm": 29.7763
+      },
+      "N3": {
+       "rx_kN": -29.9198,
+       "ry_kN": 82.6997,
+       "mz_kNm": 52.8716
+      }
+     },
+     "sum_of_reactions_kN": {
+      "rx_kN": -45.0,
+      "ry_kN": 432.0
+     },
+     "displacements_mm": {
+      "N4": {
+       "ux_mm": 4.80344,
+       "uy_mm": -0.231109
+      },
+      "N7": {
+       "ux_mm": 10.7438,
+       "uy_mm": -0.320023
+      }
+     },
+     "largest_displacement": {
+      "node": "N7",
+      "mm": 10.7486
+     },
+     "equilibrium_error_kN": 0.0
+    }
+   }
+  },
+  {
+   "id": "T4-12",
+   "kind": "irregular",
+   "structure": "frame with an overhang",
+   "text": "Canopy frame: columns 6 m apart and 4 m high, W250x73, fixed bases. The W410x60 beam runs over both columns and carries on 2 m past the right column as a cantilever, with nothing under its tip. Factored loads: 24 kN/m gravity along the whole beam, the overhang included; a 15 kN point load downward at the tip of the overhang; 20 kN horizontal at the top of the left column, to the right.",
+   "truth": {
+    "spec": null,
+    "model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N5",
+       "x_m": 8.0,
+       "y_m": 4.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B2",
+       "start": "N3",
+       "end": "N5",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 20.0,
+       "fy_kN": 0.0,
+       "mz_kNm": 0
+      },
+      {
+       "node": "N5",
+       "fx_kN": 0.0,
+       "fy_kN": -15.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      },
+      {
+       "member": "B2",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "solved": {
+     "reactions_kN_kNm": {
+      "N1": {
+       "rx_kN": -2.50947,
+       "ry_kN": 54.6739,
+       "mz_kNm": 17.1319
+      },
+      "N4": {
+       "rx_kN": -17.4905,
+       "ry_kN": 152.326,
+       "mz_kNm": 36.9116
+      }
+     },
+     "sum_of_reactions_kN": {
+      "rx_kN": -20.0,
+      "ry_kN": 207.0
+     },
+     "displacements_mm": {
+      "N2": {
+       "ux_mm": 4.87072,
+       "uy_mm": -0.117701
+      },
+      "N5": {
+       "ux_mm": 4.80179,
+       "uy_mm": -3.05074
+      }
+     },
+     "largest_displacement": {
+      "node": "N5",
+      "mm": 5.68895
+     },
+     "equilibrium_error_kN": 0.0
+    }
+   }
+  }
+ ]
+}

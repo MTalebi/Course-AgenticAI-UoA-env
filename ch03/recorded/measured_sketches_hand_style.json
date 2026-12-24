@@ -1,0 +1,74 @@
+{
+ "name": "sketches_hand_style",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-18",
+ "status": "measured",
+ "n": 6,
+ "equal": 4,
+ "rows": [
+  {
+   "id": "T5-03",
+   "equal": false,
+   "unreadable": [],
+   "missing": [],
+   "extra": [],
+   "different": [
+    "member N1-N2 (N1-N2): expected truss BAR-2000, got truss Custom",
+    "member N2-N3 (N2-N3): expected truss BAR-2000, got truss Custom",
+    "member N4-N5 (N4-N5): expected truss BAR-2000, got truss Custom",
+    "member N1-N4 (N1-N4): expected truss BAR-2000, got truss Custom",
+    "member N4-N2 (N2-N4): expected truss BAR-2000, got truss Custom",
+    "member N2-N5 (N2-N5): expected truss BAR-2000, got truss Custom",
+    "member N5-N3 (N3-N5): expected truss BAR-2000, got truss Custom"
+   ]
+  },
+  {
+   "id": "T5-04",
+   "equal": true,
+   "unreadable": [],
+   "missing": [],
+   "extra": [],
+   "different": []
+  },
+  {
+   "id": "T5-05",
+   "equal": true,
+   "unreadable": [],
+   "missing": [],
+   "extra": [],
+   "different": []
+  },
+  {
+   "id": "T5-06",
+   "equal": true,
+   "unreadable": [],
+   "missing": [],
+   "extra": [],
+   "different": []
+  },
+  {
+   "id": "T5-07",
+   "equal": true,
+   "unreadable": [],
+   "missing": [],
+   "extra": [],
+   "different": []
+  },
+  {
+   "id": "T5-08",
+   "equal": false,
+   "unreadable": [],
+   "missing": [],
+   "extra": [],
+   "different": [
+    "member N1-N2 (N1-N2): expected truss BAR-2000, got truss Default",
+    "member N2-N3 (N2-N3): expected truss BAR-2000, got truss Default",
+    "member N4-N5 (N4-N5): expected truss BAR-2000, got truss Default",
+    "member N1-N4 (N1-N4): expected truss BAR-2000, got truss Default",
+    "member N4-N2 (N2-N4): expected truss BAR-2000, got truss Default",
+    "member N2-N5 (N2-N5): expected truss BAR-2000, got truss Default",
+    "member N5-N3 (N3-N5): expected truss BAR-2000, got truss Default"
+   ]
+  }
+ ]
+}

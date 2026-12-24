@@ -1,0 +1,11 @@
+{
+ "name": "pipeline_20_three_trials",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "trials": 3,
+ "cases": 20,
+ "mixed": [],
+ "pass_every_trial": 20,
+ "fail_every_trial": 0
+}

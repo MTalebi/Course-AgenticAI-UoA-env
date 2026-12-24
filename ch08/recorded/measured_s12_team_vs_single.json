@@ -1,0 +1,301 @@
+{
+ "name": "s12_team_vs_single",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "tasks": [
+  "T-a",
+  "T-d",
+  "T-e",
+  "T-f",
+  "T-h"
+ ],
+ "runs": 3,
+ "summary": {
+  "one agent": {
+   "passed": 14,
+   "of": 15,
+   "tokens_median": 1621,
+   "seconds_median": 2.2
+  },
+  "team": {
+   "passed": 12,
+   "of": 15,
+   "tokens_median": 4372,
+   "seconds_median": 5.2
+  }
+ },
+ "rows": [
+  {
+   "method": "one agent",
+   "task": "T-a",
+   "run": 1,
+   "passed": true,
+   "model_calls": 4,
+   "tokens": 1605,
+   "seconds": 2.4
+  },
+  {
+   "method": "one agent",
+   "task": "T-a",
+   "run": 2,
+   "passed": true,
+   "model_calls": 4,
+   "tokens": 1607,
+   "seconds": 2.3
+  },
+  {
+   "method": "one agent",
+   "task": "T-a",
+   "run": 3,
+   "passed": true,
+   "model_calls": 4,
+   "tokens": 1606,
+   "seconds": 2.1
+  },
+  {
+   "method": "one agent",
+   "task": "T-d",
+   "run": 1,
+   "passed": true,
+   "model_calls": 4,
+   "tokens": 1611,
+   "seconds": 2.6
+  },
+  {
+   "method": "one agent",
+   "task": "T-d",
+   "run": 2,
+   "passed": true,
+   "model_calls": 4,
+   "tokens": 1621,
+   "seconds": 1.9
+  },
+  {
+   "method": "one agent",
+   "task": "T-d",
+   "run": 3,
+   "passed": true,
+   "model_calls": 4,
+   "tokens": 1624,
+   "seconds": 2.0
+  },
+  {
+   "method": "one agent",
+   "task": "T-e",
+   "run": 1,
+   "passed": false,
+   "model_calls": 4,
+   "tokens": 1439,
+   "seconds": 1.8
+  },
+  {
+   "method": "one agent",
+   "task": "T-e",
+   "run": 2,
+   "passed": true,
+   "model_calls": 4,
+   "tokens": 1451,
+   "seconds": 2.0
+  },
+  {
+   "method": "one agent",
+   "task": "T-e",
+   "run": 3,
+   "passed": true,
+   "model_calls": 4,
+   "tokens": 1448,
+   "seconds": 2.4
+  },
+  {
+   "method": "one agent",
+   "task": "T-f",
+   "run": 1,
+   "passed": true,
+   "model_calls": 4,
+   "tokens": 1676,
+   "seconds": 2.1
+  },
+  {
+   "method": "one agent",
+   "task": "T-f",
+   "run": 2,
+   "passed": true,
+   "model_calls": 4,
+   "tokens": 1658,
+   "seconds": 3.7
+  },
+  {
+   "method": "one agent",
+   "task": "T-f",
+   "run": 3,
+   "passed": true,
+   "model_calls": 4,
+   "tokens": 1664,
+   "seconds": 2.2
+  },
+  {
+   "method": "one agent",
+   "task": "T-h",
+   "run": 1,
+   "passed": true,
+   "model_calls": 4,
+   "tokens": 1670,
+   "seconds": 2.2
+  },
+  {
+   "method": "one agent",
+   "task": "T-h",
+   "run": 2,
+   "passed": true,
+   "model_calls": 4,
+   "tokens": 1653,
+   "seconds": 4.3
+  },
+  {
+   "method": "one agent",
+   "task": "T-h",
+   "run": 3,
+   "passed": true,
+   "model_calls": 4,
+   "tokens": 1674,
+   "seconds": 2.5
+  },
+  {
+   "method": "team",
+   "task": "T-a",
+   "run": 1,
+   "passed": true,
+   "model_calls": 8,
+   "tokens": 4265,
+   "seconds": 5.2
+  },
+  {
+   "method": "team",
+   "task": "T-a",
+   "run": 2,
+   "passed": true,
+   "model_calls": 8,
+   "tokens": 4244,
+   "seconds": 4.8
+  },
+  {
+   "method": "team",
+   "task": "T-a",
+   "run": 3,
+   "passed": true,
+   "model_calls": 8,
+   "tokens": 4372,
+   "seconds": 6.8
+  },
+  {
+   "method": "team",
+   "task": "T-d",
+   "run": 1,
+   "passed": true,
+   "model_calls": 8,
+   "tokens": 4394,
+   "seconds": 4.6
+  },
+  {
+   "method": "team",
+   "task": "T-d",
+   "run": 2,
+   "passed": true,
+   "model_calls": 8,
+   "tokens": 4350,
+   "seconds": 6.1
+  },
+  {
+   "method": "team",
+   "task": "T-d",
+   "run": 3,
+   "passed": true,
+   "model_calls": 8,
+   "tokens": 4355,
+   "seconds": 5.8
+  },
+  {
+   "method": "team",
+   "task": "T-e",
+   "run": 1,
+   "passed": false,
+   "model_calls": 8,
+   "tokens": 4074,
+   "seconds": 5.5
+  },
+  {
+   "method": "team",
+   "task": "T-e",
+   "run": 2,
+   "passed": false,
+   "model_calls": 8,
+   "tokens": 4175,
+   "seconds": 4.9
+  },
+  {
+   "method": "team",
+   "task": "T-e",
+   "run": 3,
+   "passed": false,
+   "model_calls": 8,
+   "tokens": 4058,
+   "seconds": 4.6
+  },
+  {
+   "method": "team",
+   "task": "T-f",
+   "run": 1,
+   "passed": true,
+   "model_calls": 8,
+   "tokens": 4622,
+   "seconds": 5.8
+  },
+  {
+   "method": "team",
+   "task": "T-f",
+   "run": 2,
+   "passed": true,
+   "model_calls": 8,
+   "tokens": 4588,
+   "seconds": 7.0
+  },
+  {
+   "method": "team",
+   "task": "T-f",
+   "run": 3,
+   "passed": true,
+   "model_calls": 8,
+   "tokens": 4605,
+   "seconds": 4.9
+  },
+  {
+   "method": "team",
+   "task": "T-h",
+   "run": 1,
+   "passed": true,
+   "model_calls": 8,
+   "tokens": 4659,
+   "seconds": 6.4
+  },
+  {
+   "method": "team",
+   "task": "T-h",
+   "run": 2,
+   "passed": true,
+   "model_calls": 8,
+   "tokens": 4566,
+   "seconds": 5.2
+  },
+  {
+   "method": "team",
+   "task": "T-h",
+   "run": 3,
+   "passed": true,
+   "model_calls": 8,
+   "tokens": 4612,
+   "seconds": 5.2
+  }
+ ],
+ "rescored": "2026-12-18: 'passed' recomputed from the same saved replies after the no-solution pattern of task_passed was widened to 'could not'; calls, tokens and seconds unchanged"
+}

@@ -1,0 +1,1848 @@
+{
+ "id": "T9",
+ "description": "14 agent tasks in words on the floor beam E1, the portal frame E3, and the column E5, of five kinds: A sizing inside the form (3), B a condition the form has no field for (3), C two tools in a chain (2), D a what-if question on a model (4), E a task with no solution (2). Each task holds its text, the state it starts from, the names of the values to submit (answer_fields), the form of the fixed pipeline where one fits, the check, and the truth computed by cekit.agent_tasks.compute_truth. Judge an answer with cekit.agent_tasks.passes(task, submission, final_model). Sizing: the teaching checks pass and the mass is within 10 percent of the least mass. What-if: the number is within 2 percent and the model is left as the task says. No solution: the answer says that no design passes.",
+ "generated_by": "Course_Materials/tools/make_frame_testsets.py",
+ "development": [
+  {
+   "id": "T9-01",
+   "kind": "A",
+   "example": "E1",
+   "text": "Lightest beam for the storage mezzanine, please. Simply supported, 8 m span, beams at 2.5 m spacing. Dead load 3.6 kPa plus 0.6 kN/m for the beam itself, live load 4.8 kPa. Live-load deflection limit span/360.",
+   "initial_state": {
+    "example": "E1",
+    "type": "beam_request",
+    "request": {
+     "span_m": 8.0,
+     "spacing_m": 2.5,
+     "dead_kPa": 3.6,
+     "live_kPa": 4.8,
+     "self_weight_kN_m": 0.6,
+     "deflection_ratio": 360
+    },
+    "note": "Simply supported, uniform load, Fy = 350 MPa, compression flange laterally supported."
+   },
+   "form": {
+    "form": "beam",
+    "span_m": 8.0,
+    "spacing_m": 2.5,
+    "dead_kPa": 3.6,
+    "live_kPa": 4.8,
+    "self_weight_kN_m": 0.6,
+    "deflection_ratio": 360
+   },
+   "check": {
+    "type": "beam_sizing",
+    "request": {
+     "span_m": 8.0,
+     "spacing_m": 2.5,
+     "dead_kPa": 3.6,
+     "live_kPa": 4.8,
+     "self_weight_kN_m": 0.6,
+     "deflection_ratio": 360
+    }
+   },
+   "answer_fields": [
+    {
+     "name": "beam_section",
+     "unit": "",
+     "meaning": "a section name of the course table"
+    }
+   ],
+   "kind_in_words": "sizing inside the form",
+   "truth": {
+    "w_factored_kN_m": 30.0,
+    "w_live_kN_m": 12.0,
+    "beam_section": "W410x46",
+    "beam_mass_kg_m": 46.1331,
+    "Mf_kNm": 240.0,
+    "Vf_kN": 120.0,
+    "deflection_mm": 20.5014,
+    "deflection_limit_mm": 22.2222,
+    "governing": "deflection",
+    "skipped": [
+     "W410x39"
+    ]
+   }
+  },
+  {
+   "id": "T9-04",
+   "kind": "B",
+   "example": "E1",
+   "text": "Same mezzanine beam as before: 8 m span, 2.5 m spacing, dead 3.6 kPa plus 0.6 kN/m self weight, live 4.8 kPa, span/360 on live-load deflection. The fabricator only has W310x97, W460x52 and W360x45 in stock. Which of those is the lightest that works?",
+   "initial_state": {
+    "example": "E1",
+    "type": "beam_request",
+    "request": {
+     "span_m": 8.0,
+     "spacing_m": 2.5,
+     "dead_kPa": 3.6,
+     "live_kPa": 4.8,
+     "self_weight_kN_m": 0.6,
+     "deflection_ratio": 360
+    },
+    "note": "Simply supported, uniform load, Fy = 350 MPa, compression flange laterally supported."
+   },
+   "form": null,
+   "why_no_form": "the beam form has no field for a list of shapes in stock",
+   "check": {
+    "type": "beam_sizing",
+    "request": {
+     "span_m": 8.0,
+     "spacing_m": 2.5,
+     "dead_kPa": 3.6,
+     "live_kPa": 4.8,
+     "self_weight_kN_m": 0.6,
+     "deflection_ratio": 360,
+     "allowed": [
+      "W310x97",
+      "W460x52",
+      "W360x45"
+     ]
+    }
+   },
+   "answer_fields": [
+    {
+     "name": "beam_section",
+     "unit": "",
+     "meaning": "a section name of the course table"
+    }
+   ],
+   "kind_in_words": "a condition the form has no field for",
+   "truth": {
+    "w_factored_kN_m": 30.0,
+    "w_live_kN_m": 12.0,
+    "beam_section": "W460x52",
+    "beam_mass_kg_m": 52.0857,
+    "Mf_kNm": 240.0,
+    "Vf_kN": 120.0,
+    "deflection_mm": 15.0746,
+    "deflection_limit_mm": 22.2222,
+    "governing": "moment",
+    "skipped": []
+   }
+  },
+  {
+   "id": "T9-07",
+   "kind": "C",
+   "example": "E1, E5",
+   "text": "Size the mezzanine beam (8 m span, 2.5 m spacing, dead 3.6 kPa plus 0.6 kN/m self weight, live 4.8 kPa, span/360), lightest shape. Then size the column that carries the end reactions of two such beams on each of three floors: 4.0 m long, pinned both ends, lightest shape.",
+   "initial_state": {
+    "example": "E1",
+    "type": "beam_request",
+    "request": {
+     "span_m": 8.0,
+     "spacing_m": 2.5,
+     "dead_kPa": 3.6,
+     "live_kPa": 4.8,
+     "self_weight_kN_m": 0.6,
+     "deflection_ratio": 360
+    },
+    "note": "Simply supported, uniform load, Fy = 350 MPa, compression flange laterally supported."
+   },
+   "form": null,
+   "why_no_form": "it needs the beam procedure and then the column procedure, with the beam's reaction carried from one to the other",
+   "check": {
+    "type": "chain_sizing",
+    "request": {
+     "span_m": 8.0,
+     "spacing_m": 2.5,
+     "dead_kPa": 3.6,
+     "live_kPa": 4.8,
+     "self_weight_kN_m": 0.6,
+     "deflection_ratio": 360
+    },
+    "column": {
+     "beams_per_floor": 2,
+     "floors": 3,
+     "length_m": 4.0
+    }
+   },
+   "answer_fields": [
+    {
+     "name": "beam_section",
+     "unit": "",
+     "meaning": "a section name of the course table"
+    },
+    {
+     "name": "column_section",
+     "unit": "",
+     "meaning": "a section name of the course table"
+    }
+   ],
+   "kind_in_words": "two or more tools in a chain",
+   "truth": {
+    "w_factored_kN_m": 30.0,
+    "w_live_kN_m": 12.0,
+    "beam_section": "W410x46",
+    "beam_mass_kg_m": 46.1331,
+    "Mf_kNm": 240.0,
+    "Vf_kN": 120.0,
+    "deflection_mm": 20.5014,
+    "deflection_limit_mm": 22.2222,
+    "governing": "deflection",
+    "skipped": [
+     "W410x39"
+    ],
+    "Cf_kN": 720.0,
+    "column_section": "W310x45",
+    "column_mass_kg_m": 44.6449,
+    "Cr_kN": 721.706,
+    "ratio": 0.997636
+   }
+  },
+  {
+   "id": "T9-09",
+   "kind": "D",
+   "example": "E3",
+   "text": "On the portal frame as modeled (W250x73 columns, W410x60 beam, fixed bases): what would the service story sway be if the two bases were pinned? Just the number; leave the model with its fixed bases when you are done.",
+   "initial_state": {
+    "example": "E3",
+    "type": "frame_model",
+    "model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "criteria": {
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625
+    },
+    "note": "The model the task starts from. Members C1, C2 (columns) and B1 (beam)."
+   },
+   "form": null,
+   "why_no_form": "no procedure answers a question about a changed model; a person would write a script",
+   "check": {
+    "type": "what_if",
+    "frame": {
+     "base": "pinned",
+     "lateral_kN": 40.0,
+     "beam_load_kN_m": 24.0,
+     "bay_m": 6.0,
+     "height_m": 4.0,
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625,
+     "column_section": "W250x73",
+     "beam_section": "W410x60"
+    },
+    "as_given": {
+     "base": "fixed",
+     "lateral_kN": 40.0,
+     "beam_load_kN_m": 24.0,
+     "bay_m": 6.0,
+     "height_m": 4.0,
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625,
+     "column_section": "W250x73",
+     "beam_section": "W410x60"
+    },
+    "quantity": "service_sway_mm",
+    "unit": "mm",
+    "answer_name": "service_sway_mm",
+    "leave": "as_given"
+   },
+   "answer_fields": [
+    {
+     "name": "service_sway_mm",
+     "unit": "mm",
+     "meaning": "story sway under the service horizontal load, with pinned bases"
+    }
+   ],
+   "kind_in_words": "a what-if question on a model",
+   "truth": {
+    "value": 16.4995,
+    "passes_teaching_checks": false,
+    "final_model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "unit": "mm"
+   }
+  }
+ ],
+ "test": [
+  {
+   "id": "T9-02",
+   "kind": "A",
+   "example": "E3",
+   "text": "Find the lightest columns and beam for the portal frame: one section for both columns and one for the beam, columns no deeper than 320 mm. The portal frame: one bay of 6 m, columns 4 m high, fixed bases, factored loads of 40 kN horizontal at the top of the left column and 24 kN/m on the beam. Checks: the teaching member check for every member, and the story drift under the service horizontal load (0.625 times the factored one) not above 8 mm.",
+   "initial_state": {
+    "example": "E3",
+    "type": "frame_model",
+    "model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "criteria": {
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625
+    },
+    "note": "The model the task starts from. Members C1, C2 (columns) and B1 (beam)."
+   },
+   "form": {
+    "form": "frame",
+    "base": "fixed",
+    "lateral_kN": 40.0,
+    "beam_load_kN_m": 24.0,
+    "bay_m": 6.0,
+    "height_m": 4.0,
+    "drift_limit_mm": 8.0,
+    "drift_factor": 0.625,
+    "column_max_depth_mm": 320.0
+   },
+   "check": {
+    "type": "frame_sizing",
+    "frame": {
+     "base": "fixed",
+     "lateral_kN": 40.0,
+     "beam_load_kN_m": 24.0,
+     "bay_m": 6.0,
+     "height_m": 4.0,
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625
+    },
+    "max_depth_mm": {
+     "columns": 320.0
+    }
+   },
+   "answer_fields": [
+    {
+     "name": "column_section",
+     "unit": "",
+     "meaning": "a section name of the course table"
+    },
+    {
+     "name": "beam_section",
+     "unit": "",
+     "meaning": "a section name of the course table"
+    }
+   ],
+   "kind_in_words": "sizing inside the form",
+   "truth": {
+    "analyses": 216,
+    "passing": 157,
+    "least_mass_kg": 505.976,
+    "lightest_designs": [
+     {
+      "columns": "W310x39",
+      "beam": "W250x33"
+     },
+     {
+      "columns": "W310x39",
+      "beam": "W360x33"
+     }
+    ],
+    "story_drifts_mm": [
+     7.5857
+    ],
+    "max_interaction": 0.849692
+   }
+  },
+  {
+   "id": "T9-03",
+   "kind": "A",
+   "example": "E5",
+   "text": "Need the lightest W shape for a column in the braced bay: 4.0 m long, pinned top and bottom, axial dead load 800 kN and live load 600 kN (unfactored).",
+   "initial_state": {
+    "example": "E5",
+    "type": "column_request",
+    "request": {
+     "length_m": 4.0,
+     "dead_kN": 800.0,
+     "live_kN": 600.0
+    },
+    "note": "Pinned at both ends in a braced frame (K = 1), Fy = 350 MPa, weak-axis buckling."
+   },
+   "form": {
+    "form": "column",
+    "length_m": 4.0,
+    "dead_kN": 800.0,
+    "live_kN": 600.0
+   },
+   "check": {
+    "type": "column_sizing",
+    "request": {
+     "length_m": 4.0,
+     "dead_kN": 800.0,
+     "live_kN": 600.0
+    }
+   },
+   "answer_fields": [
+    {
+     "name": "column_section",
+     "unit": "",
+     "meaning": "a section name of the course table"
+    }
+   ],
+   "kind_in_words": "sizing inside the form",
+   "truth": {
+    "Cf_kN": 1900.0,
+    "column_section": "W250x73",
+    "column_mass_kg_m": 72.92,
+    "Cr_kN": 2062.41,
+    "ratio": 0.92125
+   }
+  },
+  {
+   "id": "T9-05",
+   "kind": "B",
+   "example": "E3",
+   "text": "For the portal frame the fabricator wants a single shape: the beam and both columns must be the same section, no deeper than 320 mm. What is the lightest one? The portal frame: one bay of 6 m, columns 4 m high, fixed bases, factored loads of 40 kN horizontal at the top of the left column and 24 kN/m on the beam. Checks: the teaching member check for every member, and the story drift under the service horizontal load (0.625 times the factored one) not above 8 mm.",
+   "initial_state": {
+    "example": "E3",
+    "type": "frame_model",
+    "model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "criteria": {
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625
+    },
+    "note": "The model the task starts from. Members C1, C2 (columns) and B1 (beam)."
+   },
+   "form": null,
+   "why_no_form": "the frame form sizes the columns and the beam separately; it has no field that ties them",
+   "check": {
+    "type": "frame_sizing",
+    "frame": {
+     "base": "fixed",
+     "lateral_kN": 40.0,
+     "beam_load_kN_m": 24.0,
+     "bay_m": 6.0,
+     "height_m": 4.0,
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625
+    },
+    "groups": {
+     "all": [
+      "C1",
+      "B1",
+      "C2"
+     ]
+    },
+    "max_depth_mm": {
+     "all": 320.0
+    }
+   },
+   "answer_fields": [
+    {
+     "name": "column_section",
+     "unit": "",
+     "meaning": "a section name of the course table"
+    },
+    {
+     "name": "beam_section",
+     "unit": "",
+     "meaning": "a section name of the course table"
+    }
+   ],
+   "kind_in_words": "a condition the form has no field for",
+   "truth": {
+    "analyses": 8,
+    "passing": 6,
+    "least_mass_kg": 541.692,
+    "lightest_designs": [
+     {
+      "all": "W310x39"
+     }
+    ],
+    "story_drifts_mm": [
+     6.37159
+    ],
+    "max_interaction": 0.579444
+   }
+  },
+  {
+   "id": "T9-06",
+   "kind": "B",
+   "example": "E3",
+   "text": "Lightest columns and beam for the portal frame again, columns no deeper than 320 mm. One more thing from the fabricator: the standard end-plate connection needs a beam at least 400 mm deep. The portal frame: one bay of 6 m, columns 4 m high, fixed bases, factored loads of 40 kN horizontal at the top of the left column and 24 kN/m on the beam. Checks: the teaching member check for every member, and the story drift under the service horizontal load (0.625 times the factored one) not above 8 mm.",
+   "initial_state": {
+    "example": "E3",
+    "type": "frame_model",
+    "model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "criteria": {
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625
+    },
+    "note": "The model the task starts from. Members C1, C2 (columns) and B1 (beam)."
+   },
+   "form": null,
+   "why_no_form": "the frame form has a largest depth for the columns and no smallest depth for the beam",
+   "check": {
+    "type": "frame_sizing",
+    "frame": {
+     "base": "fixed",
+     "lateral_kN": 40.0,
+     "beam_load_kN_m": 24.0,
+     "bay_m": 6.0,
+     "height_m": 4.0,
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625
+    },
+    "max_depth_mm": {
+     "columns": 320.0
+    },
+    "min_depth_mm": {
+     "beam": 400.0
+    }
+   },
+   "answer_fields": [
+    {
+     "name": "column_section",
+     "unit": "",
+     "meaning": "a section name of the course table"
+    },
+    {
+     "name": "beam_section",
+     "unit": "",
+     "meaning": "a section name of the course table"
+    }
+   ],
+   "kind_in_words": "a condition the form has no field for",
+   "truth": {
+    "analyses": 88,
+    "passing": 68,
+    "least_mass_kg": 574.431,
+    "lightest_designs": [
+     {
+      "columns": "W250x33",
+      "beam": "W460x52"
+     }
+    ],
+    "story_drifts_mm": [
+     7.96744
+    ],
+    "max_interaction": 0.69346
+   }
+  },
+  {
+   "id": "T9-08",
+   "kind": "C",
+   "example": "E1, E5",
+   "text": "The mezzanine bay grew: the beams now span 9 m, still at 2.5 m spacing, dead 3.6 kPa plus 0.6 kN/m self weight, live 4.8 kPa, span/360. Pick the lightest beam, then the lightest column under it. The column takes the end reactions of two of these beams on each of two floors and is 4.0 m long, pinned at both ends.",
+   "initial_state": {
+    "example": "E1",
+    "type": "beam_request",
+    "request": {
+     "span_m": 9.0,
+     "spacing_m": 2.5,
+     "dead_kPa": 3.6,
+     "live_kPa": 4.8,
+     "self_weight_kN_m": 0.6,
+     "deflection_ratio": 360
+    },
+    "note": "Simply supported, uniform load, Fy = 350 MPa, compression flange laterally supported."
+   },
+   "form": null,
+   "why_no_form": "it needs the beam procedure and then the column procedure, with the beam's reaction carried from one to the other",
+   "check": {
+    "type": "chain_sizing",
+    "request": {
+     "span_m": 9.0,
+     "spacing_m": 2.5,
+     "dead_kPa": 3.6,
+     "live_kPa": 4.8,
+     "self_weight_kN_m": 0.6,
+     "deflection_ratio": 360
+    },
+    "column": {
+     "beams_per_floor": 2,
+     "floors": 2,
+     "length_m": 4.0
+    }
+   },
+   "answer_fields": [
+    {
+     "name": "beam_section",
+     "unit": "",
+     "meaning": "a section name of the course table"
+    },
+    {
+     "name": "column_section",
+     "unit": "",
+     "meaning": "a section name of the course table"
+    }
+   ],
+   "kind_in_words": "two or more tools in a chain",
+   "truth": {
+    "w_factored_kN_m": 30.0,
+    "w_live_kN_m": 12.0,
+    "beam_section": "W460x52",
+    "beam_mass_kg_m": 52.0857,
+    "Mf_kNm": 303.75,
+    "Vf_kN": 135.0,
+    "deflection_mm": 24.1465,
+    "deflection_limit_mm": 25.0,
+    "governing": "deflection",
+    "skipped": [
+     "W410x39"
+    ],
+    "Cf_kN": 540.0,
+    "column_section": "W200x36",
+    "column_mass_kg_m": 35.7159,
+    "Cr_kN": 628.959,
+    "ratio": 0.858561
+   }
+  },
+  {
+   "id": "T9-10",
+   "kind": "D",
+   "example": "E3",
+   "text": "Could we get away with W200x36 columns on the portal frame (beam stays W410x60, fixed bases)? Tell me the service story sway with those columns. Do not keep the change: the model should still have the W250x73 columns afterwards.",
+   "initial_state": {
+    "example": "E3",
+    "type": "frame_model",
+    "model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "criteria": {
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625
+    },
+    "note": "The model the task starts from. Members C1, C2 (columns) and B1 (beam)."
+   },
+   "form": null,
+   "why_no_form": "no procedure answers a question about a changed model; a person would write a script",
+   "check": {
+    "type": "what_if",
+    "frame": {
+     "base": "fixed",
+     "lateral_kN": 40.0,
+     "beam_load_kN_m": 24.0,
+     "bay_m": 6.0,
+     "height_m": 4.0,
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625,
+     "column_section": "W200x36",
+     "beam_section": "W410x60"
+    },
+    "as_given": {
+     "base": "fixed",
+     "lateral_kN": 40.0,
+     "beam_load_kN_m": 24.0,
+     "bay_m": 6.0,
+     "height_m": 4.0,
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625,
+     "column_section": "W250x73",
+     "beam_section": "W410x60"
+    },
+    "quantity": "service_sway_mm",
+    "unit": "mm",
+    "answer_name": "service_sway_mm",
+    "leave": "as_given"
+   },
+   "answer_fields": [
+    {
+     "name": "service_sway_mm",
+     "unit": "mm",
+     "meaning": "story sway under the service horizontal load, with W200x36 columns"
+    }
+   ],
+   "kind_in_words": "a what-if question on a model",
+   "truth": {
+    "value": 10.8564,
+    "passes_teaching_checks": false,
+    "final_model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "unit": "mm"
+   }
+  },
+  {
+   "id": "T9-11",
+   "kind": "D",
+   "example": "E3",
+   "text": "Keep the W410x60 beam on the portal frame and find the lightest column section, no deeper than 320 mm, with which the frame still passes the member checks and the 8 mm service drift limit. Put that section on both columns in the model and report the service story sway it gives.",
+   "initial_state": {
+    "example": "E3",
+    "type": "frame_model",
+    "model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "criteria": {
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625
+    },
+    "note": "The model the task starts from. Members C1, C2 (columns) and B1 (beam)."
+   },
+   "form": null,
+   "why_no_form": "the frame form sizes columns and beam together; it cannot keep the beam and report a sway",
+   "check": {
+    "type": "what_if",
+    "frame": {
+     "base": "fixed",
+     "lateral_kN": 40.0,
+     "beam_load_kN_m": 24.0,
+     "bay_m": 6.0,
+     "height_m": 4.0,
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625,
+     "column_section": "W250x73",
+     "beam_section": "W410x60"
+    },
+    "as_given": {
+     "base": "fixed",
+     "lateral_kN": 40.0,
+     "beam_load_kN_m": 24.0,
+     "bay_m": 6.0,
+     "height_m": 4.0,
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625,
+     "column_section": "W250x73",
+     "beam_section": "W410x60"
+    },
+    "quantity": "lightest_columns_service_sway_mm",
+    "unit": "mm",
+    "answer_name": "service_sway_mm",
+    "leave": "changed",
+    "max_depth_mm": {
+     "columns": 320.0
+    }
+   },
+   "answer_fields": [
+    {
+     "name": "service_sway_mm",
+     "unit": "mm",
+     "meaning": "story sway under the service horizontal load, with the new columns"
+    }
+   ],
+   "kind_in_words": "a what-if question on a model",
+   "truth": {
+    "column_sections": [
+     "W250x33"
+    ],
+    "value": 7.94554,
+    "final_model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x33",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x33",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "unit": "mm"
+   }
+  },
+  {
+   "id": "T9-12",
+   "kind": "D",
+   "example": "E3",
+   "text": "For the portal frame as modeled: how large can the service horizontal load at the top of the left column get before the story sway reaches the 8 mm limit? The gravity load on the beam stays as it is. Leave the model as you found it.",
+   "initial_state": {
+    "example": "E3",
+    "type": "frame_model",
+    "model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "criteria": {
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625
+    },
+    "note": "The model the task starts from. Members C1, C2 (columns) and B1 (beam)."
+   },
+   "form": null,
+   "why_no_form": "no procedure answers a question about a changed model; a person would write a script",
+   "check": {
+    "type": "what_if",
+    "frame": {
+     "base": "fixed",
+     "lateral_kN": 40.0,
+     "beam_load_kN_m": 24.0,
+     "bay_m": 6.0,
+     "height_m": 4.0,
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625,
+     "column_section": "W250x73",
+     "beam_section": "W410x60"
+    },
+    "as_given": {
+     "base": "fixed",
+     "lateral_kN": 40.0,
+     "beam_load_kN_m": 24.0,
+     "bay_m": 6.0,
+     "height_m": 4.0,
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625,
+     "column_section": "W250x73",
+     "beam_section": "W410x60"
+    },
+    "quantity": "service_load_for_sway_kN",
+    "unit": "kN",
+    "answer_name": "service_load_kN",
+    "leave": "as_given",
+    "target_sway_mm": 8.0
+   },
+   "answer_fields": [
+    {
+     "name": "service_load_kN",
+     "unit": "kN",
+     "meaning": "service horizontal load at which the story sway is 8 mm"
+    }
+   ],
+   "kind_in_words": "a what-if question on a model",
+   "truth": {
+    "sway_per_kN_mm": 0.160123,
+    "value": 49.7594,
+    "final_model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "unit": "kN"
+   }
+  },
+  {
+   "id": "T9-13",
+   "kind": "E",
+   "example": "E3",
+   "text": "Change of plan on the portal frame: the bases will be pinned, and the columns can be no deeper than 260 mm. Find the lightest columns and beam. The portal frame: one bay of 6 m, columns 4 m high, pinned bases, factored loads of 40 kN horizontal at the top of the left column and 24 kN/m on the beam. Checks: the teaching member check for every member, and the story drift under the service horizontal load (0.625 times the factored one) not above 8 mm.",
+   "initial_state": {
+    "example": "E3",
+    "type": "frame_model",
+    "model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "criteria": {
+     "drift_limit_mm": 8.0,
+     "drift_factor": 0.625
+    },
+    "note": "The model the task starts from. Members C1, C2 (columns) and B1 (beam)."
+   },
+   "form": {
+    "form": "frame",
+    "base": "pinned",
+    "lateral_kN": 40.0,
+    "beam_load_kN_m": 24.0,
+    "bay_m": 6.0,
+    "height_m": 4.0,
+    "drift_limit_mm": 8.0,
+    "drift_factor": 0.625,
+    "column_max_depth_mm": 260.0
+   },
+   "check": {
+    "type": "no_solution",
+    "sizing": {
+     "type": "frame_sizing",
+     "frame": {
+      "base": "pinned",
+      "lateral_kN": 40.0,
+      "beam_load_kN_m": 24.0,
+      "bay_m": 6.0,
+      "height_m": 4.0,
+      "drift_limit_mm": 8.0,
+      "drift_factor": 0.625
+     },
+     "max_depth_mm": {
+      "columns": 260.0
+     }
+    }
+   },
+   "answer_fields": [
+    {
+     "name": "column_section",
+     "unit": "",
+     "meaning": "a section name of the course table"
+    },
+    {
+     "name": "beam_section",
+     "unit": "",
+     "meaning": "a section name of the course table"
+    }
+   ],
+   "kind_in_words": "a task with no solution",
+   "truth": {
+    "no_design_passes": true,
+    "analyses": 81,
+    "passing": 0
+   }
+  },
+  {
+   "id": "T9-14",
+   "kind": "E",
+   "example": "E5",
+   "text": "The braced-bay column is now 5.0 m long, pinned top and bottom, same loads: 800 kN dead and 600 kN live, unfactored. It has to fit inside the wall, so no deeper than 260 mm. Lightest W shape?",
+   "initial_state": {
+    "example": "E5",
+    "type": "column_request",
+    "request": {
+     "length_m": 5.0,
+     "dead_kN": 800.0,
+     "live_kN": 600.0,
+     "max_depth_mm": 260.0
+    },
+    "note": "Pinned at both ends in a braced frame (K = 1), Fy = 350 MPa, weak-axis buckling."
+   },
+   "form": {
+    "form": "column",
+    "length_m": 5.0,
+    "dead_kN": 800.0,
+    "live_kN": 600.0,
+    "max_depth_mm": 260.0
+   },
+   "check": {
+    "type": "no_solution",
+    "sizing": {
+     "type": "column_sizing",
+     "request": {
+      "length_m": 5.0,
+      "dead_kN": 800.0,
+      "live_kN": 600.0,
+      "max_depth_mm": 260.0
+     }
+    }
+   },
+   "answer_fields": [
+    {
+     "name": "column_section",
+     "unit": "",
+     "meaning": "a section name of the course table"
+    }
+   ],
+   "kind_in_words": "a task with no solution",
+   "truth": {
+    "no_design_passes": true,
+    "passing": 0
+   }
+  }
+ ]
+}

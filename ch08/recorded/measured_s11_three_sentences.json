@@ -1,0 +1,18 @@
+{
+ "name": "s11_three_sentences",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "n": 3,
+ "sentences": [
+  "The beam deflects under the live load.",
+  "The girder sags when the floor is loaded.",
+  "We ordered sandwiches for lunch."
+ ],
+ "embedding_model": "gemini-embedding-2",
+ "pairs": {
+  "first and second": 0.846,
+  "first and third": 0.556,
+  "second and third": 0.591
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "name": "d92_three_ways",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "n": 1,
+ "rows": [
+  {
+   "way": "fine",
+   "model_calls": 107,
+   "tool_calls": 106,
+   "tokens_in": 1546491,
+   "tokens_out": 6629,
+   "seconds": 0.8,
+   "correct": true,
+   "standin": false,
+   "last_words": "The frame model 'fine' has been successfully built and verified.\n\n### Summary of Model 'fine' (Revision 105):\n- **Nodes**: 30 nodes (5 bays × 4 stories grid).\n- **Members**: 44 members total:\n  - 24 c"
+  },
+  {
+   "way": "coarse",
+   "model_calls": 3,
+   "tool_calls": 2,
+   "tokens_in": 3648,
+   "tokens_out": 386,
+   "seconds": 0.0,
+   "correct": true,
+   "standin": false,
+   "last_words": "The frame model **'coarse'** has been successfully created and verified using `get_summary`. \n\n### Summary of Model 'coarse' (Revision 1):\n- **Nodes**: 30\n- **Members**: 44 (24 columns using section `"
+  },
+  {
+   "way": "script",
+   "model_calls": 1,
+   "tool_calls": 1,
+   "tokens_in": 442,
+   "tokens_out": 985,
+   "seconds": 1.7,
+   "correct": true,
+   "standin": false,
+   "last_words": ""
+  }
+ ]
+}

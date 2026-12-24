@@ -1,0 +1,57 @@
+{
+ "name": "sheets_bar_boxes",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-18",
+ "status": "measured",
+ "n": 8,
+ "rows": [
+  {
+   "sheet": "sheet_05",
+   "bars_from_boxes": 2,
+   "spacing_from_boxes_mm": 140.0,
+   "true_spacing_mm": 147.0
+  },
+  {
+   "sheet": "sheet_06",
+   "bars_from_boxes": 6,
+   "spacing_from_boxes_mm": 41.42857142857143,
+   "true_spacing_mm": 46.08
+  },
+  {
+   "sheet": "sheet_07",
+   "bars_from_boxes": 4,
+   "spacing_from_boxes_mm": 62.82051282051282,
+   "true_spacing_mm": 65.53
+  },
+  {
+   "sheet": "sheet_08",
+   "bars_from_boxes": 6,
+   "spacing_from_boxes_mm": 40.0,
+   "true_spacing_mm": 49.24
+  },
+  {
+   "sheet": "sheet_09",
+   "bars_from_boxes": 3,
+   "spacing_from_boxes_mm": 77.64705882352942,
+   "true_spacing_mm": 78.85
+  },
+  {
+   "sheet": "sheet_10",
+   "bars_from_boxes": 3,
+   "spacing_from_boxes_mm": 73.6842105263158,
+   "true_spacing_mm": 79.45
+  },
+  {
+   "sheet": "sheet_11",
+   "bars_from_boxes": 5,
+   "spacing_from_boxes_mm": 40.0,
+   "true_spacing_mm": 50.35
+  },
+  {
+   "sheet": "sheet_12",
+   "bars_from_boxes": 4,
+   "spacing_from_boxes_mm": 55.714285714285715,
+   "true_spacing_mm": 56.13
+  }
+ ]
+}

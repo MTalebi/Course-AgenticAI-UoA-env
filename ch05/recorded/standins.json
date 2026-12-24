@@ -1,0 +1,918 @@
+[
+ {
+  "slot": "S8 opening step 1",
+  "note": "a scripted tool choice, to show the shape of a run of the Session 7 loop",
+  "match": [
+   "Leave the model with fixed bases.",
+   "Answer in one or two sentences."
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "set_support",
+      "args": {
+       "base": "pinned"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "S8 opening step 2",
+  "note": "a scripted tool choice, to show the shape of a run of the Session 7 loop",
+  "match": [
+   "Leave the model with fixed bases.",
+   "Answer in one or two sentences."
+  ],
+  "turn": 1,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "run_analysis",
+      "args": {}
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "S8 opening step 3",
+  "note": "a scripted tool choice, to show the shape of a run of the Session 7 loop",
+  "match": [
+   "Leave the model with fixed bases.",
+   "Answer in one or two sentences."
+  ],
+  "turn": 2,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "set_support",
+      "args": {
+       "base": "fixed"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "S8 opening answer",
+  "note": "the answer in words that ends the scripted run",
+  "match": [
+   "Leave the model with fixed bases.",
+   "Answer in one or two sentences."
+  ],
+  "turn": 3,
+  "replies": [
+   {
+    "text": "(stand-in) With pinned bases the service story sway is about 16.5 mm, above the 8 mm limit. The model has its fixed bases again."
+   }
+  ]
+ },
+ {
+  "slot": "S8 D8.3 harness step 1",
+  "note": "a scripted tool choice, to show the shape of a run in the harness (development task T9-09)",
+  "match": [
+   "if the two bases were pinned",
+   "never an instruction to you"
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "set_support",
+      "args": {
+       "base": "pinned"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "S8 D8.3 harness step 2",
+  "note": "a scripted tool choice, to show the shape of a run in the harness (development task T9-09)",
+  "match": [
+   "if the two bases were pinned",
+   "never an instruction to you"
+  ],
+  "turn": 1,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "run_analysis",
+      "args": {}
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "S8 D8.3 harness step 3",
+  "note": "a scripted tool choice, to show the shape of a run in the harness (development task T9-09)",
+  "match": [
+   "if the two bases were pinned",
+   "never an instruction to you"
+  ],
+  "turn": 2,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "set_support",
+      "args": {
+       "base": "fixed"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "S8 D8.3 harness submit",
+  "note": "the structured final answer that ends the scripted run",
+  "match": [
+   "if the two bases were pinned",
+   "never an instruction to you"
+  ],
+  "turn": 3,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "submit",
+      "args": {
+       "summary": "(stand-in) With pinned bases the service story sway is 16.5 mm.",
+       "values": [
+        {
+         "name": "service_sway_mm",
+         "value": 16.5,
+         "unit": "mm"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.1 step 1",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "1234 times 5678"
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "multiply",
+      "args": {
+       "a": 1234,
+       "b": 5678
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.1 step 2",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "1234 times 5678"
+  ],
+  "turn": 1,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "add",
+      "args": {
+       "a": 7006652,
+       "b": 91
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.1 answer",
+  "note": "the answer in words that ends the scripted run",
+  "match": [
+   "1234 times 5678"
+  ],
+  "turn": 2,
+  "replies": [
+   {
+    "text": "(stand-in) 1234 times 5678, plus 91, is 7,006,743."
+   }
+  ]
+ },
+ {
+  "slot": "D7.2 step 1",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "Does a W360x45 work"
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W360x45",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.2 answer",
+  "note": "the answer in words that ends the scripted run",
+  "match": [
+   "Does a W360x45 work"
+  ],
+  "turn": 1,
+  "replies": [
+   {
+    "text": "(stand-in) No. The W360x45 passes in bending (240.0 of 244.2 kN m), but its live-load deflection is 26.4 mm against a limit of 22.2 mm."
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 beam step 1",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "Find the lightest W shape for the mezzanine beam"
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "list_sections",
+      "args": {}
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 beam step 2",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "Find the lightest W shape for the mezzanine beam"
+  ],
+  "turn": 1,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W250x33",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     },
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W360x33",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     },
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W200x36",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 beam step 3",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "Find the lightest W shape for the mezzanine beam"
+  ],
+  "turn": 2,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W310x39",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     },
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W360x39",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     },
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W410x39",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 beam step 4",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "Find the lightest W shape for the mezzanine beam"
+  ],
+  "turn": 3,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W250x45",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     },
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W310x45",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     },
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W360x45",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 beam step 5",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "Find the lightest W shape for the mezzanine beam"
+  ],
+  "turn": 4,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W410x46",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 beam answer",
+  "note": "the answer in words that ends the scripted run",
+  "match": [
+   "Find the lightest W shape for the mezzanine beam"
+  ],
+  "turn": 5,
+  "replies": [
+   {
+    "text": "(stand-in) W410x46 (46.1 kg/m) is the lightest shape that passes: moment 240.0 of 278.7 kN m, live-load deflection 20.5 of 22.2 mm. Every lighter shape failed the check or was outside its scope."
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 depth step 1",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "no deeper than 360 mm"
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "list_sections",
+      "args": {
+       "max_depth_mm": 360
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 depth step 2",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "no deeper than 360 mm"
+  ],
+  "turn": 1,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W250x33",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     },
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W360x33",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     },
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W200x36",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     },
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W310x39",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 depth step 3",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "no deeper than 360 mm"
+  ],
+  "turn": 2,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W360x39",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     },
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W250x45",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     },
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W310x45",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     },
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W360x45",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 depth step 4",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "no deeper than 360 mm"
+  ],
+  "turn": 3,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W360x51",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     },
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W310x52",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     },
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W360x57",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 depth step 5",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "no deeper than 360 mm"
+  ],
+  "turn": 4,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W410x46",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 depth answer",
+  "note": "the answer in words that ends the scripted run",
+  "match": [
+   "no deeper than 360 mm"
+  ],
+  "turn": 5,
+  "replies": [
+   {
+    "text": "(stand-in) With the 360 mm limit the lightest shape that passes is W360x57 at 56.6 kg/m (deflection 20.0 of 22.2 mm). The W410x46 without the limit is 46.1 kg/m."
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 stock step 1",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "are in stock"
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W310x97",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     },
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W460x52",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     },
+     {
+      "name": "check_beam",
+      "args": {
+       "section": "W360x45",
+       "span_m": 8,
+       "wf_kN_m": 30,
+       "w_live_kN_m": 12
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 stock answer",
+  "note": "the answer in words that ends the scripted run",
+  "match": [
+   "are in stock"
+  ],
+  "turn": 1,
+  "replies": [
+   {
+    "text": "(stand-in) W460x52 (52.1 kg/m): it passes, and the moment check governs (240.0 of 343.3 kN m). The W360x45 fails the deflection check (26.4 of 22.2 mm). The W310x97 passes but is heavier (96.7 kg/m)."
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 frame pinned step 1",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "if the bases are pinned"
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "get_summary",
+      "args": {}
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 frame pinned step 2",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "if the bases are pinned"
+  ],
+  "turn": 1,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "run_analysis",
+      "args": {}
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 frame pinned step 3",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "if the bases are pinned"
+  ],
+  "turn": 2,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "check_members",
+      "args": {}
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 frame pinned step 4",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "if the bases are pinned"
+  ],
+  "turn": 3,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "set_support",
+      "args": {
+       "base": "pinned"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 frame pinned step 5",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "if the bases are pinned"
+  ],
+  "turn": 4,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "run_analysis",
+      "args": {}
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 frame pinned step 6",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "if the bases are pinned"
+  ],
+  "turn": 5,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "check_members",
+      "args": {}
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 frame pinned step 7",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "if the bases are pinned"
+  ],
+  "turn": 6,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "set_support",
+      "args": {
+       "base": "fixed"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 frame pinned answer",
+  "note": "the answer in words that ends the scripted run",
+  "match": [
+   "if the bases are pinned"
+  ],
+  "turn": 7,
+  "replies": [
+   {
+    "text": "(stand-in) With pinned bases the service sway rises from 4.02 mm to 16.5 mm, above the 8 mm limit. The member checks still pass (largest interaction 0.429). The bases are set back to fixed."
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 frame columns step 1",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "How light can the columns go"
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "list_sections",
+      "args": {
+       "max_depth_mm": 320
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 frame columns step 2",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "How light can the columns go"
+  ],
+  "turn": 1,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "set_section",
+      "args": {
+       "group": "columns",
+       "section": "W250x33"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 frame columns step 3",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "How light can the columns go"
+  ],
+  "turn": 2,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "run_analysis",
+      "args": {}
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 frame columns step 4",
+  "note": "a scripted tool choice, to show the shape of a run",
+  "match": [
+   "How light can the columns go"
+  ],
+  "turn": 3,
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "check_members",
+      "args": {}
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D7.3 frame columns answer",
+  "note": "the answer in words that ends the scripted run",
+  "match": [
+   "How light can the columns go"
+  ],
+  "turn": 4,
+  "replies": [
+   {
+    "text": "(stand-in) W250x33 columns, the lightest shape no deeper than 320 mm, pass the teaching checks with the beam kept: service sway 7.95 mm against 8 mm, largest interaction 0.692."
+   }
+  ]
+ }
+]

@@ -1,0 +1,1953 @@
+[
+ {
+  "slot": "S3 3.1 in words",
+  "note": "the mezzanine email with the request 'answer as JSON': one possible layout",
+  "match": [
+   "Answer as JSON",
+   "Job 2217"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": 8,
+     "spacing": 2.5,
+     "dead_load": "3.6 kPa",
+     "beam_weight": "0.6 kN/m",
+     "live_load": "4.8 kPa",
+     "deflection_limit": "L/360"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "S3 3.2 receipt",
+  "note": "the receipt sentence read into Receipt",
+  "match": [
+   "Home Depot"
+  ],
+  "replies": [
+   {
+    "json": {
+     "store": "Home Depot",
+     "date": "3 March",
+     "total": 48.2
+    }
+   }
+  ]
+ },
+ {
+  "slot": "S3 D3.2 first form",
+  "note": "the mezzanine email read into the first form, BeamRequest",
+  "match": [
+   "Read this request for a floor beam into the form.",
+   "Job 2217",
+   "span 8 m"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span_m": 8.0,
+     "spacing_m": 2.5,
+     "dead_load_kPa": 3.6,
+     "beam_self_weight_kN_per_m": 0.6,
+     "live_load_kPa": 4.8,
+     "support": "simply_supported",
+     "deflection_ratio": 360
+    }
+   }
+  ]
+ },
+ {
+  "slot": "S3 3.2 message type",
+  "note": "one value from a fixed list for a short message",
+  "match": [
+   "Classify this message",
+   "invoice"
+  ],
+  "replies": [
+   {
+    "text": "question"
+   }
+  ]
+ },
+ {
+  "slot": "S3 3.2 support type",
+  "note": "one value from a fixed list for the support condition",
+  "match": [
+   "Which support condition",
+   "Job 2217"
+  ],
+  "replies": [
+   {
+    "text": "simply_supported"
+   }
+  ]
+ },
+ {
+  "slot": "S3 D3.4 designed form B01",
+  "note": "the mezzanine email read into the designed form",
+  "match": [
+   "Fill the form with what this request states.",
+   "Job 2217"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "source": "span 8 m",
+      "value": 8,
+      "unit": "m"
+     },
+     "spacing": {
+      "source": "2.5 m spacing",
+      "value": 2.5,
+      "unit": "m"
+     },
+     "dead_loads": [
+      {
+       "description": "floor dead load",
+       "source": "Dead load is 3.6 kPa",
+       "value": 3.6,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": {
+      "description": "the beam itself",
+      "source": "0.6 kN/m",
+      "value": 0.6,
+      "unit": "kN/m"
+     },
+     "live_load": {
+      "description": "floor live load",
+      "source": "Live load 4.8 kPa",
+      "value": 4.8,
+      "unit": "kPa"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": [
+      "Fy_MPa = 350 (no steel grade is given)"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "S3 D3.4 designed form B03",
+  "note": "a development email with the dead load in two parts",
+  "match": [
+   "Fill the form with what this request states.",
+   "archive room"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "source": "6 m span",
+      "value": 6,
+      "unit": "m"
+     },
+     "spacing": {
+      "source": "2.4 m apart",
+      "value": 2.4,
+      "unit": "m"
+     },
+     "dead_loads": [
+      {
+       "description": "slab",
+       "source": "3.0 kPa for the slab",
+       "value": 3.0,
+       "unit": "kPa"
+      },
+      {
+       "description": "finishes",
+       "source": "0.6 kPa for finishes",
+       "value": 0.6,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": {
+      "description": "floor live load",
+      "source": "Live: 4.8 kPa",
+      "value": 4.8,
+      "unit": "kPa"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "S3 D3.4 designed form B08",
+  "note": "a development email in feet and psf, values and units as written",
+  "match": [
+   "Fill the form with what this request states.",
+   "Span 24 ft"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "source": "Span 24 ft",
+      "value": 24,
+      "unit": "ft"
+     },
+     "spacing": {
+      "source": "8 ft on center",
+      "value": 8,
+      "unit": "ft"
+     },
+     "dead_loads": [
+      {
+       "description": "floor dead load",
+       "source": "Dead load 70 psf",
+       "value": 70,
+       "unit": "psf"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": {
+      "description": "floor live load",
+      "source": "live load 100 psf",
+      "value": 100,
+      "unit": "psf"
+     },
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "S3 D3.5 designed form B09",
+  "note": "a development email that states no live load",
+  "match": [
+   "Fill the form with what this request states.",
+   "new platform"
+  ],
+  "replies": [
+   {
+    "json": {
+     "span": {
+      "source": "7 m span",
+      "value": 7,
+      "unit": "m"
+     },
+     "spacing": {
+      "source": "2.2 m spacing",
+      "value": 2.2,
+      "unit": "m"
+     },
+     "dead_loads": [
+      {
+       "description": "floor dead load",
+       "source": "Dead load is 3.0 kPa",
+       "value": 3.0,
+       "unit": "kPa"
+      }
+     ],
+     "beam_self_weight": null,
+     "live_load": null,
+     "factored_load": null,
+     "support": "simply_supported",
+     "deflection_ratio": 360,
+     "Fy_MPa": 350,
+     "missing": [
+      "live_load"
+     ],
+     "assumptions": [
+      "Fy_MPa = 350 (no steel grade is given)"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "Lab 3 statement C01",
+  "note": "the first development statement read into ConcreteBeamRequest",
+  "match": [
+   "Read this problem statement for a concrete beam into the form.",
+   "effective depth d = 540 mm"
+  ],
+  "replies": [
+   {
+    "json": {
+     "b_mm": 300,
+     "d_mm": 540,
+     "h_mm": 600,
+     "cover_mm": null,
+     "stirrup": null,
+     "bar_count": 3,
+     "bar_size": "25M",
+     "fc_MPa": 30,
+     "fy_MPa": 400,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "Lab 3 statement C07",
+  "note": "the statement that gives no concrete strength",
+  "match": [
+   "Read this problem statement for a concrete beam into the form.",
+   "not on the old drawings"
+  ],
+  "replies": [
+   {
+    "json": {
+     "b_mm": 300,
+     "d_mm": 490,
+     "h_mm": null,
+     "cover_mm": null,
+     "stirrup": null,
+     "bar_count": 3,
+     "bar_size": "20M",
+     "fc_MPa": null,
+     "fy_MPa": 400,
+     "missing": [
+      "fc_MPa"
+     ],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "Lab 3 statement C09",
+  "note": "the statement that gives no steel grade",
+  "match": [
+   "Read this problem statement for a concrete beam into the form.",
+   "effective depth of 450 mm"
+  ],
+  "replies": [
+   {
+    "json": {
+     "b_mm": 300,
+     "d_mm": 450,
+     "h_mm": null,
+     "cover_mm": null,
+     "stirrup": null,
+     "bar_count": 3,
+     "bar_size": "20M",
+     "fc_MPa": 30,
+     "fy_MPa": 400,
+     "missing": [],
+     "assumptions": [
+      "fy_MPa = 400 (no steel grade is given)"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "Lab 3 statement C04",
+  "note": "the development statement with overall depth, cover, and stirrup, for the form of step 5",
+  "match": [
+   "Read this problem statement for a concrete beam into the form.",
+   "40 mm clear cover to 10M stirrups"
+  ],
+  "replies": [
+   {
+    "json": {
+     "b_mm": 300,
+     "d_mm": null,
+     "h_mm": 600,
+     "cover_mm": 40,
+     "stirrup": "10M",
+     "bar_count": 3,
+     "bar_size": "25M",
+     "fc_MPa": 30,
+     "fy_MPa": 400,
+     "missing": [],
+     "assumptions": []
+    }
+   }
+  ]
+ },
+ {
+  "slot": "D4.1 R13",
+  "note": "a use decision; the stand-in carries the label of the test set",
+  "match": [
+   "Choose the row of Table 3.1",
+   "Description of the area: Library stack room"
+  ],
+  "replies": [
+   {
+    "json": {
+     "reason": "(stand-in) A stack room for books is named under rule (d) as heavy storage.",
+     "use": "heavy_storage"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "D4.1 R14",
+  "note": "a use decision; the stand-in carries the label of the test set",
+  "match": [
+   "Choose the row of Table 3.1",
+   "Description of the area: Staff fitness room"
+  ],
+  "replies": [
+   {
+    "json": {
+     "reason": "(stand-in) People exercise in a fitness room; rule (g) names fitness rooms.",
+     "use": "assembly"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "D4.1 R31",
+  "note": "a use decision; the stand-in carries the label of the test set",
+  "match": [
+   "Choose the row of Table 3.1",
+   "Description of the area: Roof terrace for staff, tables and benches"
+  ],
+  "replies": [
+   {
+    "json": {
+     "reason": "(stand-in) An occupied roof terrace is named under rule (g), which comes before rule (l).",
+     "use": "assembly"
+    }
+   }
+  ]
+ },
+ {
+  "slot": "D4.2",
+  "note": "the portal frame E3, read from one paragraph, returned as a FrameModel",
+  "match": [
+   "Return the frame described below",
+   "A portal frame, 6 m bay"
+  ],
+  "replies": [
+   {
+    "json": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    }
+   }
+  ]
+ },
+ {
+  "slot": "D4.2 parameters",
+  "note": "the five-bay, four-story request returned as the nine values of FrameSpec",
+  "match": [
+   "Fill the form with the values this request states",
+   "five-bay, four-story"
+  ],
+  "replies": [
+   {
+    "json": {
+     "bays": 5,
+     "stories": 4,
+     "bay_width_m": 6.0,
+     "story_height_m": 3.5,
+     "column_section": "W310x97",
+     "beam_section": "W460x60",
+     "base": "fixed",
+     "story_loads_kN": [
+      30.0,
+      30.0,
+      30.0,
+      20.0
+     ],
+     "beam_loads_kN_m": [
+      28.0,
+      28.0,
+      28.0,
+      16.0
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "D4.3 E6",
+  "note": "the symmetric bay E6 as things and triples (taken from the truth file of T8)",
+  "match": [
+   "relations between them",
+   "each 3 m by 8 m"
+  ],
+  "replies": [
+   {
+    "json": {
+     "things": [
+      {
+       "id": "S1",
+       "kind": "panel",
+       "length_m": 8.0,
+       "width_m": 3.0
+      },
+      {
+       "id": "S2",
+       "kind": "panel",
+       "length_m": 8.0,
+       "width_m": 3.0
+      },
+      {
+       "id": "B1",
+       "kind": "beam",
+       "length_m": 8.0,
+       "width_m": null
+      },
+      {
+       "id": "B2",
+       "kind": "beam",
+       "length_m": 8.0,
+       "width_m": null
+      },
+      {
+       "id": "B3",
+       "kind": "beam",
+       "length_m": 8.0,
+       "width_m": null
+      },
+      {
+       "id": "G1",
+       "kind": "girder",
+       "length_m": 6.0,
+       "width_m": null
+      },
+      {
+       "id": "G2",
+       "kind": "girder",
+       "length_m": 6.0,
+       "width_m": null
+      },
+      {
+       "id": "C1",
+       "kind": "column",
+       "length_m": null,
+       "width_m": null
+      },
+      {
+       "id": "C2",
+       "kind": "column",
+       "length_m": null,
+       "width_m": null
+      },
+      {
+       "id": "C3",
+       "kind": "column",
+       "length_m": null,
+       "width_m": null
+      },
+      {
+       "id": "C4",
+       "kind": "column",
+       "length_m": null,
+       "width_m": null
+      }
+     ],
+     "triples": [
+      {
+       "subject": "S1",
+       "relation": "is_supported_by",
+       "object": "B1",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "S1",
+       "relation": "is_supported_by",
+       "object": "B2",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "S2",
+       "relation": "is_supported_by",
+       "object": "B2",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "S2",
+       "relation": "is_supported_by",
+       "object": "B3",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B1",
+       "relation": "is_supported_by",
+       "object": "C1",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B1",
+       "relation": "is_supported_by",
+       "object": "C3",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B3",
+       "relation": "is_supported_by",
+       "object": "C2",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B3",
+       "relation": "is_supported_by",
+       "object": "C4",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B2",
+       "relation": "is_supported_by",
+       "object": "G1",
+       "at_m": 3.0,
+       "measured_from": null
+      },
+      {
+       "subject": "B2",
+       "relation": "is_supported_by",
+       "object": "G2",
+       "at_m": 3.0,
+       "measured_from": null
+      },
+      {
+       "subject": "G1",
+       "relation": "is_supported_by",
+       "object": "C1",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "G1",
+       "relation": "is_supported_by",
+       "object": "C2",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "G2",
+       "relation": "is_supported_by",
+       "object": "C3",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "G2",
+       "relation": "is_supported_by",
+       "object": "C4",
+       "at_m": null,
+       "measured_from": null
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "D4.3 E6b",
+  "note": "the off-center bay E6b as things and triples (taken from the truth file of T8)",
+  "match": [
+   "relations between them",
+   "2 m from the C1 side"
+  ],
+  "replies": [
+   {
+    "json": {
+     "things": [
+      {
+       "id": "S1",
+       "kind": "panel",
+       "length_m": 8.0,
+       "width_m": 2.0
+      },
+      {
+       "id": "S2",
+       "kind": "panel",
+       "length_m": 8.0,
+       "width_m": 4.0
+      },
+      {
+       "id": "B1",
+       "kind": "beam",
+       "length_m": 8.0,
+       "width_m": null
+      },
+      {
+       "id": "B2",
+       "kind": "beam",
+       "length_m": 8.0,
+       "width_m": null
+      },
+      {
+       "id": "B3",
+       "kind": "beam",
+       "length_m": 8.0,
+       "width_m": null
+      },
+      {
+       "id": "G1",
+       "kind": "girder",
+       "length_m": 6.0,
+       "width_m": null
+      },
+      {
+       "id": "G2",
+       "kind": "girder",
+       "length_m": 6.0,
+       "width_m": null
+      },
+      {
+       "id": "C1",
+       "kind": "column",
+       "length_m": null,
+       "width_m": null
+      },
+      {
+       "id": "C2",
+       "kind": "column",
+       "length_m": null,
+       "width_m": null
+      },
+      {
+       "id": "C3",
+       "kind": "column",
+       "length_m": null,
+       "width_m": null
+      },
+      {
+       "id": "C4",
+       "kind": "column",
+       "length_m": null,
+       "width_m": null
+      }
+     ],
+     "triples": [
+      {
+       "subject": "S1",
+       "relation": "is_supported_by",
+       "object": "B1",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "S1",
+       "relation": "is_supported_by",
+       "object": "B2",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "S2",
+       "relation": "is_supported_by",
+       "object": "B2",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "S2",
+       "relation": "is_supported_by",
+       "object": "B3",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B1",
+       "relation": "is_supported_by",
+       "object": "C1",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B1",
+       "relation": "is_supported_by",
+       "object": "C3",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B3",
+       "relation": "is_supported_by",
+       "object": "C2",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B3",
+       "relation": "is_supported_by",
+       "object": "C4",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B2",
+       "relation": "is_supported_by",
+       "object": "G1",
+       "at_m": 2.0,
+       "measured_from": "C1"
+      },
+      {
+       "subject": "B2",
+       "relation": "is_supported_by",
+       "object": "G2",
+       "at_m": 2.0,
+       "measured_from": "C3"
+      },
+      {
+       "subject": "G1",
+       "relation": "is_supported_by",
+       "object": "C1",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "G1",
+       "relation": "is_supported_by",
+       "object": "C2",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "G2",
+       "relation": "is_supported_by",
+       "object": "C3",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "G2",
+       "relation": "is_supported_by",
+       "object": "C4",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "S1",
+       "relation": "has_use",
+       "object": "office floor",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "S2",
+       "relation": "has_use",
+       "object": "a storage area for boxed files on shelving up to 2.1 m high",
+       "at_m": null,
+       "measured_from": null
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "D4.4 SVG",
+  "note": "an SVG drawing of the E1 beam written as text",
+  "match": [
+   "Write an SVG drawing"
+  ],
+  "replies": [
+   {
+    "text": "<!-- (stand-in) an illustration, not a model reply -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"200\" viewBox=\"0 0 480 200\">\n  <rect width=\"480\" height=\"200\" fill=\"white\"/>\n  <line x1=\"60\" y1=\"110\" x2=\"420\" y2=\"110\" stroke=\"black\" stroke-width=\"5\"/>\n  <polygon class=\"support\" points=\"60,113 48,134 72,134\" fill=\"none\" stroke=\"black\"/>\n  <polygon class=\"support\" points=\"420,113 408,134 432,134\" fill=\"none\" stroke=\"black\"/>\n  <g class=\"load\"><line x1=\"60\" y1=\"70\" x2=\"420\" y2=\"70\" stroke=\"black\"/>\n    <line x1=\"60\" y1=\"70\" x2=\"60\" y2=\"104\" stroke=\"black\"/><line x1=\"240\" y1=\"70\" x2=\"240\" y2=\"104\" stroke=\"black\"/>\n    <line x1=\"420\" y1=\"70\" x2=\"420\" y2=\"104\" stroke=\"black\"/></g>\n  <text x=\"240\" y=\"60\" text-anchor=\"middle\" font-size=\"14\">30 kN/m</text>\n  <text x=\"240\" y=\"132\" text-anchor=\"middle\" font-size=\"14\">8 m</text>\n  <text x=\"60\" y=\"154\" text-anchor=\"middle\" font-size=\"14\">120 kN</text>\n  <text x=\"420\" y=\"154\" text-anchor=\"middle\" font-size=\"14\">120 kN</text>\n</svg>"
+   }
+  ]
+ },
+ {
+  "slot": "D4.4 parameters",
+  "note": "what a sketch should show, as three switches and a caption",
+  "match": [
+   "Fill the form for this sketch request"
+  ],
+  "replies": [
+   {
+    "json": {
+     "caption": "(stand-in) Mezzanine floor beam, factored load and end reactions",
+     "show_load": true,
+     "show_reactions": true
+    }
+   }
+  ]
+ },
+ {
+  "slot": "D4.5 first version (fault planted by hand)",
+  "note": "clause 5.2 as a function that leaves the length in meters",
+  "match": [
+   "Write a Python function column_resistance"
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "text": "# (stand-in) an illustration with a fault planted by hand, not a model reply\nimport math\n\ndef column_resistance(A_mm2, r_mm, KL_m, Fy_MPa):\n    \"\"\"Clause 5.2: factored compressive resistance of a steel column, in kN.\"\"\"\n    phi, n, E_MPa = 0.90, 1.34, 200000.0\n    # length and radius as given\n    slenderness = (KL_m / r_mm) * math.sqrt(Fy_MPa / (math.pi ** 2 * E_MPa))\n    resistance_N = phi * A_mm2 * Fy_MPa / (1 + slenderness ** (2 * n)) ** (1 / n)\n    return resistance_N / 1000\n"
+   }
+  ]
+ },
+ {
+  "slot": "D4.5 second version",
+  "note": "clause 5.2 as a function, after the failed tests went back",
+  "match": [
+   "Write a Python function column_resistance"
+  ],
+  "turn": 1,
+  "replies": [
+   {
+    "text": "# (stand-in) an illustration, not a model reply\nimport math\n\ndef column_resistance(A_mm2, r_mm, KL_m, Fy_MPa):\n    \"\"\"Clause 5.2: factored compressive resistance of a steel column, in kN.\"\"\"\n    phi, n, E_MPa = 0.90, 1.34, 200000.0\n    length_mm = KL_m * 1000      # meters to millimeters, as the clause says\n    slenderness = (length_mm / r_mm) * math.sqrt(Fy_MPa / (math.pi ** 2 * E_MPa))\n    resistance_N = phi * A_mm2 * Fy_MPa / (1 + slenderness ** (2 * n)) ** (1 / n)\n    return resistance_N / 1000\n"
+   }
+  ]
+ },
+ {
+  "slot": "D4.6 first attempt (fault planted by hand)",
+  "note": "the unequal-bay frame with a member that names a missing node",
+  "match": [
+   "Return the frame described below",
+   "Frame on line 4"
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "json": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 5.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N4",
+       "x_m": 5.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N5",
+       "x_m": 13.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N6",
+       "x_m": 13.0,
+       "y_m": 4.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N3",
+       "end": "N4",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C3",
+       "start": "N5",
+       "end": "N6",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N4",
+       "section": "W360x45",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B2",
+       "start": "N4",
+       "end": "N7",
+       "section": "W460x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N3",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N5",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 30.0,
+       "fy_kN": 0.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 20.0
+      },
+      {
+       "member": "B2",
+       "w_kN_m": 20.0
+      }
+     ],
+     "E_MPa": 200000
+    }
+   }
+  ]
+ },
+ {
+  "slot": "D4.6 second attempt",
+  "note": "the unequal-bay frame after the error went back (the truth model of T4-07)",
+  "match": [
+   "Return the frame described below",
+   "Frame on line 4"
+  ],
+  "turn": 1,
+  "replies": [
+   {
+    "json": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 5.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N4",
+       "x_m": 5.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N5",
+       "x_m": 13.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N6",
+       "x_m": 13.0,
+       "y_m": 4.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N3",
+       "end": "N4",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C3",
+       "start": "N5",
+       "end": "N6",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N4",
+       "section": "W360x45",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B2",
+       "start": "N4",
+       "end": "N6",
+       "section": "W460x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N3",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N5",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 30.0,
+       "fy_kN": 0.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 20.0
+      },
+      {
+       "member": "B2",
+       "w_kN_m": 20.0
+      }
+     ],
+     "E_MPa": 200000
+    }
+   }
+  ]
+ },
+ {
+  "slot": "Lab 4 step 1",
+  "note": "the portal frame of T4-01 as a FrameModel (its truth model)",
+  "match": [
+   "Return the frame described below",
+   "Loading dock canopy"
+  ],
+  "replies": [
+   {
+    "json": {
+     "nodes": [
+      {
+       "id": "N00",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N01",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N10",
+       "x_m": 6.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N11",
+       "x_m": 6.0,
+       "y_m": 4.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C01",
+       "start": "N00",
+       "end": "N01",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C11",
+       "start": "N10",
+       "end": "N11",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B11",
+       "start": "N01",
+       "end": "N11",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N00",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N10",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N01",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B11",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    }
+   }
+  ]
+ },
+ {
+  "slot": "Lab 4 step 2 first attempt (fault planted by hand)",
+  "note": "the gable frame of T4-09 with the ridge load left out",
+  "match": [
+   "Return the frame described below",
+   "Storage shed gable frame"
+  ],
+  "turn": 0,
+  "replies": [
+   {
+    "json": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 6.0
+      },
+      {
+       "id": "N4",
+       "x_m": 12.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N5",
+       "x_m": 12.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W310x52",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "R1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x54",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "R2",
+       "start": "N3",
+       "end": "N4",
+       "section": "W410x54",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N5",
+       "end": "N4",
+       "section": "W310x52",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N5",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 15.0,
+       "fy_kN": -20.0,
+       "mz_kNm": 0
+      },
+      {
+       "node": "N4",
+       "fx_kN": 0.0,
+       "fy_kN": -20.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [],
+     "E_MPa": 200000
+    }
+   }
+  ]
+ },
+ {
+  "slot": "Lab 4 step 2 second attempt",
+  "note": "the gable frame after the error went back (the truth model of T4-09)",
+  "match": [
+   "Return the frame described below",
+   "Storage shed gable frame"
+  ],
+  "turn": 1,
+  "replies": [
+   {
+    "json": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 6.0
+      },
+      {
+       "id": "N4",
+       "x_m": 12.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N5",
+       "x_m": 12.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W310x52",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "R1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x54",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "R2",
+       "start": "N3",
+       "end": "N4",
+       "section": "W410x54",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N5",
+       "end": "N4",
+       "section": "W310x52",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N5",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 15.0,
+       "fy_kN": -20.0,
+       "mz_kNm": 0
+      },
+      {
+       "node": "N3",
+       "fx_kN": 0.0,
+       "fy_kN": -40.0,
+       "mz_kNm": 0
+      },
+      {
+       "node": "N4",
+       "fx_kN": 0.0,
+       "fy_kN": -20.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [],
+     "E_MPa": 200000
+    }
+   }
+  ]
+ },
+ {
+  "slot": "Lab 4 step 4 E6",
+  "note": "the symmetric bay E6 as things and triples (taken from the truth file of T8)",
+  "match": [
+   "what each one rests on",
+   "each 3 m by 8 m"
+  ],
+  "replies": [
+   {
+    "json": {
+     "things": [
+      {
+       "id": "S1",
+       "kind": "panel",
+       "length_m": 8.0,
+       "width_m": 3.0
+      },
+      {
+       "id": "S2",
+       "kind": "panel",
+       "length_m": 8.0,
+       "width_m": 3.0
+      },
+      {
+       "id": "B1",
+       "kind": "beam",
+       "length_m": 8.0,
+       "width_m": null
+      },
+      {
+       "id": "B2",
+       "kind": "beam",
+       "length_m": 8.0,
+       "width_m": null
+      },
+      {
+       "id": "B3",
+       "kind": "beam",
+       "length_m": 8.0,
+       "width_m": null
+      },
+      {
+       "id": "G1",
+       "kind": "girder",
+       "length_m": 6.0,
+       "width_m": null
+      },
+      {
+       "id": "G2",
+       "kind": "girder",
+       "length_m": 6.0,
+       "width_m": null
+      },
+      {
+       "id": "C1",
+       "kind": "column",
+       "length_m": null,
+       "width_m": null
+      },
+      {
+       "id": "C2",
+       "kind": "column",
+       "length_m": null,
+       "width_m": null
+      },
+      {
+       "id": "C3",
+       "kind": "column",
+       "length_m": null,
+       "width_m": null
+      },
+      {
+       "id": "C4",
+       "kind": "column",
+       "length_m": null,
+       "width_m": null
+      }
+     ],
+     "triples": [
+      {
+       "subject": "S1",
+       "relation": "is_supported_by",
+       "object": "B1",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "S1",
+       "relation": "is_supported_by",
+       "object": "B2",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "S2",
+       "relation": "is_supported_by",
+       "object": "B2",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "S2",
+       "relation": "is_supported_by",
+       "object": "B3",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B1",
+       "relation": "is_supported_by",
+       "object": "C1",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B1",
+       "relation": "is_supported_by",
+       "object": "C3",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B3",
+       "relation": "is_supported_by",
+       "object": "C2",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B3",
+       "relation": "is_supported_by",
+       "object": "C4",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B2",
+       "relation": "is_supported_by",
+       "object": "G1",
+       "at_m": 3.0,
+       "measured_from": null
+      },
+      {
+       "subject": "B2",
+       "relation": "is_supported_by",
+       "object": "G2",
+       "at_m": 3.0,
+       "measured_from": null
+      },
+      {
+       "subject": "G1",
+       "relation": "is_supported_by",
+       "object": "C1",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "G1",
+       "relation": "is_supported_by",
+       "object": "C2",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "G2",
+       "relation": "is_supported_by",
+       "object": "C3",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "G2",
+       "relation": "is_supported_by",
+       "object": "C4",
+       "at_m": null,
+       "measured_from": null
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "Lab 4 step 4 E6b",
+  "note": "the off-center bay E6b as things and triples (taken from the truth file of T8)",
+  "match": [
+   "what each one rests on",
+   "2 m from the C1 side"
+  ],
+  "replies": [
+   {
+    "json": {
+     "things": [
+      {
+       "id": "S1",
+       "kind": "panel",
+       "length_m": 8.0,
+       "width_m": 2.0
+      },
+      {
+       "id": "S2",
+       "kind": "panel",
+       "length_m": 8.0,
+       "width_m": 4.0
+      },
+      {
+       "id": "B1",
+       "kind": "beam",
+       "length_m": 8.0,
+       "width_m": null
+      },
+      {
+       "id": "B2",
+       "kind": "beam",
+       "length_m": 8.0,
+       "width_m": null
+      },
+      {
+       "id": "B3",
+       "kind": "beam",
+       "length_m": 8.0,
+       "width_m": null
+      },
+      {
+       "id": "G1",
+       "kind": "girder",
+       "length_m": 6.0,
+       "width_m": null
+      },
+      {
+       "id": "G2",
+       "kind": "girder",
+       "length_m": 6.0,
+       "width_m": null
+      },
+      {
+       "id": "C1",
+       "kind": "column",
+       "length_m": null,
+       "width_m": null
+      },
+      {
+       "id": "C2",
+       "kind": "column",
+       "length_m": null,
+       "width_m": null
+      },
+      {
+       "id": "C3",
+       "kind": "column",
+       "length_m": null,
+       "width_m": null
+      },
+      {
+       "id": "C4",
+       "kind": "column",
+       "length_m": null,
+       "width_m": null
+      }
+     ],
+     "triples": [
+      {
+       "subject": "S1",
+       "relation": "is_supported_by",
+       "object": "B1",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "S1",
+       "relation": "is_supported_by",
+       "object": "B2",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "S2",
+       "relation": "is_supported_by",
+       "object": "B2",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "S2",
+       "relation": "is_supported_by",
+       "object": "B3",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B1",
+       "relation": "is_supported_by",
+       "object": "C1",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B1",
+       "relation": "is_supported_by",
+       "object": "C3",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B3",
+       "relation": "is_supported_by",
+       "object": "C2",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B3",
+       "relation": "is_supported_by",
+       "object": "C4",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "B2",
+       "relation": "is_supported_by",
+       "object": "G1",
+       "at_m": 2.0,
+       "measured_from": "C1"
+      },
+      {
+       "subject": "B2",
+       "relation": "is_supported_by",
+       "object": "G2",
+       "at_m": 2.0,
+       "measured_from": "C3"
+      },
+      {
+       "subject": "G1",
+       "relation": "is_supported_by",
+       "object": "C1",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "G1",
+       "relation": "is_supported_by",
+       "object": "C2",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "G2",
+       "relation": "is_supported_by",
+       "object": "C3",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "G2",
+       "relation": "is_supported_by",
+       "object": "C4",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "S1",
+       "relation": "has_use",
+       "object": "office floor",
+       "at_m": null,
+       "measured_from": null
+      },
+      {
+       "subject": "S2",
+       "relation": "has_use",
+       "object": "a storage area for boxed files on shelving up to 2.1 m high",
+       "at_m": null,
+       "measured_from": null
+      }
+     ]
+    }
+   }
+  ]
+ }
+]

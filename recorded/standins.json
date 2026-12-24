@@ -1,0 +1,5 @@
+[
+ {"slot": "setup.first_call", "note": "the first call of the setup page",
+  "match": ["yield strength of steel"],
+  "replies": [{"text": "(stand-in) The yield strength of steel is the stress at which it begins to deform permanently."}]}
+]

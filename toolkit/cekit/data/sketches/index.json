@@ -1,0 +1,85 @@
+{
+ "id": "T5",
+ "description": "Sketches of loaded structures with true models. Eight are drawn by code in a hand-drawn style from the true FrameModel (pin: triangle on hatched ground; roller: triangle on two rollers and a line; fixed: hatched block or wall). Each PNG has a JSON truth file beside it with the model and its solved reactions. Score a model read from a sketch with compare_models(truth, got). Code-drawn pictures are not handwriting: the instructor's two sketches and the class's own are the real test.",
+ "generated_by": "Course_Materials/tools/make_frame_testsets.py",
+ "development": [
+  {
+   "id": "T5-01",
+   "file": "sketch_01_beam.png",
+   "truth_file": "sketch_01_beam.json",
+   "structure": "E1, the simply supported floor beam",
+   "source": "code"
+  },
+  {
+   "id": "T5-02",
+   "file": "sketch_02_portal_frame.png",
+   "truth_file": "sketch_02_portal_frame.json",
+   "structure": "E3, the portal frame",
+   "source": "code"
+  }
+ ],
+ "test": [
+  {
+   "id": "T5-03",
+   "file": "sketch_03_warren_truss.png",
+   "truth_file": "sketch_03_warren_truss.json",
+   "structure": "E4, the Warren truss",
+   "source": "code"
+  },
+  {
+   "id": "T5-04",
+   "file": "sketch_04_portal_pinned.png",
+   "truth_file": "sketch_04_portal_pinned.json",
+   "structure": "variation: E3 with pinned bases",
+   "source": "code"
+  },
+  {
+   "id": "T5-05",
+   "file": "sketch_05_two_bay_frame.png",
+   "truth_file": "sketch_05_two_bay_frame.json",
+   "structure": "variation: a two-bay frame",
+   "source": "code"
+  },
+  {
+   "id": "T5-06",
+   "file": "sketch_06_portal_other_loads.png",
+   "truth_file": "sketch_06_portal_other_loads.json",
+   "structure": "variation: E3 with a different load",
+   "source": "code"
+  },
+  {
+   "id": "T5-07",
+   "file": "sketch_07_cantilever.png",
+   "truth_file": "sketch_07_cantilever.json",
+   "structure": "variation: a cantilever with a tip load",
+   "source": "code"
+  },
+  {
+   "id": "T5-08",
+   "file": "sketch_08_truss_load_at_top.png",
+   "truth_file": "sketch_08_truss_load_at_top.json",
+   "structure": "variation: the Warren truss with the load at a top joint",
+   "source": "code"
+  }
+ ],
+ "to_be_supplied_by_the_instructor": [
+  {
+   "id": "T5-09",
+   "file": null,
+   "source": "hand sketch by the instructor",
+   "status": "to be supplied by the instructor"
+  },
+  {
+   "id": "T5-10",
+   "file": null,
+   "source": "hand sketch by the instructor",
+   "status": "to be supplied by the instructor"
+  },
+  {
+   "id": "T5-class",
+   "file": null,
+   "source": "the class's own hand sketches of assigned T4 structures (after Session 4)",
+   "status": "to be supplied by the instructor"
+  }
+ ]
+}

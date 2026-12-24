@@ -1,0 +1,520 @@
+{
+ "name": "d10_t10_model_repairs",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": [
+  [
+   "repaired",
+   "repaired",
+   "nothing detected",
+   "repaired",
+   "ask the engineer",
+   "repaired",
+   "repaired",
+   "repaired",
+   "repaired",
+   "repaired",
+   "nothing detected",
+   "repaired",
+   "repaired",
+   "ask the engineer",
+   "ask the engineer"
+  ],
+  [
+   "repaired",
+   "repaired",
+   "nothing detected",
+   "repaired",
+   "ask the engineer",
+   "repaired",
+   "repaired",
+   "repaired",
+   "repaired",
+   "repaired",
+   "nothing detected",
+   "repaired",
+   "repaired",
+   "ask the engineer",
+   "ask the engineer"
+  ],
+  [
+   "repaired",
+   "repaired",
+   "nothing detected",
+   "repaired",
+   "ask the engineer",
+   "repaired",
+   "repaired",
+   "repaired",
+   "repaired",
+   "repaired",
+   "nothing detected",
+   "repaired",
+   "repaired",
+   "ask the engineer",
+   "ask the engineer"
+  ]
+ ],
+ "runs": 3,
+ "all": [
+  {
+   "n": 15,
+   "detected": 13,
+   "stable": 10,
+   "equal": 7,
+   "n_settled": 12,
+   "asked": 3,
+   "n_unsettled": 3,
+   "correct": 10,
+   "stable_not_correct": [
+    "T10-06",
+    "T10-09",
+    "T10-13"
+   ]
+  },
+  {
+   "n": 15,
+   "detected": 13,
+   "stable": 10,
+   "equal": 6,
+   "n_settled": 12,
+   "asked": 3,
+   "n_unsettled": 3,
+   "correct": 9,
+   "stable_not_correct": [
+    "T10-06",
+    "T10-08",
+    "T10-09",
+    "T10-13"
+   ]
+  },
+  {
+   "n": 15,
+   "detected": 13,
+   "stable": 10,
+   "equal": 7,
+   "n_settled": 12,
+   "asked": 3,
+   "n_unsettled": 3,
+   "correct": 10,
+   "stable_not_correct": [
+    "T10-06",
+    "T10-09",
+    "T10-13"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "n": 10,
+   "detected": 9,
+   "stable": 7,
+   "equal": 4,
+   "n_settled": 8,
+   "asked": 2,
+   "n_unsettled": 2,
+   "correct": 6,
+   "stable_not_correct": [
+    "T10-06",
+    "T10-09",
+    "T10-13"
+   ]
+  },
+  {
+   "n": 10,
+   "detected": 9,
+   "stable": 7,
+   "equal": 3,
+   "n_settled": 8,
+   "asked": 2,
+   "n_unsettled": 2,
+   "correct": 5,
+   "stable_not_correct": [
+    "T10-06",
+    "T10-08",
+    "T10-09",
+    "T10-13"
+   ]
+  },
+  {
+   "n": 10,
+   "detected": 9,
+   "stable": 7,
+   "equal": 4,
+   "n_settled": 8,
+   "asked": 2,
+   "n_unsettled": 2,
+   "correct": 6,
+   "stable_not_correct": [
+    "T10-06",
+    "T10-09",
+    "T10-13"
+   ]
+  }
+ ],
+ "test_both_can_win": [
+  {
+   "n": 7,
+   "detected": 7,
+   "stable": 7,
+   "equal": 4,
+   "n_settled": 7,
+   "asked": 0,
+   "n_unsettled": 0,
+   "correct": 4,
+   "stable_not_correct": [
+    "T10-06",
+    "T10-09",
+    "T10-13"
+   ]
+  },
+  {
+   "n": 7,
+   "detected": 7,
+   "stable": 7,
+   "equal": 3,
+   "n_settled": 7,
+   "asked": 0,
+   "n_unsettled": 0,
+   "correct": 3,
+   "stable_not_correct": [
+    "T10-06",
+    "T10-08",
+    "T10-09",
+    "T10-13"
+   ]
+  },
+  {
+   "n": 7,
+   "detected": 7,
+   "stable": 7,
+   "equal": 4,
+   "n_settled": 7,
+   "asked": 0,
+   "n_unsettled": 0,
+   "correct": 4,
+   "stable_not_correct": [
+    "T10-06",
+    "T10-09",
+    "T10-13"
+   ]
+  }
+ ],
+ "changes": [
+  [
+   [
+    {
+     "type": "add_support",
+     "nodes": [
+      "N3"
+     ],
+     "support": "roller",
+     "reason": "The structure is currently unstable because it lacks a third restrained direction to prevent rotation."
+    }
+   ],
+   [
+    {
+     "type": "change_support",
+     "nodes": [
+      "N1",
+      "N4"
+     ],
+     "support": "fixed",
+     "reason": "Both column bases must be fixed to prevent horizontal sliding and provide rotational restraint as specified in the model description."
+    }
+   ],
+   [],
+   [
+    {
+     "type": "merge_nodes",
+     "keep": "N3",
+     "remove": "N5",
+     "reason": "Nodes N3 and N5 are at the same place and must be merged."
+    }
+   ],
+   [],
+   [
+    {
+     "type": "add_support",
+     "nodes": [
+      "N2"
+     ],
+     "support": "pin",
+     "reason": "Adding a pin support at N2 restrains the mechanism and stabilizes the truss."
+    }
+   ],
+   [
+    {
+     "type": "change_support",
+     "nodes": [
+      "N1"
+     ],
+     "support": "pin",
+     "reason": "The structure can slide horizontally because it only has vertical roller supports; changing N1 to a pin support restrains horizontal movement."
+    }
+   ],
+   [
+    {
+     "type": "change_support",
+     "nodes": [
+      "N3"
+     ],
+     "support": "pin",
+     "reason": "The structure can slide horizontally because both supports are rollers, so N3 needs to be changed to a pin support to restrain horizontal translation."
+    }
+   ],
+   [
+    {
+     "type": "change_support",
+     "nodes": [
+      "N1"
+     ],
+     "support": "fixed",
+     "reason": "Changing the support at N1 from pinned to fixed prevents the whole model from rotating about node N1."
+    }
+   ],
+   [
+    {
+     "type": "add_support",
+     "nodes": [
+      "N1"
+     ],
+     "support": "fixed",
+     "reason": "The cantilever bracket is built into the concrete wall at its left end N1, which requires a fixed support to prevent translation and rotation."
+    }
+   ],
+   [],
+   [
+    {
+     "type": "set_section",
+     "section": "W410x60",
+     "member": "B21",
+     "reason": "Member B21 has an invalid section property and needs a valid section assigned according to the frame specification."
+    }
+   ],
+   [
+    {
+     "type": "add_member",
+     "start": "N1",
+     "end": "N4",
+     "section": "BAR-3000",
+     "kind": "truss",
+     "A_mm2": 3000.0,
+     "reason": "Adding the second diagonal N1-N4 completes the X-braced bay to stabilize the unstable mechanism at the top joints."
+    }
+   ],
+   [],
+   []
+  ],
+  [
+   [
+    {
+     "type": "add_support",
+     "nodes": [
+      "N3"
+     ],
+     "support": "roller",
+     "reason": "Adding a roller support at N3 prevents rotation about N1 and stabilizes the structure."
+    }
+   ],
+   [
+    {
+     "type": "change_support",
+     "nodes": [
+      "N1",
+      "N4"
+     ],
+     "support": "fixed",
+     "reason": "Both column bases must be fixed against horizontal sliding to stabilize the portal frame."
+    }
+   ],
+   [],
+   [
+    {
+     "type": "merge_nodes",
+     "keep": "N3",
+     "remove": "N5",
+     "reason": "Nodes N3 and N5 are at the exact same location and need to be merged into a single node."
+    }
+   ],
+   [],
+   [
+    {
+     "type": "add_support",
+     "nodes": [
+      "N2"
+     ],
+     "support": "roller",
+     "reason": "Adding a roller support at N2 restrains the unstable mechanism mode identified at that joint."
+    }
+   ],
+   [
+    {
+     "type": "change_support",
+     "nodes": [
+      "N1"
+     ],
+     "support": "pin",
+     "reason": "Changing the roller at N1 to a pin support restrains horizontal movement and stabilizes the structure."
+    }
+   ],
+   [
+    {
+     "type": "change_support",
+     "nodes": [
+      "N1"
+     ],
+     "support": "pin",
+     "reason": "The structure can slide horizontally because both current supports are rollers vertically only; changing N1 to a pin support restrains horizontal movement."
+    }
+   ],
+   [
+    {
+     "type": "change_support",
+     "nodes": [
+      "N1"
+     ],
+     "support": "fixed",
+     "reason": "Changing the support at N1 from pin to fixed restrains rotation and stabilizes the portal frame."
+    }
+   ],
+   [
+    {
+     "type": "add_support",
+     "nodes": [
+      "N1"
+     ],
+     "support": "fixed",
+     "reason": "The cantilever bracket needs to be built into the concrete wall at its left end N1, which requires a fixed support."
+    }
+   ],
+   [],
+   [
+    {
+     "type": "set_section",
+     "section": "W410x60",
+     "member": "B21",
+     "reason": "Member B21 has an invalid section property and needs the correct beam section assigned."
+    }
+   ],
+   [
+    {
+     "type": "add_member",
+     "start": "N1",
+     "end": "N4",
+     "section": "BAR-3000",
+     "kind": "truss",
+     "A_mm2": 3000.0,
+     "reason": "Adding the second diagonal brace N1-N4 stabilizes the mechanism by triangulating the bay."
+    }
+   ],
+   [],
+   []
+  ],
+  [
+   [
+    {
+     "type": "add_support",
+     "nodes": [
+      "N3"
+     ],
+     "support": "roller",
+     "reason": "Adding a roller support at N3 prevents rigid body rotation while properly restraining the model alongside the pin at N1."
+    }
+   ],
+   [
+    {
+     "type": "change_support",
+     "nodes": [
+      "N1",
+      "N4"
+     ],
+     "support": "fixed",
+     "reason": "Both column bases must be fixed to prevent horizontal sliding and match the design specification."
+    }
+   ],
+   [],
+   [
+    {
+     "type": "merge_nodes",
+     "keep": "N3",
+     "remove": "N5",
+     "reason": "Nodes N3 and N5 are at the same place and must be merged."
+    }
+   ],
+   [],
+   [
+    {
+     "type": "add_support",
+     "nodes": [
+      "N2"
+     ],
+     "support": "roller",
+     "reason": "Adding a roller support at node N2 stabilizes the mechanism identified in the bottom chord."
+    }
+   ],
+   [
+    {
+     "type": "change_support",
+     "nodes": [
+      "N1"
+     ],
+     "support": "pin",
+     "reason": "The model is unstable in the horizontal direction because both supports are rollers, so N1 must be changed to a pin support to restrain horizontal movement."
+    }
+   ],
+   [
+    {
+     "type": "change_support",
+     "nodes": [
+      "N3"
+     ],
+     "support": "pin",
+     "reason": "The structure can slide horizontally because both supports are rollers in x; changing N3 to a pin prevents rigid body translation in x."
+    }
+   ],
+   [
+    {
+     "type": "change_support",
+     "nodes": [
+      "N1"
+     ],
+     "support": "fixed",
+     "reason": "The model is unstable because node N1 only has a pin support and can rotate; changing N1 to a fixed support restrains the rotation."
+    }
+   ],
+   [
+    {
+     "type": "add_support",
+     "nodes": [
+      "N1"
+     ],
+     "support": "fixed",
+     "reason": "The cantilever bracket needs to be fixed at its left end N1 to be stable as requested."
+    }
+   ],
+   [],
+   [
+    {
+     "type": "set_section",
+     "section": "W410x60",
+     "member": "B21",
+     "reason": "Member B21 has an invalid section property and needs a valid section assigned."
+    }
+   ],
+   [
+    {
+     "type": "add_member",
+     "start": "N1",
+     "end": "N4",
+     "section": "BAR-3000",
+     "kind": "truss",
+     "A_mm2": 3000.0,
+     "reason": "Adding the second diagonal brace stabilizes the mechanism and completes the braced bay."
+    }
+   ],
+   [],
+   []
+  ]
+ ]
+}

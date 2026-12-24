@@ -1,0 +1,371 @@
+[
+ {
+  "slot": "D10.2 repair of F1",
+  "note": "the repair chosen for the truss with no support at N3, with the request in the context",
+  "match": [
+   "Pin at N1, roller at N3",
+   "rotate about node N1"
+  ],
+  "replies": [
+   {
+    "json": {
+     "type": "add_support",
+     "nodes": [
+      "N3"
+     ],
+     "support": "roller",
+     "reason": "(stand-in) The request names a roller at N3, and the model has no support there."
+    }
+   }
+  ]
+ },
+ {
+  "slot": "D10.3 plan",
+  "note": "a plan for the mass reduction of the frame E8, as a list of steps",
+  "match": [
+   "Write a plan",
+   "two-bay, two-story"
+  ],
+  "replies": [
+   {
+    "json": {
+     "steps": [
+      {
+       "name": "check the start design",
+       "tool": "check_design",
+       "group": null,
+       "finished_when": "(stand-in) The check has run and the start mass is known."
+      },
+      {
+       "name": "size the floor beams",
+       "tool": "lightest_passing",
+       "group": "floor_beams",
+       "finished_when": "(stand-in) The floor beams have the lightest section that passes."
+      },
+      {
+       "name": "size the exterior columns",
+       "tool": "lightest_passing",
+       "group": "exterior_columns",
+       "finished_when": "(stand-in) The exterior columns have the lightest section that passes."
+      },
+      {
+       "name": "size the interior columns",
+       "tool": "lightest_passing",
+       "group": "interior_columns",
+       "finished_when": "(stand-in) The interior columns have the lightest section that passes."
+      },
+      {
+       "name": "size the roof beams",
+       "tool": "lightest_passing",
+       "group": "roof_beams",
+       "finished_when": "(stand-in) The roof beams have the lightest section that passes."
+      },
+      {
+       "name": "check the final design",
+       "tool": "check_design",
+       "group": null,
+       "finished_when": "(stand-in) Every member and both story drifts pass."
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "D10.3 revised plan",
+  "note": "the open steps of the plan, written again after a step failed",
+  "match": [
+   "Revise the plan from step",
+   "two-bay, two-story"
+  ],
+  "replies": [
+   {
+    "json": {
+     "steps": [
+      {
+       "name": "size the interior columns",
+       "tool": "lightest_passing",
+       "group": "interior_columns",
+       "finished_when": "(stand-in) The interior columns have the lightest section that passes."
+      },
+      {
+       "name": "size the roof beams",
+       "tool": "lightest_passing",
+       "group": "roof_beams",
+       "finished_when": "(stand-in) The roof beams have the lightest section that passes."
+      },
+      {
+       "name": "check the final design",
+       "tool": "check_design",
+       "group": null,
+       "finished_when": "(stand-in) Every member and both story drifts pass."
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "D10.3 step: check the start design",
+  "note": "the tool call for one step of the plan",
+  "match": [
+   "Do this step now: check the start design"
+  ],
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "check_design",
+      "args": {}
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D10.3 step: size the floor beams",
+  "note": "the tool call for one step of the plan",
+  "match": [
+   "Do this step now: size the floor beams"
+  ],
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "lightest_passing",
+      "args": {
+       "group": "floor_beams"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D10.3 step: size the exterior columns",
+  "note": "the tool call for one step of the plan",
+  "match": [
+   "Do this step now: size the exterior columns"
+  ],
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "lightest_passing",
+      "args": {
+       "group": "exterior_columns"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D10.3 step: size the interior columns",
+  "note": "the tool call for one step of the plan",
+  "match": [
+   "Do this step now: size the interior columns"
+  ],
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "lightest_passing",
+      "args": {
+       "group": "interior_columns"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D10.3 step: size the roof beams",
+  "note": "the tool call for one step of the plan",
+  "match": [
+   "Do this step now: size the roof beams"
+  ],
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "lightest_passing",
+      "args": {
+       "group": "roof_beams"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D10.3 step: check the final design",
+  "note": "the tool call for one step of the plan",
+  "match": [
+   "Do this step now: check the final design"
+  ],
+  "replies": [
+   {
+    "calls": [
+     {
+      "name": "check_design",
+      "args": {}
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slot": "D10.4 picture check G2",
+  "note": "the structured comparison of the rendered model of case G2 with its sketch",
+  "match": [
+   "Case G2.",
+   "Compare the rendered model with the sketch"
+  ],
+  "replies": [
+   {
+    "json": {
+     "items": [
+      {
+       "item": "bays",
+       "note": "(stand-in) as in the sketch",
+       "verdict": "same"
+      },
+      {
+       "item": "stories",
+       "note": "(stand-in) as in the sketch",
+       "verdict": "same"
+      },
+      {
+       "item": "supports",
+       "note": "(stand-in) as in the sketch",
+       "verdict": "same"
+      },
+      {
+       "item": "member connections",
+       "note": "(stand-in) as in the sketch",
+       "verdict": "same"
+      },
+      {
+       "item": "load position",
+       "note": "(stand-in) horizontal load at N2 in the sketch, at N3 in the model",
+       "verdict": "different"
+      },
+      {
+       "item": "load direction",
+       "note": "(stand-in) as in the sketch",
+       "verdict": "same"
+      },
+      {
+       "item": "unconnected parts",
+       "note": "(stand-in) as in the sketch",
+       "verdict": "same"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "Lab 10 picture check G1",
+  "note": "the structured comparison of the rendered model of case G1 with its sketch",
+  "match": [
+   "Case G1.",
+   "Compare the rendered model with the sketch"
+  ],
+  "replies": [
+   {
+    "json": {
+     "items": [
+      {
+       "item": "bays",
+       "note": "(stand-in) as in the sketch",
+       "verdict": "same"
+      },
+      {
+       "item": "stories",
+       "note": "(stand-in) as in the sketch",
+       "verdict": "same"
+      },
+      {
+       "item": "supports",
+       "note": "(stand-in) as in the sketch",
+       "verdict": "same"
+      },
+      {
+       "item": "member connections",
+       "note": "(stand-in) the middle column ends at N01 in the model, at N11 in the sketch",
+       "verdict": "different"
+      },
+      {
+       "item": "load position",
+       "note": "(stand-in) as in the sketch",
+       "verdict": "same"
+      },
+      {
+       "item": "load direction",
+       "note": "(stand-in) as in the sketch",
+       "verdict": "same"
+      },
+      {
+       "item": "unconnected parts",
+       "note": "(stand-in) as in the sketch",
+       "verdict": "same"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slot": "Lab 10 picture check G3",
+  "note": "the structured comparison of the rendered model of case G3 with its sketch",
+  "match": [
+   "Case G3.",
+   "Compare the rendered model with the sketch"
+  ],
+  "replies": [
+   {
+    "json": {
+     "items": [
+      {
+       "item": "bays",
+       "note": "(stand-in) two bays in the sketch, one in the model",
+       "verdict": "different"
+      },
+      {
+       "item": "stories",
+       "note": "(stand-in) as in the sketch",
+       "verdict": "same"
+      },
+      {
+       "item": "supports",
+       "note": "(stand-in) three fixed bases in the sketch, two in the model",
+       "verdict": "different"
+      },
+      {
+       "item": "member connections",
+       "note": "(stand-in) as in the sketch",
+       "verdict": "same"
+      },
+      {
+       "item": "load position",
+       "note": "(stand-in) as in the sketch",
+       "verdict": "same"
+      },
+      {
+       "item": "load direction",
+       "note": "(stand-in) as in the sketch",
+       "verdict": "same"
+      },
+      {
+       "item": "unconnected parts",
+       "note": "(stand-in) as in the sketch",
+       "verdict": "same"
+      }
+     ]
+    }
+   }
+  ]
+ }
+]

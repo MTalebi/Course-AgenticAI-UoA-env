@@ -1,0 +1,109 @@
+{
+ "name": "d10_eyes_vs_text",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-18",
+ "status": "measured",
+ "rows": [
+  {
+   "id": "G1",
+   "wrong": true,
+   "picture": true,
+   "text": false
+  },
+  {
+   "id": "G2",
+   "wrong": true,
+   "picture": true,
+   "text": true
+  },
+  {
+   "id": "G3",
+   "wrong": true,
+   "picture": true,
+   "text": true
+  },
+  {
+   "id": "T10-01",
+   "wrong": true,
+   "picture": true,
+   "text": true
+  },
+  {
+   "id": "T10-03",
+   "wrong": true,
+   "picture": true,
+   "text": false
+  },
+  {
+   "id": "T10-09",
+   "wrong": true,
+   "picture": true,
+   "text": true
+  },
+  {
+   "id": "T10-10",
+   "wrong": true,
+   "picture": true,
+   "text": false
+  },
+  {
+   "id": "T10-12",
+   "wrong": true,
+   "picture": false,
+   "text": false
+  },
+  {
+   "id": "T5-01",
+   "wrong": false,
+   "picture": false,
+   "text": false
+  },
+  {
+   "id": "T5-02",
+   "wrong": false,
+   "picture": false,
+   "text": false
+  },
+  {
+   "id": "T5-03",
+   "wrong": false,
+   "picture": false,
+   "text": false
+  },
+  {
+   "id": "T5-04",
+   "wrong": false,
+   "picture": false,
+   "text": false
+  },
+  {
+   "id": "T5-05",
+   "wrong": false,
+   "picture": false,
+   "text": false
+  },
+  {
+   "id": "T5-06",
+   "wrong": false,
+   "picture": false,
+   "text": false
+  },
+  {
+   "id": "T5-07",
+   "wrong": false,
+   "picture": true,
+   "text": false
+  },
+  {
+   "id": "T5-08",
+   "wrong": false,
+   "picture": false,
+   "text": false
+  }
+ ],
+ "n_wrong": 8,
+ "found_by_picture": 7,
+ "found_by_text": 4,
+ "found_by_both": 4,
+ "false_alarms_picture": 1
+}

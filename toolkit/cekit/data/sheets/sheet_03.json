@@ -1,0 +1,240 @@
+{
+ "id": "sheet_03",
+ "file": "sheet_03.png",
+ "part": "development",
+ "title": "BEAM B5",
+ "image_width_px": 1400,
+ "image_height_px": 1000,
+ "b_mm": 350,
+ "h_mm": 600,
+ "cover_mm": 40,
+ "stirrup": "10M",
+ "stirrup_spacing_mm": 200,
+ "stirrup_callout": "10M @ 200",
+ "bottom_bars": {
+  "count": 4,
+  "size": "20M",
+  "callout": "4-20M BOT"
+ },
+ "top_bars": {
+  "count": 2,
+  "size": "15M",
+  "callout": "2-15M TOP"
+ },
+ "bar_count": 6,
+ "bars": [
+  {
+   "position": "bottom",
+   "size": "20M",
+   "cx_px": 678.25,
+   "cy_px": 669.72,
+   "diameter_px": 15.6
+  },
+  {
+   "position": "bottom",
+   "size": "20M",
+   "cx_px": 739.01,
+   "cy_px": 668.87,
+   "diameter_px": 15.6
+  },
+  {
+   "position": "bottom",
+   "size": "20M",
+   "cx_px": 799.78,
+   "cy_px": 668.02,
+   "diameter_px": 15.6
+  },
+  {
+   "position": "bottom",
+   "size": "20M",
+   "cx_px": 860.55,
+   "cy_px": 667.17,
+   "diameter_px": 15.6
+  },
+  {
+   "position": "top",
+   "size": "15M",
+   "cx_px": 671.49,
+   "cy_px": 286.05,
+   "diameter_px": 12.8
+  },
+  {
+   "position": "top",
+   "size": "15M",
+   "cx_px": 856.59,
+   "cy_px": 283.47,
+   "diameter_px": 12.8
+  }
+ ],
+ "clear_spacing_mm": 56.47,
+ "px_per_mm": 0.8,
+ "rotation_deg": -0.8,
+ "section_box_px": [
+  621,
+  233,
+  913,
+  722
+ ],
+ "section_box_2d": [
+  233,
+  443,
+  722,
+  653
+ ],
+ "marks": {
+  "section_outline": {
+   "box_px": [
+    621,
+    233,
+    913,
+    722
+   ],
+   "box_2d": [
+    233,
+    443,
+    722,
+    653
+   ]
+  },
+  "bar_callout": {
+   "box_px": [
+    459,
+    629,
+    552,
+    648
+   ],
+   "box_2d": [
+    629,
+    327,
+    648,
+    395
+   ]
+  },
+  "width_label": {
+   "box_px": [
+    747,
+    153,
+    779,
+    171
+   ],
+   "box_2d": [
+    153,
+    533,
+    171,
+    557
+   ]
+  },
+  "depth_label": {
+   "box_px": [
+    976,
+    459,
+    994,
+    491
+   ],
+   "box_2d": [
+    459,
+    697,
+    491,
+    710
+   ]
+  }
+ },
+ "fc_MPa": 30,
+ "fy_MPa": 400,
+ "As_mm2": 1200,
+ "d_mm": 538.95,
+ "Mr_kNm": 204.74,
+ "other_circles": [
+  {
+   "kind": "dimension dot",
+   "cx_px": 622.61,
+   "cy_px": 183.29,
+   "diameter_px": 8.4,
+   "filled": true
+  },
+  {
+   "kind": "dimension dot",
+   "cx_px": 902.58,
+   "cy_px": 179.38,
+   "diameter_px": 8.4,
+   "filled": true
+  },
+  {
+   "kind": "dimension dot",
+   "cx_px": 961.36,
+   "cy_px": 234.56,
+   "diameter_px": 8.4,
+   "filled": true
+  },
+  {
+   "kind": "dimension dot",
+   "cx_px": 968.06,
+   "cy_px": 714.52,
+   "diameter_px": 8.4,
+   "filled": true
+  },
+  {
+   "kind": "grid bubble",
+   "cx_px": 1129.39,
+   "cy_px": 125.86,
+   "diameter_px": 50.3,
+   "filled": false
+  },
+  {
+   "kind": "grid bubble",
+   "cx_px": 1249.37,
+   "cy_px": 124.18,
+   "diameter_px": 50.3,
+   "filled": false
+  },
+  {
+   "kind": "section-cut symbol",
+   "cx_px": 1133.48,
+   "cy_px": 333.88,
+   "diameter_px": 44.07,
+   "filled": false
+  },
+  {
+   "kind": "bar of the small detail",
+   "cx_px": 1148.18,
+   "cy_px": 523.23,
+   "diameter_px": 11.0,
+   "filled": true
+  },
+  {
+   "kind": "bar of the small detail",
+   "cx_px": 1149.03,
+   "cy_px": 584.22,
+   "diameter_px": 11.0,
+   "filled": true
+  },
+  {
+   "kind": "bar of the small detail",
+   "cx_px": 1209.17,
+   "cy_px": 522.38,
+   "diameter_px": 11.0,
+   "filled": true
+  },
+  {
+   "kind": "bar of the small detail",
+   "cx_px": 1210.02,
+   "cy_px": 583.37,
+   "diameter_px": 11.0,
+   "filled": true
+  },
+  {
+   "kind": "detail marker",
+   "cx_px": 121.21,
+   "cy_px": 409.49,
+   "diameter_px": 36.76,
+   "filled": false
+  }
+ ],
+ "style": {
+  "font": "DejaVu Sans Mono",
+  "line_weight_factor": 1.15,
+  "layout": "center",
+  "seed": 7893
+ },
+ "conventions": "Pixel boxes are [left, top, right, bottom]; box_2d is [ymin, xmin, ymax, xmax] on 0 to 1000. Pixel centers are at whole numbers, origin top left. section_box_px is the upright box around the outer edge of the outline, plus 2 px on each side."
+}

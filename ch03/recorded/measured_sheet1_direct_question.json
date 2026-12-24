@@ -1,0 +1,63 @@
+{
+ "name": "sheet1_direct_question",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-18",
+ "status": "measured",
+ "n": 10,
+ "sheet": "sheet_01",
+ "question": "How many bottom bars does the beam section on this sheet have, and what is their clear spacing in mm?",
+ "answers": [
+  {
+   "text": "{\n  \"count\": 3,\n  \"clear_spacing_mm\": 67.5\n}",
+   "count": 3,
+   "spacing_mm": 67.5
+  },
+  {
+   "text": "{\n  \"count\": 3,\n  \"clear_spacing_mm\": 77.5\n}",
+   "count": 3,
+   "spacing_mm": 77.5
+  },
+  {
+   "text": "{\n  \"count\": 3,\n  \"clear_spacing_mm\": 67.5\n}",
+   "count": 3,
+   "spacing_mm": 67.5
+  },
+  {
+   "text": "{\n  \"count\": 3,\n  \"clear_spacing_mm\": 67.5\n}",
+   "count": 3,
+   "spacing_mm": 67.5
+  },
+  {
+   "text": "{\n  \"count\": 3,\n  \"clear_spacing_mm\": 67.5\n}",
+   "count": 3,
+   "spacing_mm": 67.5
+  },
+  {
+   "text": "{\n  \"count\": 3,\n  \"clear_spacing_mm\": 67.5\n}",
+   "count": 3,
+   "spacing_mm": 67.5
+  },
+  {
+   "text": "{\n  \"count\": 3,\n  \"clear_spacing_mm\": 67.5\n}",
+   "count": 3,
+   "spacing_mm": 67.5
+  },
+  {
+   "text": "{\n  \"count\": 3,\n  \"clear_spacing_mm\": 67.5\n}",
+   "count": 3,
+   "spacing_mm": 67.5
+  },
+  {
+   "text": "{\n  \"count\": 3,\n  \"clear_spacing_mm\": 67.5\n}",
+   "count": 3,
+   "spacing_mm": 67.5
+  },
+  {
+   "text": "{\n  \"count\": 3,\n  \"clear_spacing_mm\": 67.5\n}",
+   "count": 3,
+   "spacing_mm": 67.5
+  }
+ ],
+ "true_count": 3,
+ "true_spacing_mm": 60.9
+}

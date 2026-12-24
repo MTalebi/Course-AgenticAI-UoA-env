@@ -1,0 +1,8 @@
+{
+ "name": "image_tokens",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-18",
+ "status": "measured",
+ "image": "sketch_01_beam.png, 1000 x 700 pixels",
+ "tokens": 1121
+}

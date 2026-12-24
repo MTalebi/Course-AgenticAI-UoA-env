@@ -1,0 +1,291 @@
+{
+  "id": "T7",
+  "description": "15 questions whose answers exist only in the Mini Design Guide (5 development, 10 test), and 3 questions whose answer is not in the guide (all in the test part, so the test part has 13). truth.clauses lists the clause that answers the question first and then the clauses it sends the reader to (ids as in cekit.guide.load_clauses; Table 8.2 is clause '8.2'). truth.answer is a short reference answer. truth.values_in_the_clauses are pieces of text that occur word for word in those clauses; the generator and a test check that. For the three questions of kind not_in_guide, truth.found is false and the right answer is that the guide does not say. The filler collections are corpus/corpus_10.jsonl and corpus/corpus_100.jsonl; cekit.guide.build_corpus(1000) builds the largest one on demand. The guide's values are teaching values: not for design.",
+  "generated_by": "Course_Materials/tools/make_testsets.py",
+  "kinds": [
+    "one_clause",
+    "two_clauses",
+    "table",
+    "different_words",
+    "not_in_guide"
+  ],
+  "development": [
+    {
+      "id": "Q01",
+      "kind": "one_clause",
+      "question": "What live-load deflection limit does our design guide give for a storage mezzanine?",
+      "truth": {
+        "found": true,
+        "clauses": [
+          "4.3"
+        ],
+        "answer": "span/450 under live load (clause 4.3).",
+        "values_in_the_clauses": [
+          "span/450"
+        ]
+      }
+    },
+    {
+      "id": "Q02",
+      "kind": "table",
+      "question": "What live load does the guide give for a mechanical room?",
+      "truth": {
+        "found": true,
+        "clauses": [
+          "3.1"
+        ],
+        "answer": "3.6 kPa (Table 3.1).",
+        "values_in_the_clauses": [
+          "3.6"
+        ]
+      }
+    },
+    {
+      "id": "Q03",
+      "kind": "two_clauses",
+      "question": "A floor girder of the office block spans 11 m and is cambered. Which live-load deflection limit still applies to it?",
+      "truth": {
+        "found": true,
+        "clauses": [
+          "5.3",
+          "4.2"
+        ],
+        "answer": "span/400. Clause 5.3 says a cambered member is still subject to the limit of clause 4.2, and clause 4.2 gives span/400 under live load.",
+        "values_in_the_clauses": [
+          "limit of clause 4.2",
+          "span/400"
+        ]
+      }
+    },
+    {
+      "id": "Q04",
+      "kind": "one_clause",
+      "question": "Within how many working days must the engineer report a conflict between the guide and the drawings?",
+      "truth": {
+        "found": true,
+        "clauses": [
+          "1.3"
+        ],
+        "answer": "Within 5 working days, in writing (clause 1.3).",
+        "values_in_the_clauses": [
+          "5 working days"
+        ]
+      }
+    },
+    {
+      "id": "Q05",
+      "kind": "one_clause",
+      "question": "What is the exponent n in the guide's rule for the resistance of a column?",
+      "truth": {
+        "found": true,
+        "clauses": [
+          "5.2"
+        ],
+        "answer": "n = 1.34 (clause 5.2).",
+        "values_in_the_clauses": [
+          "1.34"
+        ]
+      }
+    }
+  ],
+  "test": [
+    {
+      "id": "Q06",
+      "kind": "one_clause",
+      "question": "Which importance category is Building 2 in, and what factor does that put on snow and wind loads?",
+      "truth": {
+        "found": true,
+        "clauses": [
+          "2.2"
+        ],
+        "answer": "Importance Category L2 (Logistics); snow and wind loads are multiplied by 1.10 (clause 2.2).",
+        "values_in_the_clauses": [
+          "Category L2",
+          "1.10"
+        ]
+      }
+    },
+    {
+      "id": "Q07",
+      "kind": "different_words",
+      "question": "How stiff does a roof purlin have to be when a sprinkler main hangs from it?",
+      "truth": {
+        "found": true,
+        "clauses": [
+          "4.4"
+        ],
+        "answer": "Its deflection under snow load is not more than span/320 (clause 4.4).",
+        "values_in_the_clauses": [
+          "span/320"
+        ]
+      }
+    },
+    {
+      "id": "Q08",
+      "kind": "two_clauses",
+      "question": "A girder carries the storage mezzanine on one side and an office floor on the other. Which live-load deflection limit governs it?",
+      "truth": {
+        "found": true,
+        "clauses": [
+          "4.5",
+          "4.2",
+          "4.3"
+        ],
+        "answer": "span/450. Clause 4.5 asks for the stricter of the limits of clauses 4.2 (span/400) and 4.3 (span/450).",
+        "values_in_the_clauses": [
+          "stricter of the limits of clause 4.2 and clause 4.3",
+          "span/400",
+          "span/450"
+        ]
+      }
+    },
+    {
+      "id": "Q09",
+      "kind": "table",
+      "question": "What concrete strength is specified for the dock aprons?",
+      "truth": {
+        "found": true,
+        "clauses": [
+          "8.2"
+        ],
+        "answer": "35 MPa (Table 8.2).",
+        "values_in_the_clauses": [
+          "| Dock aprons and ramps | 35 |"
+        ]
+      }
+    },
+    {
+      "id": "Q10",
+      "kind": "two_clauses",
+      "question": "How much is added to the dead load of an office floor for partitions?",
+      "truth": {
+        "found": true,
+        "clauses": [
+          "3.3",
+          "8.3"
+        ],
+        "answer": "1.1 kPa. Clause 3.3 sends the reader to Table 8.3, which gives 1.1 kPa for partitions on office floors.",
+        "values_in_the_clauses": [
+          "Table 8.3",
+          "| Office floors | Partitions | 1.1 |"
+        ]
+      }
+    },
+    {
+      "id": "Q11",
+      "kind": "one_clause",
+      "question": "What horizontal load must a column next to a forklift aisle resist, and at what height does it act?",
+      "truth": {
+        "found": true,
+        "clauses": [
+          "5.8"
+        ],
+        "answer": "45 kN applied 0.9 m above the floor (clause 5.8).",
+        "values_in_the_clauses": [
+          "45 kN",
+          "0.9 m"
+        ]
+      }
+    },
+    {
+      "id": "Q12",
+      "kind": "different_words",
+      "question": "We stack cartons on ordinary shelving. Up to what height does that still count as light storage?",
+      "truth": {
+        "found": true,
+        "clauses": [
+          "3.2"
+        ],
+        "answer": "Up to a stored height of 2.4 m; higher than that it is heavy storage (clause 3.2).",
+        "values_in_the_clauses": [
+          "not more than 2.4 m",
+          "higher than 2.4 m"
+        ]
+      }
+    },
+    {
+      "id": "Q13",
+      "kind": "one_clause",
+      "question": "Which two load combinations does the guide give for gravity loads?",
+      "truth": {
+        "found": true,
+        "clauses": [
+          "3.5"
+        ],
+        "answer": "1.4D, and 1.25D + 1.5L (clause 3.5).",
+        "values_in_the_clauses": [
+          "1.4D",
+          "1.25D + 1.5L"
+        ]
+      }
+    },
+    {
+      "id": "Q14",
+      "kind": "one_clause",
+      "question": "What clear concrete cover does the guide ask for on a beam at the docks?",
+      "truth": {
+        "found": true,
+        "clauses": [
+          "6.2"
+        ],
+        "answer": "55 mm (clause 6.2).",
+        "values_in_the_clauses": [
+          "55 mm"
+        ]
+      }
+    },
+    {
+      "id": "Q15",
+      "kind": "two_clauses",
+      "question": "The storage mezzanine is light storage. Which live load and which largest stored height go on the sign at its stairs?",
+      "truth": {
+        "found": true,
+        "clauses": [
+          "3.8",
+          "3.1",
+          "3.2"
+        ],
+        "answer": "4.8 kPa and 2.4 m. Clause 3.8 asks for the live load of Table 3.1 and the largest stored height that clause 3.2 allows for the use.",
+        "values_in_the_clauses": [
+          "Table 3.1",
+          "clause 3.2",
+          "| Light storage | `light_storage` | 4.8 |",
+          "not more than 2.4 m"
+        ]
+      }
+    },
+    {
+      "id": "Q16",
+      "kind": "not_in_guide",
+      "question": "What fire-resistance rating does the guide require for the columns of the mezzanine?",
+      "truth": {
+        "found": false,
+        "clauses": [],
+        "answer": "Not in the guide.",
+        "values_in_the_clauses": []
+      }
+    },
+    {
+      "id": "Q17",
+      "kind": "not_in_guide",
+      "question": "What allowable bearing pressure does the guide give for the footings?",
+      "truth": {
+        "found": false,
+        "clauses": [],
+        "answer": "Not in the guide.",
+        "values_in_the_clauses": []
+      }
+    },
+    {
+      "id": "Q18",
+      "kind": "not_in_guide",
+      "question": "What deflection limit does the guide give for crane runway beams?",
+      "truth": {
+        "found": false,
+        "clauses": [],
+        "answer": "Not in the guide.",
+        "values_in_the_clauses": []
+      }
+    }
+  ]
+}

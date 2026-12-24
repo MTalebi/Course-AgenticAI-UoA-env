@@ -1,0 +1,19 @@
+{
+ "name": "d45_first_versions",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "n": 10,
+ "passed_all_tests": [
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false
+ ]
+}

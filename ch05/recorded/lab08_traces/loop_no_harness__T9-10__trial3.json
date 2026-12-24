@@ -1,0 +1,222 @@
+{
+ "task": "T9-10",
+ "kind": "D",
+ "condition": "loop, no harness",
+ "trial": 3,
+ "passed": true,
+ "why": "service_sway_mm is within 2% of the checked value and the model was left as the task says.",
+ "stopped": "submitted",
+ "submission": {
+  "summary": "The service story sway with W200x36 columns is 10.86 mm and the model has been restored to its original W250x73 columns.",
+  "values": [
+   {
+    "unit": "mm",
+    "value": 10.86,
+    "name": "service_sway_mm"
+   }
+  ],
+  "no_design_passes": false
+ },
+ "answer": null,
+ "steps": 6,
+ "tokens_in": 8136,
+ "tokens_out": 777,
+ "cost_usd": 0.0043833,
+ "seconds": 4.568366400024388,
+ "guards": [],
+ "trace": [
+  {
+   "step": 1,
+   "context_tokens": 870,
+   "tool": "get_summary",
+   "args": {},
+   "status": "ok",
+   "result": {
+    "columns": "W250x73",
+    "beam": "W410x60",
+    "bases": "fixed",
+    "factored_lateral_kN": 40.0,
+    "service_lateral_kN": 25.0,
+    "beam_load_kN_m": 24.0,
+    "analysis_is_current": false
+   },
+   "guard": ""
+  },
+  {
+   "step": 2,
+   "context_tokens": 1110,
+   "tool": "set_section",
+   "args": {
+    "group": "columns",
+    "section": "W200x36"
+   },
+   "status": "ok",
+   "result": {
+    "group": "columns",
+    "section": "W200x36",
+    "analysis_is_current": false
+   },
+   "guard": ""
+  },
+  {
+   "step": 3,
+   "context_tokens": 1394,
+   "tool": "run_analysis",
+   "args": {},
+   "status": "ok",
+   "result": {
+    "sway_factored_mm": 17.37,
+    "service_sway_mm": 10.86,
+    "drift_limit_mm": 8.0,
+    "service_lateral_kN": 25.0
+   },
+   "guard": ""
+  },
+  {
+   "step": 4,
+   "context_tokens": 1471,
+   "tool": "set_section",
+   "args": {
+    "group": "columns",
+    "section": "W250x73"
+   },
+   "status": "ok",
+   "result": {
+    "group": "columns",
+    "section": "W250x73",
+    "analysis_is_current": false
+   },
+   "guard": ""
+  },
+  {
+   "step": 5,
+   "context_tokens": 1594,
+   "tool": "get_summary",
+   "args": {},
+   "status": "ok",
+   "result": {
+    "columns": "W250x73",
+    "beam": "W410x60",
+    "bases": "fixed",
+    "factored_lateral_kN": 40.0,
+    "service_lateral_kN": 25.0,
+    "beam_load_kN_m": 24.0,
+    "analysis_is_current": false
+   },
+   "guard": ""
+  },
+  {
+   "step": 6,
+   "context_tokens": 1697,
+   "tool": "submit",
+   "args": {
+    "values": [
+     {
+      "unit": "mm",
+      "value": 10.86,
+      "name": "service_sway_mm"
+     }
+    ],
+    "summary": "The service story sway with W200x36 columns is 10.86 mm and the model has been restored to its original W250x73 columns."
+   },
+   "status": "ok",
+   "result": {
+    "summary": "The service story sway with W200x36 columns is 10.86 mm and the model has been restored to its original W250x73 columns.",
+    "values": [
+     {
+      "unit": "mm",
+      "value": 10.86,
+      "name": "service_sway_mm"
+     }
+    ],
+    "no_design_passes": false
+   },
+   "guard": ""
+  }
+ ],
+ "source": "live replies",
+ "standin": false,
+ "final_model": {
+  "nodes": [
+   {
+    "id": "N1",
+    "x_m": 0.0,
+    "y_m": 0.0
+   },
+   {
+    "id": "N2",
+    "x_m": 0.0,
+    "y_m": 4.0
+   },
+   {
+    "id": "N3",
+    "x_m": 6.0,
+    "y_m": 4.0
+   },
+   {
+    "id": "N4",
+    "x_m": 6.0,
+    "y_m": 0.0
+   }
+  ],
+  "members": [
+   {
+    "id": "C1",
+    "start": "N1",
+    "end": "N2",
+    "section": "W250x73",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   },
+   {
+    "id": "B1",
+    "start": "N2",
+    "end": "N3",
+    "section": "W410x60",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   },
+   {
+    "id": "C2",
+    "start": "N4",
+    "end": "N3",
+    "section": "W250x73",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   }
+  ],
+  "supports": [
+   {
+    "node": "N1",
+    "ux": true,
+    "uy": true,
+    "rz": true
+   },
+   {
+    "node": "N4",
+    "ux": true,
+    "uy": true,
+    "rz": true
+   }
+  ],
+  "node_loads": [
+   {
+    "node": "N2",
+    "fx_kN": 40.0,
+    "fy_kN": 0.0,
+    "mz_kNm": 0.0
+   }
+  ],
+  "member_loads": [
+   {
+    "member": "B1",
+    "w_kN_m": 24.0
+   }
+  ],
+  "E_MPa": 200000.0
+ },
+ "context_tokens": 1697
+}

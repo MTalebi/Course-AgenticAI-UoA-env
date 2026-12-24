@@ -1,0 +1,122 @@
+{
+ "name": "sheets_model_alone",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-18",
+ "status": "measured",
+ "n": 8,
+ "count_right": 8,
+ "rows": [
+  {
+   "n": 1,
+   "sheet": "sheet_05",
+   "question": "How many bottom bars does the beam section on this sheet have, and what is their clear spacing in mm?",
+   "answers": [
+    {
+     "text": "{\n  \"count\": 2,\n  \"clear_spacing_mm\": 180\n}",
+     "count": 2,
+     "spacing_mm": 180.0
+    }
+   ],
+   "true_count": 2,
+   "true_spacing_mm": 147.0
+  },
+  {
+   "n": 1,
+   "sheet": "sheet_06",
+   "question": "How many bottom bars does the beam section on this sheet have, and what is their clear spacing in mm?",
+   "answers": [
+    {
+     "text": "{\n  \"count\": 6,\n  \"clear_spacing_mm\": 43.6\n}",
+     "count": 6,
+     "spacing_mm": 43.6
+    }
+   ],
+   "true_count": 6,
+   "true_spacing_mm": 46.08
+  },
+  {
+   "n": 1,
+   "sheet": "sheet_07",
+   "question": "How many bottom bars does the beam section on this sheet have, and what is their clear spacing in mm?",
+   "answers": [
+    {
+     "text": "{\n  \"count\": 4,\n  \"clear_spacing_mm\": 70.0\n}",
+     "count": 4,
+     "spacing_mm": 70.0
+    }
+   ],
+   "true_count": 4,
+   "true_spacing_mm": 65.53
+  },
+  {
+   "n": 1,
+   "sheet": "sheet_08",
+   "question": "How many bottom bars does the beam section on this sheet have, and what is their clear spacing in mm?",
+   "answers": [
+    {
+     "text": "{\n  \"count\": 6,\n  \"clear_spacing_mm\": 60.0\n}",
+     "count": 6,
+     "spacing_mm": 60.0
+    }
+   ],
+   "true_count": 6,
+   "true_spacing_mm": 49.24
+  },
+  {
+   "n": 1,
+   "sheet": "sheet_09",
+   "question": "How many bottom bars does the beam section on this sheet have, and what is their clear spacing in mm?",
+   "answers": [
+    {
+     "text": "{\n  \"count\": 3,\n  \"clear_spacing_mm\": 67.5\n}",
+     "count": 3,
+     "spacing_mm": 67.5
+    }
+   ],
+   "true_count": 3,
+   "true_spacing_mm": 78.85
+  },
+  {
+   "n": 1,
+   "sheet": "sheet_10",
+   "question": "How many bottom bars does the beam section on this sheet have, and what is their clear spacing in mm?",
+   "answers": [
+    {
+     "text": "{\n  \"count\": 3,\n  \"clear_spacing_mm\": 92.5\n}",
+     "count": 3,
+     "spacing_mm": 92.5
+    }
+   ],
+   "true_count": 3,
+   "true_spacing_mm": 79.45
+  },
+  {
+   "n": 1,
+   "sheet": "sheet_11",
+   "question": "How many bottom bars does the beam section on this sheet have, and what is their clear spacing in mm?",
+   "answers": [
+    {
+     "text": "{\n  \"count\": 5,\n  \"clear_spacing_mm\": 58.75\n}",
+     "count": 5,
+     "spacing_mm": 58.75
+    }
+   ],
+   "true_count": 5,
+   "true_spacing_mm": 50.35
+  },
+  {
+   "n": 1,
+   "sheet": "sheet_12",
+   "question": "How many bottom bars does the beam section on this sheet have, and what is their clear spacing in mm?",
+   "answers": [
+    {
+     "text": "{\n  \"count\": 4,\n  \"clear_spacing_mm\": 66.67\n}",
+     "count": 4,
+     "spacing_mm": 66.67
+    }
+   ],
+   "true_count": 4,
+   "true_spacing_mm": 56.13
+  }
+ ]
+}

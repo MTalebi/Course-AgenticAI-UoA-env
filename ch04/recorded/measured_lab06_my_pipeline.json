@@ -1,0 +1,209 @@
+{
+ "name": "lab06_my_pipeline",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "summary": "my pipeline (model reads and words): 20 of 20 end to end (95 percent interval 84% to 100%); 18509 tokens, $0.0236, 0.08 s",
+ "rows": [
+  {
+   "case": "B11",
+   "inputs": true,
+   "design": true,
+   "note": null,
+   "end_to_end": true,
+   "tokens": 416,
+   "cost_usd": 0.0005362,
+   "seconds": 0.005
+  },
+  {
+   "case": "B12",
+   "inputs": true,
+   "design": true,
+   "note": true,
+   "end_to_end": true,
+   "tokens": 1005,
+   "cost_usd": 0.0012563,
+   "seconds": 0.007
+  },
+  {
+   "case": "B13",
+   "inputs": true,
+   "design": true,
+   "note": true,
+   "end_to_end": true,
+   "tokens": 1002,
+   "cost_usd": 0.001229,
+   "seconds": 0.006
+  },
+  {
+   "case": "B14",
+   "inputs": true,
+   "design": true,
+   "note": true,
+   "end_to_end": true,
+   "tokens": 1087,
+   "cost_usd": 0.0014415,
+   "seconds": 0.004
+  },
+  {
+   "case": "B15",
+   "inputs": true,
+   "design": true,
+   "note": true,
+   "end_to_end": true,
+   "tokens": 1042,
+   "cost_usd": 0.0013465999999999999,
+   "seconds": 0.004
+  },
+  {
+   "case": "B16",
+   "inputs": true,
+   "design": true,
+   "note": true,
+   "end_to_end": true,
+   "tokens": 974,
+   "cost_usd": 0.0011854,
+   "seconds": 0.004
+  },
+  {
+   "case": "B17",
+   "inputs": true,
+   "design": true,
+   "note": true,
+   "end_to_end": true,
+   "tokens": 1082,
+   "cost_usd": 0.0014334,
+   "seconds": 0.003
+  },
+  {
+   "case": "B18",
+   "inputs": true,
+   "design": true,
+   "note": true,
+   "end_to_end": true,
+   "tokens": 939,
+   "cost_usd": 0.0011155,
+   "seconds": 0.003
+  },
+  {
+   "case": "B19",
+   "inputs": true,
+   "design": true,
+   "note": true,
+   "end_to_end": true,
+   "tokens": 1002,
+   "cost_usd": 0.001251,
+   "seconds": 0.004
+  },
+  {
+   "case": "B20",
+   "inputs": true,
+   "design": true,
+   "note": null,
+   "end_to_end": true,
+   "tokens": 390,
+   "cost_usd": 0.0004932,
+   "seconds": 0.002
+  },
+  {
+   "case": "B21",
+   "inputs": true,
+   "design": true,
+   "note": true,
+   "end_to_end": true,
+   "tokens": 941,
+   "cost_usd": 0.0012305,
+   "seconds": 0.006
+  },
+  {
+   "case": "B22",
+   "inputs": true,
+   "design": true,
+   "note": true,
+   "end_to_end": true,
+   "tokens": 984,
+   "cost_usd": 0.0012544000000000001,
+   "seconds": 0.005
+  },
+  {
+   "case": "B23",
+   "inputs": true,
+   "design": true,
+   "note": true,
+   "end_to_end": true,
+   "tokens": 866,
+   "cost_usd": 0.0010408,
+   "seconds": 0.004
+  },
+  {
+   "case": "B24",
+   "inputs": true,
+   "design": true,
+   "note": true,
+   "end_to_end": true,
+   "tokens": 1085,
+   "cost_usd": 0.0015267,
+   "seconds": 0.003
+  },
+  {
+   "case": "B25",
+   "inputs": true,
+   "design": true,
+   "note": true,
+   "end_to_end": true,
+   "tokens": 837,
+   "cost_usd": 0.0010123,
+   "seconds": 0.003
+  },
+  {
+   "case": "B26",
+   "inputs": true,
+   "design": true,
+   "note": true,
+   "end_to_end": true,
+   "tokens": 1042,
+   "cost_usd": 0.0013817999999999999,
+   "seconds": 0.003
+  },
+  {
+   "case": "B27",
+   "inputs": true,
+   "design": true,
+   "note": true,
+   "end_to_end": true,
+   "tokens": 780,
+   "cost_usd": 0.000861,
+   "seconds": 0.004
+  },
+  {
+   "case": "B28",
+   "inputs": true,
+   "design": true,
+   "note": true,
+   "end_to_end": true,
+   "tokens": 1017,
+   "cost_usd": 0.0013149000000000001,
+   "seconds": 0.004
+  },
+  {
+   "case": "B29",
+   "inputs": true,
+   "design": true,
+   "note": true,
+   "end_to_end": true,
+   "tokens": 1051,
+   "cost_usd": 0.0014395,
+   "seconds": 0.004
+  },
+  {
+   "case": "B30",
+   "inputs": true,
+   "design": true,
+   "note": true,
+   "end_to_end": true,
+   "tokens": 967,
+   "cost_usd": 0.0012097,
+   "seconds": 0.003
+  }
+ ]
+}

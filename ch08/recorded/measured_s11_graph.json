@@ -1,0 +1,669 @@
+{
+ "name": "s11_graph",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "runs_per_question": 3,
+ "embedding_model": "gemini-embedding-2",
+ "rows": [
+  {
+   "id": "Q03",
+   "part": "development",
+   "kind": "two_clauses",
+   "arm": "5 pieces",
+   "found": true,
+   "clauses_used": [
+    "5.3",
+    "4.2"
+   ],
+   "text": "A cambered member is still subject to the limit of clause 4.2 [5.3]. The deflection under live load is not more than span/400 [4.2].",
+   "right": true,
+   "cost_usd": 0.000337,
+   "tokens_in": 440,
+   "tokens_out": 82,
+   "seconds": 0.0,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "4.2",
+    "5.3",
+    "4.3",
+    "4.5",
+    "4.1"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q03",
+   "part": "development",
+   "kind": "two_clauses",
+   "arm": "5 pieces",
+   "found": true,
+   "clauses_used": [
+    "4.2",
+    "5.3"
+   ],
+   "text": "A cambered floor girder is still subject to the live-load deflection limit of clause 4.2 [5.3]. Under live load, the deflection is not more than span/400 [4.2].",
+   "right": true,
+   "cost_usd": 0.000352,
+   "tokens_in": 440,
+   "tokens_out": 88,
+   "seconds": 0.84,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "4.2",
+    "5.3",
+    "4.3",
+    "4.5",
+    "4.1"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q03",
+   "part": "development",
+   "kind": "two_clauses",
+   "arm": "5 pieces",
+   "found": true,
+   "clauses_used": [
+    "5.3"
+   ],
+   "text": "A cambered floor girder is still subject to the limit of clause 4.2 [5.3].",
+   "right": false,
+   "cost_usd": 0.0002745,
+   "tokens_in": 440,
+   "tokens_out": 57,
+   "seconds": 0.61,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "4.2",
+    "5.3",
+    "4.3",
+    "4.5",
+    "4.1"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q03",
+   "part": "development",
+   "kind": "two_clauses",
+   "arm": "5 pieces and their references",
+   "found": true,
+   "clauses_used": [
+    "5.3"
+   ],
+   "text": "A cambered member is still subject to the limit of clause 4.2 [5.3].",
+   "right": false,
+   "cost_usd": 0.00037729999999999996,
+   "tokens_in": 791,
+   "tokens_out": 56,
+   "seconds": 0.76,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "4.2",
+    "5.3",
+    "4.3",
+    "4.5",
+    "4.1",
+    "3.1",
+    "2.3"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q03",
+   "part": "development",
+   "kind": "two_clauses",
+   "arm": "5 pieces and their references",
+   "found": true,
+   "clauses_used": [
+    "4.2",
+    "5.3"
+   ],
+   "text": "A cambered member is still subject to the limit of clause 4.2 [5.3]. For a floor member of the office block, the deflection under live load is not more than span/400 [4.2].",
+   "right": true,
+   "cost_usd": 0.00046479999999999997,
+   "tokens_in": 791,
+   "tokens_out": 91,
+   "seconds": 2.05,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "4.2",
+    "5.3",
+    "4.3",
+    "4.5",
+    "4.1",
+    "3.1",
+    "2.3"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q03",
+   "part": "development",
+   "kind": "two_clauses",
+   "arm": "5 pieces and their references",
+   "found": true,
+   "clauses_used": [
+    "5.3"
+   ],
+   "text": "A cambered floor member is still subject to the limit of clause 4.2 [5.3].",
+   "right": false,
+   "cost_usd": 0.00037979999999999996,
+   "tokens_in": 791,
+   "tokens_out": 57,
+   "seconds": 0.65,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "4.2",
+    "5.3",
+    "4.3",
+    "4.5",
+    "4.1",
+    "3.1",
+    "2.3"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q08",
+   "part": "test",
+   "kind": "two_clauses",
+   "arm": "5 pieces",
+   "found": true,
+   "clauses_used": [
+    "4.5"
+   ],
+   "text": "A girder that carries a storage mezzanine on one side and an office floor on the other meets the stricter of the limits of clause 4.2 and clause 4.3 [4.5].",
+   "right": false,
+   "cost_usd": 0.00033329999999999997,
+   "tokens_in": 486,
+   "tokens_out": 75,
+   "seconds": 0.0,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "4.3",
+    "4.5",
+    "1.5",
+    "4.2",
+    "3.4"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q08",
+   "part": "test",
+   "kind": "two_clauses",
+   "arm": "5 pieces",
+   "found": true,
+   "clauses_used": [
+    "4.5"
+   ],
+   "text": "A girder that carries a storage mezzanine on one side and an office floor on the other meets the stricter of the limits of clause 4.2 and clause 4.3 [4.5].",
+   "right": false,
+   "cost_usd": 0.00033329999999999997,
+   "tokens_in": 486,
+   "tokens_out": 75,
+   "seconds": 0.65,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "4.3",
+    "4.5",
+    "1.5",
+    "4.2",
+    "3.4"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q08",
+   "part": "test",
+   "kind": "two_clauses",
+   "arm": "5 pieces",
+   "found": true,
+   "clauses_used": [
+    "4.5"
+   ],
+   "text": "A girder that carries a storage mezzanine on one side and an office floor on the other meets the stricter of the limits of clause 4.2 and clause 4.3 [4.5].",
+   "right": false,
+   "cost_usd": 0.00033329999999999997,
+   "tokens_in": 486,
+   "tokens_out": 75,
+   "seconds": 1.37,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "4.3",
+    "4.5",
+    "1.5",
+    "4.2",
+    "3.4"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q08",
+   "part": "test",
+   "kind": "two_clauses",
+   "arm": "5 pieces and their references",
+   "found": true,
+   "clauses_used": [
+    "4.5"
+   ],
+   "text": "A girder that carries a storage mezzanine on one side and an office floor on the other meets the stricter of the limits of clause 4.2 and clause 4.3 [4.5].",
+   "right": false,
+   "cost_usd": 0.000411,
+   "tokens_in": 745,
+   "tokens_out": 75,
+   "seconds": 0.74,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "4.3",
+    "4.5",
+    "1.5",
+    "4.2",
+    "3.4",
+    "3.1"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q08",
+   "part": "test",
+   "kind": "two_clauses",
+   "arm": "5 pieces and their references",
+   "found": true,
+   "clauses_used": [
+    "4.5"
+   ],
+   "text": "A girder that carries a storage mezzanine on one side and an office floor on the other meets the stricter of the limits of clause 4.2 and clause 4.3 [4.5].",
+   "right": false,
+   "cost_usd": 0.000411,
+   "tokens_in": 745,
+   "tokens_out": 75,
+   "seconds": 0.74,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "4.3",
+    "4.5",
+    "1.5",
+    "4.2",
+    "3.4",
+    "3.1"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q08",
+   "part": "test",
+   "kind": "two_clauses",
+   "arm": "5 pieces and their references",
+   "found": true,
+   "clauses_used": [
+    "4.5"
+   ],
+   "text": "A girder that carries a storage mezzanine on one side and an office floor on the other meets the stricter of the limits of clause 4.2 and clause 4.3 [4.5].",
+   "right": false,
+   "cost_usd": 0.000411,
+   "tokens_in": 745,
+   "tokens_out": 75,
+   "seconds": 0.83,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "4.3",
+    "4.5",
+    "1.5",
+    "4.2",
+    "3.4",
+    "3.1"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q10",
+   "part": "test",
+   "kind": "two_clauses",
+   "arm": "5 pieces",
+   "found": true,
+   "clauses_used": [
+    "8.3"
+   ],
+   "text": "For office floors, the allowance added to the dead load for partitions is 1.1 kPa [8.3].",
+   "right": true,
+   "cost_usd": 0.0003479,
+   "tokens_in": 668,
+   "tokens_out": 59,
+   "seconds": 0.0,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "8.3",
+    "3.3",
+    "4.2",
+    "4.7",
+    "3.1"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q10",
+   "part": "test",
+   "kind": "two_clauses",
+   "arm": "5 pieces",
+   "found": true,
+   "clauses_used": [
+    "8.3"
+   ],
+   "text": "The allowance added to the dead load for partitions on office floors is 1.1 kPa [8.3].",
+   "right": true,
+   "cost_usd": 0.0003454,
+   "tokens_in": 668,
+   "tokens_out": 58,
+   "seconds": 0.72,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "8.3",
+    "3.3",
+    "4.2",
+    "4.7",
+    "3.1"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q10",
+   "part": "test",
+   "kind": "two_clauses",
+   "arm": "5 pieces",
+   "found": true,
+   "clauses_used": [
+    "8.3"
+   ],
+   "text": "An allowance of 1.1 kPa is added to the dead load of an office floor for partitions [8.3].",
+   "right": true,
+   "cost_usd": 0.00035039999999999995,
+   "tokens_in": 668,
+   "tokens_out": 60,
+   "seconds": 0.66,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "8.3",
+    "3.3",
+    "4.2",
+    "4.7",
+    "3.1"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q10",
+   "part": "test",
+   "kind": "two_clauses",
+   "arm": "5 pieces and their references",
+   "found": true,
+   "clauses_used": [
+    "8.3"
+   ],
+   "text": "The allowance added to the dead load of an office floor for partitions is 1.1 kPa [8.3].",
+   "right": true,
+   "cost_usd": 0.0006037999999999999,
+   "tokens_in": 1521,
+   "tokens_out": 59,
+   "seconds": 0.57,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "8.3",
+    "3.3",
+    "4.2",
+    "4.7",
+    "3.1",
+    "4.3",
+    "3.2"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q10",
+   "part": "test",
+   "kind": "two_clauses",
+   "arm": "5 pieces and their references",
+   "found": true,
+   "clauses_used": [
+    "8.3"
+   ],
+   "text": "The allowance added to the dead load of an office floor for partitions is 1.1 kPa [8.3].",
+   "right": true,
+   "cost_usd": 0.0006037999999999999,
+   "tokens_in": 1521,
+   "tokens_out": 59,
+   "seconds": 0.71,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "8.3",
+    "3.3",
+    "4.2",
+    "4.7",
+    "3.1",
+    "4.3",
+    "3.2"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q10",
+   "part": "test",
+   "kind": "two_clauses",
+   "arm": "5 pieces and their references",
+   "found": true,
+   "clauses_used": [
+    "8.3"
+   ],
+   "text": "The allowance added to the dead load of an office floor for partitions is 1.1 kPa [8.3].",
+   "right": true,
+   "cost_usd": 0.0006037999999999999,
+   "tokens_in": 1521,
+   "tokens_out": 59,
+   "seconds": 3.15,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "8.3",
+    "3.3",
+    "4.2",
+    "4.7",
+    "3.1",
+    "4.3",
+    "3.2"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q15",
+   "part": "test",
+   "kind": "two_clauses",
+   "arm": "5 pieces",
+   "found": true,
+   "clauses_used": [
+    "3.8"
+   ],
+   "text": "The sign at every stair that leads to the storage mezzanine states the use from Table 3.1, the live load in kPa, and the largest stored height that clause 3.2 allows for that use [3.8].",
+   "right": false,
+   "cost_usd": 0.000352,
+   "tokens_in": 490,
+   "tokens_out": 82,
+   "seconds": 0.76,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "3.8",
+    "3.4",
+    "7.4",
+    "4.3",
+    "1.5"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q15",
+   "part": "test",
+   "kind": "two_clauses",
+   "arm": "5 pieces",
+   "found": true,
+   "clauses_used": [
+    "3.8"
+   ],
+   "text": "The sign at every stair that leads to the storage mezzanine states the live load in kPa, and the largest stored height that clause 3.2 allows for that use [3.8].",
+   "right": false,
+   "cost_usd": 0.0003295,
+   "tokens_in": 490,
+   "tokens_out": 73,
+   "seconds": 0.82,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "3.8",
+    "3.4",
+    "7.4",
+    "4.3",
+    "1.5"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q15",
+   "part": "test",
+   "kind": "two_clauses",
+   "arm": "5 pieces",
+   "found": true,
+   "clauses_used": [
+    "3.8"
+   ],
+   "text": "Each storage mezzanine has a sign at every stair leading to it that states the use from Table 3.1, the live load in kPa, and the largest stored height that clause 3.2 allows for that use [3.8].",
+   "right": false,
+   "cost_usd": 0.000357,
+   "tokens_in": 490,
+   "tokens_out": 84,
+   "seconds": 0.72,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "3.8",
+    "3.4",
+    "7.4",
+    "4.3",
+    "1.5"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q15",
+   "part": "test",
+   "kind": "two_clauses",
+   "arm": "5 pieces and their references",
+   "found": true,
+   "clauses_used": [
+    "3.8",
+    "3.1",
+    "3.2(d)"
+   ],
+   "text": "The storage mezzanine has a sign at every stair that states the use from Table 3.1, the live load in kPa, and the largest stored height that clause 3.2 allows for that use [3.8]. For light storage, the live load is 4.8 kPa [3.1], and the largest stored height is not more than 2.4 m [3.2(d)].",
+   "right": true,
+   "cost_usd": 0.0007972000000000001,
+   "tokens_in": 1524,
+   "tokens_out": 136,
+   "seconds": 0.95,
+   "cites_other_project": false,
+   "grounding_problems": [
+    "cites clause 3.2(d), which was not sent",
+    "the number 3.2 is in no cited clause"
+   ],
+   "sent": [
+    "3.8",
+    "3.4",
+    "7.4",
+    "4.3",
+    "1.5",
+    "3.1",
+    "3.2"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q15",
+   "part": "test",
+   "kind": "two_clauses",
+   "arm": "5 pieces and their references",
+   "found": true,
+   "clauses_used": [
+    "3.1",
+    "3.2"
+   ],
+   "text": "For the light storage use, the live load is 4.8 kPa [3.1], and the largest stored height is not more than 2.4 m [3.2].",
+   "right": true,
+   "cost_usd": 0.0006597,
+   "tokens_in": 1524,
+   "tokens_out": 81,
+   "seconds": 0.78,
+   "cites_other_project": false,
+   "grounding_problems": [],
+   "sent": [
+    "3.8",
+    "3.4",
+    "7.4",
+    "4.3",
+    "1.5",
+    "3.1",
+    "3.2"
+   ],
+   "right_clause_sent": true
+  },
+  {
+   "id": "Q15",
+   "part": "test",
+   "kind": "two_clauses",
+   "arm": "5 pieces and their references",
+   "found": true,
+   "clauses_used": [
+    "3.1",
+    "3.2",
+    "3.8"
+   ],
+   "text": "For the light storage mezzanine, the sign at every stair states the use from Table 3.1 [3.8], the live load of 4.8 kPa [3.1], and the largest stored height of not more than 2.4 m that clause 3.2 allows for that use [3.2, 3.8].",
+   "right": true,
+   "cost_usd": 0.0007622000000000001,
+   "tokens_in": 1524,
+   "tokens_out": 122,
+   "seconds": 0.84,
+   "cites_other_project": false,
+   "grounding_problems": [
+    "the number 3.2 is in no cited clause",
+    "the number 3.8 is in no cited clause"
+   ],
+   "sent": [
+    "3.8",
+    "3.4",
+    "7.4",
+    "4.3",
+    "1.5",
+    "3.1",
+    "3.2"
+   ],
+   "right_clause_sent": true
+  }
+ ]
+}

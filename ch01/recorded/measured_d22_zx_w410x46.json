@@ -1,0 +1,34 @@
+{
+ "name": "d22_zx_w410x46",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "n": 10,
+ "question": "What is the plastic section modulus Zx of a W410x46? Answer with one number in units of 10^3 mm^3.",
+ "answers": [
+  "To find the plastic section modulus $Z_x$ of a W410x46 shape, we refer to standard steel construction manual tables (such as the CISC or AISC manuals).\n\nFor a W410x46 steel section:\n* $Z_x \\approx 837 \\times 10^3 \\text{ mm}^3$ (exact values can slightly vary by edition/region, but typically round to about 837).\n\nAnswer: **837**",
+  "To find the plastic section modulus $Z_x$ of a W410x46 wide-flange shape, we refer to standard steel construction tables (such as the Canadian CISC or American AISC manual for metric shapes).\n\nFor a **W410x46** section:\n* $Z_x \\approx 810 \\times 10^3 \\text{ mm}^3$ (exact values may slightly vary by edition, commonly listed around $811 \\times 10^3 \\text{ mm}^3$ or $810 \\times 10^3 \\text{ mm}^3$).\n\n**810**",
+  "To find the plastic section modulus $Z_x$ of a W410x46 shape, we refer to standard steel construction manuals (such as the CISC or AISC manual for metric shapes).\n\nFor a **W410x46** wide-flange steel section:\n* $Z_x \\approx 821 \\times 10^3 \\text{ mm}^3$ (or $821 \\, \\text{cm}^3$)\n\nAnswer: **821**",
+  "To find the plastic section modulus $Z_x$ of a W410x46 wide-flange shape, we refer to standard steel construction tables (such as the Canadian Institute of Steel Construction (CISC) or American Institute of Steel Construction (AISC) manuals).\n\nFor a **W410x46** steel section, the properties are approximately:\n*   $Z_x \\approx 787 \\times 10^3 \\text{ mm}^3$ (or $787 \\text{ cm}^3$)\n\nAnswer:\n787",
+  "To find the plastic section modulus ($Z_x$) of a W410x46 steel shape, we can refer to standard structural steel tables (such as the CISC or AISC manual). \n\nFor a metric **W410x46** section:\n$Z_x = 794 \\times 10^3 \\text{ mm}^3$\n\nAnswer: **794**",
+  "To find the plastic section modulus $Z_x$ of a W410x46 shape, we refer to standard steel construction manual tables (such as the CISC or AISC shapes database). \n\nFor a metric **W410x46** wide-flange steel section, the plastic section modulus about the major x-axis ($Z_x$) is approximately **$791 \\times 10^3\\text{ mm}^3$**.\n\nAnswer: 791",
+  "To find the plastic section modulus $Z_x$ of a W410x46 shape, we refer to standard steel construction manual tables (such as the CISC or AISC manuals for metric shapes).\n\nFor a **W410x46** wide-flange steel section:\n* $Z_x \\approx 810 \\times 10^3 \\text{ mm}^3$ (exact values vary slightly by region/edition, typically around $808 - 814 \\times 10^3 \\text{ mm}^3$).\n\nAnswer: **810**",
+  "To find the plastic section modulus $Z_x$ of a W410x46 wide-flange shape, we refer to standard steel construction tables (such as the Canadian CISC manual or AISC manual converted to metric properties for W-shapes).\n\nFor a **W410x46**:\nThe plastic section modulus about the major x-x axis ($Z_x$) is approximately **$732 \\times 10^3 \\text{ mm}^3$** (or $732,000 \\text{ mm}^3$).\n\n**732**",
+  "To find the plastic section modulus ($Z_x$) of a W410x46 steel shape, we can refer to standard structural steel tables (such as the CISC or AISC manual). \n\nFor a metric W410x46 section, the plastic section modulus about the major x-axis ($Z_x$) is approximately **$791 \\times 10^3 \\text{ mm}^3$** (or $791,000 \\text{ mm}^3$).\n\n791",
+  "To find the plastic section modulus $Z_x$ of a W410x46 shape, we refer to standard steel construction manuals (such as the CISC or AISC manual for metric shapes).\n\nFor a W410x46 structural steel section:\n* $Z_x \\approx 832 \\times 10^3 \\text{ mm}^3$ (or $832 \\text{ cm}^3$)\n\nAnswer: **832**"
+ ],
+ "values": [
+  837.0,
+  810.0,
+  821.0,
+  787.0,
+  794.0,
+  791.0,
+  810.0,
+  732.0,
+  791.0,
+  832.0
+ ],
+ "table_value": 885,
+ "within_half_percent": 0
+}

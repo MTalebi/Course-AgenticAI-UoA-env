@@ -1,0 +1,20 @@
+{
+ "name": "s3_weak_form_ten_runs",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "n": 10,
+ "factored_load_kN_per_m": [
+  35.1,
+  35.1,
+  35.8,
+  43.1,
+  31.86,
+  35.85,
+  31.86,
+  31.7,
+  35.1,
+  39.8
+ ],
+ "reference": 30.0
+}

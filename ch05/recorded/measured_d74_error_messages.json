@@ -1,0 +1,111 @@
+{
+ "name": "d74_error_messages",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "n": 20,
+ "runs_per_message": 10,
+ "request": "Check a W410x45 for the mezzanine beam: 8 m span, 30 kN/m factored, 12 kN/m live.",
+ "rows": [
+  {
+   "message": "bare",
+   "tool_calls": 3,
+   "calls_before_a_valid_check": 2
+  },
+  {
+   "message": "bare",
+   "tool_calls": 3,
+   "calls_before_a_valid_check": 2
+  },
+  {
+   "message": "bare",
+   "tool_calls": 3,
+   "calls_before_a_valid_check": 2
+  },
+  {
+   "message": "bare",
+   "tool_calls": 3,
+   "calls_before_a_valid_check": 2
+  },
+  {
+   "message": "bare",
+   "tool_calls": 3,
+   "calls_before_a_valid_check": 2
+  },
+  {
+   "message": "bare",
+   "tool_calls": 3,
+   "calls_before_a_valid_check": 2
+  },
+  {
+   "message": "bare",
+   "tool_calls": 3,
+   "calls_before_a_valid_check": 2
+  },
+  {
+   "message": "bare",
+   "tool_calls": 3,
+   "calls_before_a_valid_check": 2
+  },
+  {
+   "message": "bare",
+   "tool_calls": 3,
+   "calls_before_a_valid_check": 2
+  },
+  {
+   "message": "bare",
+   "tool_calls": 3,
+   "calls_before_a_valid_check": 2
+  },
+  {
+   "message": "instruction",
+   "tool_calls": 2,
+   "calls_before_a_valid_check": 1
+  },
+  {
+   "message": "instruction",
+   "tool_calls": 3,
+   "calls_before_a_valid_check": 2
+  },
+  {
+   "message": "instruction",
+   "tool_calls": 2,
+   "calls_before_a_valid_check": 1
+  },
+  {
+   "message": "instruction",
+   "tool_calls": 2,
+   "calls_before_a_valid_check": 1
+  },
+  {
+   "message": "instruction",
+   "tool_calls": 2,
+   "calls_before_a_valid_check": 1
+  },
+  {
+   "message": "instruction",
+   "tool_calls": 3,
+   "calls_before_a_valid_check": 2
+  },
+  {
+   "message": "instruction",
+   "tool_calls": 2,
+   "calls_before_a_valid_check": 1
+  },
+  {
+   "message": "instruction",
+   "tool_calls": 1,
+   "calls_before_a_valid_check": null
+  },
+  {
+   "message": "instruction",
+   "tool_calls": 2,
+   "calls_before_a_valid_check": 1
+  },
+  {
+   "message": "instruction",
+   "tool_calls": 2,
+   "calls_before_a_valid_check": 1
+  }
+ ]
+}

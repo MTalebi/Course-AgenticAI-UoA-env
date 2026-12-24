@@ -1,0 +1,160 @@
+{
+ "id": "T5-05",
+ "file": "sketch_05_two_bay_frame.png",
+ "structure": "variation: a two-bay frame",
+ "source": "drawn by code in a hand-drawn style (matplotlib xkcd); not a hand sketch",
+ "model": {
+  "nodes": [
+   {
+    "id": "N00",
+    "x_m": 0.0,
+    "y_m": 0.0
+   },
+   {
+    "id": "N01",
+    "x_m": 0.0,
+    "y_m": 4.0
+   },
+   {
+    "id": "N10",
+    "x_m": 6.0,
+    "y_m": 0.0
+   },
+   {
+    "id": "N11",
+    "x_m": 6.0,
+    "y_m": 4.0
+   },
+   {
+    "id": "N20",
+    "x_m": 12.0,
+    "y_m": 0.0
+   },
+   {
+    "id": "N21",
+    "x_m": 12.0,
+    "y_m": 4.0
+   }
+  ],
+  "members": [
+   {
+    "id": "C01",
+    "start": "N00",
+    "end": "N01",
+    "section": "W250x73",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   },
+   {
+    "id": "C11",
+    "start": "N10",
+    "end": "N11",
+    "section": "W250x73",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   },
+   {
+    "id": "C21",
+    "start": "N20",
+    "end": "N21",
+    "section": "W250x73",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   },
+   {
+    "id": "B11",
+    "start": "N01",
+    "end": "N11",
+    "section": "W410x60",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   },
+   {
+    "id": "B21",
+    "start": "N11",
+    "end": "N21",
+    "section": "W410x60",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   }
+  ],
+  "supports": [
+   {
+    "node": "N00",
+    "ux": true,
+    "uy": true,
+    "rz": true
+   },
+   {
+    "node": "N10",
+    "ux": true,
+    "uy": true,
+    "rz": true
+   },
+   {
+    "node": "N20",
+    "ux": true,
+    "uy": true,
+    "rz": true
+   }
+  ],
+  "node_loads": [
+   {
+    "node": "N01",
+    "fx_kN": 40.0,
+    "fy_kN": 0,
+    "mz_kNm": 0
+   }
+  ],
+  "member_loads": [
+   {
+    "member": "B11",
+    "w_kN_m": 24.0
+   },
+   {
+    "member": "B21",
+    "w_kN_m": 24.0
+   }
+  ],
+  "E_MPa": 200000
+ },
+ "solved": {
+  "reactions_kN_kNm": {
+   "N00": {
+    "rx_kN": -0.411572,
+    "ry_kN": 56.1087,
+    "mz_kNm": 12.576
+   },
+   "N10": {
+    "rx_kN": -15.5765,
+    "ry_kN": 163.827,
+    "mz_kNm": 32.3543
+   },
+   "N20": {
+    "rx_kN": -24.012,
+    "ry_kN": 68.0646,
+    "mz_kNm": 43.3338
+   }
+  },
+  "sum_of_reactions_kN": {
+   "rx_kN": -40.0,
+   "ry_kN": 288.0
+  },
+  "displacements_mm": {
+   "N01": {
+    "ux_mm": 4.24936,
+    "uy_mm": -0.12079
+   }
+  },
+  "largest_displacement": {
+   "node": "N01",
+   "mm": 4.25107
+  },
+  "equilibrium_error_kN": 0.0
+ }
+}

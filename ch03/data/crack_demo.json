@@ -1,0 +1,41 @@
+{
+ "file": "crack_demo.png",
+ "source": "drawn by code (book/ch03/make_data.py); not a photograph",
+ "image_width_px": 1200,
+ "image_height_px": 800,
+ "card_width_mm": 100.0,
+ "px_per_mm": 1.6,
+ "crack_length_px": 721.8,
+ "crack_length_mm": 451.1,
+ "marks": {
+  "crack": {
+   "box_px": [
+    156,
+    252,
+    797,
+    484
+   ],
+   "box_2d": [
+    315,
+    130,
+    605,
+    665
+   ]
+  },
+  "scale_card": {
+   "box_px": [
+    808,
+    548,
+    992,
+    668
+   ],
+   "box_2d": [
+    685,
+    673,
+    835,
+    827
+   ]
+  }
+ },
+ "conventions": "Pixel boxes are [left, top, right, bottom]; box_2d is [ymin, xmin, ymax, xmax] on 0 to 1000."
+}

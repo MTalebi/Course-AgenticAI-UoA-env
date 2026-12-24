@@ -1,0 +1,85 @@
+{
+ "name": "sketches_clean",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-18",
+ "status": "measured",
+ "n": 6,
+ "equal": 4,
+ "rows": [
+  {
+   "id": "T5-03",
+   "equal": false,
+   "unreadable": [],
+   "missing": [
+    "node N4 at (2, 3) m",
+    "node N5 at (6, 3) m",
+    "member N4-N5 (N4-N5, BAR-2000)",
+    "member N1-N4 (N1-N4, BAR-2000)",
+    "member N4-N2 (N2-N4, BAR-2000)",
+    "member N2-N5 (N2-N5, BAR-2000)",
+    "member N5-N3 (N3-N5, BAR-2000)"
+   ],
+   "extra": [
+    "node N4 at (2.5, 3) m",
+    "node N5 at (5.5, 3) m",
+    "member M3 (N1 to N4)",
+    "member M4 (N4 to N2)",
+    "member M5 (N2 to N5)",
+    "member M6 (N5 to N3)",
+    "member M7 (N4 to N5)"
+   ],
+   "different": [
+    "member N1-N2 (N1-N2): expected truss BAR-2000, got truss TrussSection",
+    "member N2-N3 (N2-N3): expected truss BAR-2000, got truss TrussSection"
+   ]
+  },
+  {
+   "id": "T5-04",
+   "equal": true,
+   "unreadable": [],
+   "missing": [],
+   "extra": [],
+   "different": []
+  },
+  {
+   "id": "T5-05",
+   "equal": true,
+   "unreadable": [],
+   "missing": [],
+   "extra": [],
+   "different": []
+  },
+  {
+   "id": "T5-06",
+   "equal": true,
+   "unreadable": [],
+   "missing": [],
+   "extra": [],
+   "different": []
+  },
+  {
+   "id": "T5-07",
+   "equal": true,
+   "unreadable": [],
+   "missing": [],
+   "extra": [],
+   "different": []
+  },
+  {
+   "id": "T5-08",
+   "equal": false,
+   "unreadable": [],
+   "missing": [],
+   "extra": [],
+   "different": [
+    "member N1-N2 (N1-N2): expected truss BAR-2000, got truss Custom",
+    "member N2-N3 (N2-N3): expected truss BAR-2000, got truss Custom",
+    "member N4-N5 (N4-N5): expected truss BAR-2000, got truss Custom",
+    "member N1-N4 (N1-N4): expected truss BAR-2000, got truss Custom",
+    "member N4-N2 (N2-N4): expected truss BAR-2000, got truss Custom",
+    "member N2-N5 (N2-N5): expected truss BAR-2000, got truss Custom",
+    "member N5-N3 (N3-N5): expected truss BAR-2000, got truss Custom"
+   ]
+  }
+ ]
+}

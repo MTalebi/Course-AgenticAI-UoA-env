@@ -1,0 +1,15 @@
+{
+ "name": "s12_reviewer_planted",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "runs_per_case": 10,
+ "supports_different": {
+  "planted: bases fixed": 5,
+  "as asked: bases pinned": 0
+ },
+ "forms_returned": {
+  "planted: bases fixed": 10,
+  "as asked: bases pinned": 10
+ }
+}

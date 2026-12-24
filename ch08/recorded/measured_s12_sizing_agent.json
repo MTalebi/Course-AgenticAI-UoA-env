@@ -1,0 +1,57 @@
+{
+ "name": "s12_sizing_agent",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "runs": 3,
+ "rows": [
+  {
+   "method": "agent",
+   "mass_kg": 1857.2,
+   "analyses": 6,
+   "above_least_percent": 14.7,
+   "design": {
+    "exterior_columns": "W250x45",
+    "interior_columns": "W250x45",
+    "floor_beams": "W250x33",
+    "roof_beams": "W250x33"
+   },
+   "run": 1,
+   "tokens": 19696,
+   "model_calls": 6,
+   "seconds": 3.8
+  },
+  {
+   "method": "agent",
+   "mass_kg": 1619.1,
+   "analyses": 7,
+   "above_least_percent": 0.0,
+   "design": {
+    "exterior_columns": "W250x33",
+    "interior_columns": "W310x39",
+    "floor_beams": "W250x33",
+    "roof_beams": "W250x33"
+   },
+   "run": 2,
+   "tokens": 35507,
+   "model_calls": 8,
+   "seconds": 8.7
+  },
+  {
+   "method": "agent",
+   "mass_kg": 1619.1,
+   "analyses": 8,
+   "above_least_percent": 0.0,
+   "design": {
+    "exterior_columns": "W250x33",
+    "interior_columns": "W310x39",
+    "floor_beams": "W360x33",
+    "roof_beams": "W360x33"
+   },
+   "run": 3,
+   "tokens": 16648,
+   "model_calls": 5,
+   "seconds": 3.5
+  }
+ ]
+}

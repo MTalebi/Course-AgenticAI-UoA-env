@@ -1,0 +1,161 @@
+{
+ "name": "lab10_model_repairs_no_request",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": [
+  "repaired",
+  "repaired",
+  "nothing detected",
+  "repaired",
+  "repaired",
+  "repaired",
+  "repaired",
+  "repaired",
+  "repaired",
+  "repaired",
+  "nothing detected",
+  "repaired",
+  "repaired",
+  "repaired",
+  "stopped after 3 attempts"
+ ],
+ "n": 15,
+ "detected": 13,
+ "stable": 12,
+ "equal": 5,
+ "n_settled": 12,
+ "asked": 0,
+ "n_unsettled": 3,
+ "correct": 5,
+ "stable_not_correct": [
+  "T10-02",
+  "T10-05",
+  "T10-06",
+  "T10-08",
+  "T10-09",
+  "T10-13",
+  "T10-14"
+ ],
+ "changes": [
+  [
+   {
+    "type": "add_support",
+    "nodes": [
+     "N3"
+    ],
+    "support": "roller",
+    "reason": "Adding a roller support at node N3 prevents rotation about node N1 and stabilizes the structure."
+   }
+  ],
+  [
+   {
+    "type": "change_support",
+    "nodes": [
+     "N1"
+    ],
+    "support": "pin",
+    "reason": "Changing support N1 to a pin restrains horizontal movement and stabilizes the model."
+   }
+  ],
+  [],
+  [
+   {
+    "type": "merge_nodes",
+    "keep": "N3",
+    "remove": "N5",
+    "reason": "Nodes N3 and N5 are located at the same place and must be merged."
+   }
+  ],
+  [
+   {
+    "type": "change_support",
+    "nodes": [
+     "N00"
+    ],
+    "support": "pin",
+    "reason": "The model can slide horizontally, so upgrading one support to a pin will provide the necessary lateral restraint."
+   }
+  ],
+  [
+   {
+    "type": "add_support",
+    "nodes": [
+     "N2"
+    ],
+    "support": "pin",
+    "reason": "Adding a pin support at node N2 stabilizes the mechanism and prevents unwanted displacement."
+   }
+  ],
+  [
+   {
+    "type": "change_support",
+    "nodes": [
+     "N1"
+    ],
+    "support": "pin",
+    "reason": "Changing the support at node N1 to a pin will prevent horizontal sliding and provide the necessary third restrained direction for structural stability."
+   }
+  ],
+  [
+   {
+    "type": "change_support",
+    "nodes": [
+     "N1"
+    ],
+    "support": "pin",
+    "reason": "Changing the support at node N1 to a pin will prevent horizontal sliding and stabilize the model."
+   }
+  ],
+  [
+   {
+    "type": "change_support",
+    "nodes": [
+     "N1"
+    ],
+    "support": "fixed",
+    "reason": "The model is unstable and can rotate about node N1 because the current support lacks rotational restraint, so changing N1 to a fixed support prevents rotation."
+   }
+  ],
+  [
+   {
+    "type": "add_support",
+    "nodes": [
+     "N1"
+    ],
+    "support": "fixed",
+    "reason": "The model has no restrained directions and is currently unstable, so adding a fixed support at node N1 stabilizes it."
+   }
+  ],
+  [],
+  [
+   {
+    "type": "set_section",
+    "section": "W410x60",
+    "member": "B21",
+    "reason": "Member B21 has an invalid section property and needs to be assigned a valid standard section."
+   }
+  ],
+  [
+   {
+    "type": "add_member",
+    "start": "N1",
+    "end": "N4",
+    "section": "BAR-3000",
+    "kind": "truss",
+    "A_mm2": 3000.0,
+    "reason": "Adding a truss member between N1 and N4 stabilizes the mechanism by constraining node N4."
+   }
+  ],
+  [
+   {
+    "type": "change_support",
+    "nodes": [
+     "N1"
+    ],
+    "support": "pin",
+    "reason": "Changing the support at node N1 to a pin will prevent horizontal sliding and stabilize the structure."
+   }
+  ],
+  []
+ ]
+}

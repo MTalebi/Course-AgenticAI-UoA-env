@@ -1,0 +1,117 @@
+{
+ "id": "T5-06",
+ "file": "sketch_06_portal_other_loads.png",
+ "structure": "variation: E3 with a different load",
+ "source": "drawn by code in a hand-drawn style (matplotlib xkcd); not a hand sketch",
+ "model": {
+  "nodes": [
+   {
+    "id": "N1",
+    "x_m": 0.0,
+    "y_m": 0.0
+   },
+   {
+    "id": "N2",
+    "x_m": 0.0,
+    "y_m": 4.0
+   },
+   {
+    "id": "N3",
+    "x_m": 6.0,
+    "y_m": 4.0
+   },
+   {
+    "id": "N4",
+    "x_m": 6.0,
+    "y_m": 0.0
+   }
+  ],
+  "members": [
+   {
+    "id": "C1",
+    "start": "N1",
+    "end": "N2",
+    "section": "W250x73",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   },
+   {
+    "id": "B1",
+    "start": "N2",
+    "end": "N3",
+    "section": "W410x60",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   },
+   {
+    "id": "C2",
+    "start": "N4",
+    "end": "N3",
+    "section": "W250x73",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   }
+  ],
+  "supports": [
+   {
+    "node": "N1",
+    "ux": true,
+    "uy": true,
+    "rz": true
+   },
+   {
+    "node": "N4",
+    "ux": true,
+    "uy": true,
+    "rz": true
+   }
+  ],
+  "node_loads": [
+   {
+    "node": "N2",
+    "fx_kN": 60.0,
+    "fy_kN": 0,
+    "mz_kNm": 0
+   }
+  ],
+  "member_loads": [
+   {
+    "member": "B1",
+    "w_kN_m": 36.0
+   }
+  ],
+  "E_MPa": 200000
+ },
+ "solved": {
+  "reactions_kN_kNm": {
+   "N1": {
+    "rx_kN": -5.47326,
+    "ry_kN": 90.342,
+    "mz_kNm": 34.6276
+   },
+   "N4": {
+    "rx_kN": -54.5267,
+    "ry_kN": 125.658,
+    "mz_kNm": 99.4241
+   }
+  },
+  "sum_of_reactions_kN": {
+   "rx_kN": -60.0,
+   "ry_kN": 216.0
+  },
+  "displacements_mm": {
+   "N2": {
+    "ux_mm": 9.65595,
+    "uy_mm": -0.194487
+   }
+  },
+  "largest_displacement": {
+   "node": "N2",
+   "mm": 9.65791
+  },
+  "equilibrium_error_kN": 0.0
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "name": "s11_frame_run",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "long results": {
+  "steps": 16,
+  "usage": [
+   {
+    "step": 1,
+    "tokens_in": 3021,
+    "tokens_cached": 0
+   },
+   {
+    "step": 2,
+    "tokens_in": 3837,
+    "tokens_cached": 0
+   },
+   {
+    "step": 3,
+    "tokens_in": 4363,
+    "tokens_cached": 0
+   },
+   {
+    "step": 4,
+    "tokens_in": 4944,
+    "tokens_cached": 1993
+   },
+   {
+    "step": 5,
+    "tokens_in": 5252,
+    "tokens_cached": 1993
+   },
+   {
+    "step": 6,
+    "tokens_in": 5611,
+    "tokens_cached": 1993
+   },
+   {
+    "step": 7,
+    "tokens_in": 7025,
+    "tokens_cached": 4002
+   },
+   {
+    "step": 8,
+    "tokens_in": 8366,
+    "tokens_cached": 6018
+   },
+   {
+    "step": 9,
+    "tokens_in": 8951,
+    "tokens_cached": 6020
+   },
+   {
+    "step": 10,
+    "tokens_in": 9223,
+    "tokens_cached": 6017
+   },
+   {
+    "step": 11,
+    "tokens_in": 9583,
+    "tokens_cached": 6015
+   },
+   {
+    "step": 12,
+    "tokens_in": 10202,
+    "tokens_cached": 8023
+   },
+   {
+    "step": 13,
+    "tokens_in": 10717,
+    "tokens_cached": 8024
+   },
+   {
+    "step": 14,
+    "tokens_in": 10992,
+    "tokens_cached": 8021
+   },
+   {
+    "step": 15,
+    "tokens_in": 11352,
+    "tokens_cached": 8019
+   },
+   {
+    "step": 16,
+    "tokens_in": 11982,
+    "tokens_cached": 8021
+   }
+  ],
+  "answer": "stopped: step limit reached",
+  "tools_called": [
+   "search_guide",
+   "search_guide",
+   "create_frame",
+   "run_analysis",
+   "check_members",
+   "list_sections",
+   "get_summary",
+   "set_sections",
+   "run_analysis",
+   "check_members",
+   "set_sections",
+   "set_sections",
+   "run_analysis",
+   "check_members",
+   "set_sections",
+   "run_analysis"
+  ]
+ },
+ "short results": {
+  "steps": 16,
+  "usage": [
+   {
+    "step": 1,
+    "tokens_in": 3021,
+    "tokens_cached": 0
+   },
+   {
+    "step": 2,
+    "tokens_in": 3439,
+    "tokens_cached": 0
+   },
+   {
+    "step": 3,
+    "tokens_in": 3570,
+    "tokens_cached": 0
+   },
+   {
+    "step": 4,
+    "tokens_in": 3753,
+    "tokens_cached": 0
+   },
+   {
+    "step": 5,
+    "tokens_in": 3887,
+    "tokens_cached": 0
+   },
+   {
+    "step": 6,
+    "tokens_in": 4254,
+    "tokens_cached": 1976
+   },
+   {
+    "step": 7,
+    "tokens_in": 4494,
+    "tokens_cached": 1975
+   },
+   {
+    "step": 8,
+    "tokens_in": 4738,
+    "tokens_cached": 1975
+   },
+   {
+    "step": 9,
+    "tokens_in": 5004,
+    "tokens_cached": 1975
+   },
+   {
+    "step": 10,
+    "tokens_in": 5549,
+    "tokens_cached": 1978
+   },
+   {
+    "step": 11,
+    "tokens_in": 6689,
+    "tokens_cached": 3974
+   },
+   {
+    "step": 12,
+    "tokens_in": 7390,
+    "tokens_cached": 3980
+   },
+   {
+    "step": 13,
+    "tokens_in": 7658,
+    "tokens_cached": 3979
+   },
+   {
+    "step": 14,
+    "tokens_in": 8023,
+    "tokens_cached": 5969
+   },
+   {
+    "step": 15,
+    "tokens_in": 8644,
+    "tokens_cached": 5975
+   },
+   {
+    "step": 16,
+    "tokens_in": 8912,
+    "tokens_cached": 5973
+   }
+  ],
+  "answer": "stopped: step limit reached",
+  "tools_called": [
+   "search_guide",
+   "search_guide",
+   "search_guide",
+   "search_guide",
+   "create_frame",
+   "create_frame",
+   "get_summary",
+   "run_analysis",
+   "check_members",
+   "list_sections",
+   "set_sections",
+   "run_analysis",
+   "check_members",
+   "set_sections",
+   "run_analysis",
+   "check_members"
+  ]
+ }
+}

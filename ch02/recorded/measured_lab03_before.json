@@ -1,0 +1,149 @@
+{
+ "name": "lab03_before",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "rows": [
+  {
+   "id": "C06",
+   "tags": [],
+   "fields_right": 6,
+   "wrong": [],
+   "outcome": "378.4",
+   "outcome_right": true
+  },
+  {
+   "id": "C07",
+   "tags": [
+    "no_concrete_strength"
+   ],
+   "fields_right": 6,
+   "wrong": [],
+   "outcome": "ask: fc_MPa",
+   "outcome_right": true
+  },
+  {
+   "id": "C08",
+   "tags": [
+    "depth_cover_stirrup"
+   ],
+   "fields_right": 5,
+   "wrong": [
+    "d_mm"
+   ],
+   "outcome": "466.9",
+   "outcome_right": false
+  },
+  {
+   "id": "C09",
+   "tags": [
+    "no_steel_grade"
+   ],
+   "fields_right": 6,
+   "wrong": [],
+   "outcome": "127.8",
+   "outcome_right": true
+  },
+  {
+   "id": "C10",
+   "tags": [],
+   "fields_right": 6,
+   "wrong": [],
+   "outcome": "560.3",
+   "outcome_right": true
+  },
+  {
+   "id": "C11",
+   "tags": [
+    "depth_cover_stirrup"
+   ],
+   "fields_right": 5,
+   "wrong": [
+    "d_mm"
+   ],
+   "outcome": "168.6",
+   "outcome_right": false
+  },
+  {
+   "id": "C12",
+   "tags": [],
+   "fields_right": 6,
+   "wrong": [],
+   "outcome": "668.1",
+   "outcome_right": true
+  },
+  {
+   "id": "C13",
+   "tags": [
+    "no_steel_grade"
+   ],
+   "fields_right": 6,
+   "wrong": [],
+   "outcome": "364.7",
+   "outcome_right": true
+  },
+  {
+   "id": "C14",
+   "tags": [],
+   "fields_right": 6,
+   "wrong": [],
+   "outcome": "285.8",
+   "outcome_right": true
+  },
+  {
+   "id": "C15",
+   "tags": [
+    "depth_cover_stirrup"
+   ],
+   "fields_right": 6,
+   "wrong": [],
+   "outcome": "ask: d_mm",
+   "outcome_right": false
+  },
+  {
+   "id": "C16",
+   "tags": [],
+   "fields_right": 6,
+   "wrong": [],
+   "outcome": "248.8",
+   "outcome_right": true
+  },
+  {
+   "id": "C17",
+   "tags": [],
+   "fields_right": 6,
+   "wrong": [],
+   "outcome": "359.1",
+   "outcome_right": true
+  },
+  {
+   "id": "C18",
+   "tags": [],
+   "fields_right": 6,
+   "wrong": [],
+   "outcome": "202.6",
+   "outcome_right": true
+  },
+  {
+   "id": "C19",
+   "tags": [],
+   "fields_right": 6,
+   "wrong": [],
+   "outcome": "372.0",
+   "outcome_right": true
+  },
+  {
+   "id": "C20",
+   "tags": [],
+   "fields_right": 6,
+   "wrong": [],
+   "outcome": "109.4",
+   "outcome_right": true
+  }
+ ],
+ "fields_right": 88,
+ "fields": 90,
+ "outcomes_right": 12,
+ "cases": 15,
+ "cost_usd": 0.004
+}

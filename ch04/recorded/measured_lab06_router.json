@@ -1,0 +1,60 @@
+{
+ "name": "lab06_router",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "n": 10,
+ "rows": [
+  {
+   "case": "B12",
+   "route": "steel_beam",
+   "right": true
+  },
+  {
+   "case": "B13",
+   "route": "steel_beam",
+   "right": true
+  },
+  {
+   "case": "B14",
+   "route": "steel_beam",
+   "right": true
+  },
+  {
+   "case": "B15",
+   "route": "steel_beam",
+   "right": true
+  },
+  {
+   "case": "B16",
+   "route": "steel_beam",
+   "right": true
+  },
+  {
+   "case": "C06",
+   "route": "concrete_beam",
+   "right": true
+  },
+  {
+   "case": "C08",
+   "route": "concrete_beam",
+   "right": true
+  },
+  {
+   "case": "C10",
+   "route": "concrete_beam",
+   "right": true
+  },
+  {
+   "case": "C11",
+   "route": "concrete_beam",
+   "right": true
+  },
+  {
+   "case": "C12",
+   "route": "concrete_beam",
+   "right": true
+  }
+ ],
+ "right": 10
+}

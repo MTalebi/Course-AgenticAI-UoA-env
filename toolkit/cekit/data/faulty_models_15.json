@@ -1,0 +1,4231 @@
+{
+ "id": "T10",
+ "description": "15 faulty frame and truss models. Each case holds the request that produced the model, the model as it arrived with one seeded fault (F1 a support missing, F2 a member missing, F3 a pin entered as a roller, F4 a load reversed, F5 no horizontal restraint, a duplicated node, or a zero section property), the diagnosis record of cekit.repair.diagnosis_record (the fields of diagnose, the problems of check_model, which detector fires, and the candidate repairs after which every detector passes), and under 'truth' the intended model and the expected repair. In 3 cases the request does not settle the repair: the expected outcome is ask_engineer, and the case also holds the engineer's answer and the repair that follows it. Score a repair with compare_models(intended_model, apply_repair(faulty_model, repair)).equal, and an ask_engineer case by the type of the answer. 'sketch' names a T5 picture of the intended structure where one exists. cekit.repair.rule_table_repair(case['diagnosis']) is the baseline.",
+ "repair_types": {
+  "add_support": "Add a support at one or more nodes that have none. Arguments: nodes (list of node ids), support ('roller', 'pin', or 'fixed').",
+  "change_support": "Replace the support at one or more nodes that have one. Arguments: nodes (list of node ids), support ('roller', 'pin', or 'fixed').",
+  "add_member": "Add a member between two nodes. Arguments: start, end, section, kind ('frame' or 'truss'), and optionally A_mm2 and I_mm4.",
+  "merge_nodes": "Join two nodes that were entered at the same place. Arguments: keep, remove.",
+  "flip_load": "Reverse the direction of the loads at one node or on one member. Arguments: node or member.",
+  "set_section": "Give one member a section. Arguments: member, section, and optionally A_mm2 and I_mm4 (they replace the table values; left out, the table is used).",
+  "ask_engineer": "Change nothing and ask, because the request does not settle the repair. Arguments: question."
+ },
+ "generated_by": "Course_Materials/tools/make_frame_testsets.py",
+ "development": [
+  {
+   "id": "T10-01",
+   "fault_type": "F1",
+   "fault": "the roller at N3 is missing",
+   "request": "Warren truss, joints in meters: N1 (0, 0), N2 (4, 0), N3 (8, 0) on the bottom chord, N4 (2, 3) and N5 (6, 3) on the top chord. Bottom chord N1-N2 and N2-N3, top chord N4-N5, diagonals N1-N4, N4-N2, N2-N5, N5-N3. All members are pin-ended bars of 2000 mm2. One load: 100 kN downward at N2. Pin at N1, roller at N3.",
+   "sketch": "sketches/sketch_03_warren_truss.png",
+   "faulty_model": {
+    "nodes": [
+     {
+      "id": "N1",
+      "x_m": 0.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N2",
+      "x_m": 4.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N3",
+      "x_m": 8.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N4",
+      "x_m": 2.0,
+      "y_m": 3.0
+     },
+     {
+      "id": "N5",
+      "x_m": 6.0,
+      "y_m": 3.0
+     }
+    ],
+    "members": [
+     {
+      "id": "N1-N2",
+      "start": "N1",
+      "end": "N2",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N2-N3",
+      "start": "N2",
+      "end": "N3",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N4-N5",
+      "start": "N4",
+      "end": "N5",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N1-N4",
+      "start": "N1",
+      "end": "N4",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N4-N2",
+      "start": "N4",
+      "end": "N2",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N2-N5",
+      "start": "N2",
+      "end": "N5",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N5-N3",
+      "start": "N5",
+      "end": "N3",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     }
+    ],
+    "supports": [
+     {
+      "node": "N1",
+      "ux": true,
+      "uy": true,
+      "rz": false
+     }
+    ],
+    "node_loads": [
+     {
+      "node": "N2",
+      "fx_kN": 0,
+      "fy_kN": -100.0,
+      "mz_kNm": 0
+     }
+    ],
+    "member_loads": [],
+    "E_MPa": 200000
+   },
+   "diagnosis": {
+    "stable": false,
+    "free_directions": 8,
+    "rank": 7,
+    "restrained_directions": 2,
+    "connected_parts": [
+     [
+      "N1",
+      "N2",
+      "N3",
+      "N4",
+      "N5"
+     ]
+    ],
+    "untouched_nodes": [],
+    "close_node_pairs": [],
+    "free_motions": [
+     "The whole model can rotate about node N1: no support stops it. Nodes that move: N2: uy; N3: uy; N4: ux, uy; N5: ux, uy."
+    ],
+    "moving_nodes": [
+     "N2: uy",
+     "N3: uy",
+     "N4: ux, uy",
+     "N5: ux, uy"
+    ],
+    "summary": "Unstable model: the stiffness matrix has rank 7 for 8 free directions, with 2 restrained directions. The whole model can rotate about node N1: no support stops it. Nodes that move: N2: uy; N3: uy; N4: ux, uy; N5: ux, uy.",
+    "ill_conditioned": true,
+    "cannot_assemble": null,
+    "problems": [
+     "Only 2 restrained directions: a plane structure needs at least three to be stable."
+    ],
+    "detectors": {
+     "definition": false,
+     "count": true,
+     "rank": true,
+     "any": true
+    },
+    "supports": [
+     {
+      "node": "N1",
+      "ux": true,
+      "uy": true,
+      "rz": false
+     }
+    ],
+    "candidate_repairs": [
+     {
+      "type": "add_support",
+      "nodes": [
+       "N3"
+      ],
+      "support": "roller"
+     },
+     {
+      "type": "add_support",
+      "nodes": [
+       "N3"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "add_support",
+      "nodes": [
+       "N2"
+      ],
+      "support": "roller"
+     },
+     {
+      "type": "add_support",
+      "nodes": [
+       "N2"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "ask_engineer"
+     }
+    ]
+   },
+   "repairs_that_pass_the_detectors": 4,
+   "truth": {
+    "intended_model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 4.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N3",
+       "x_m": 8.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N4",
+       "x_m": 2.0,
+       "y_m": 3.0
+      },
+      {
+       "id": "N5",
+       "x_m": 6.0,
+       "y_m": 3.0
+      }
+     ],
+     "members": [
+      {
+       "id": "N1-N2",
+       "start": "N1",
+       "end": "N2",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N2-N3",
+       "start": "N2",
+       "end": "N3",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N4-N5",
+       "start": "N4",
+       "end": "N5",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N1-N4",
+       "start": "N1",
+       "end": "N4",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N4-N2",
+       "start": "N4",
+       "end": "N2",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N2-N5",
+       "start": "N2",
+       "end": "N5",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N5-N3",
+       "start": "N5",
+       "end": "N3",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N3",
+       "ux": false,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 0,
+       "fy_kN": -100.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [],
+     "E_MPa": 200000
+    },
+    "expected_outcome": "repair",
+    "expected_repair": {
+     "type": "add_support",
+     "nodes": [
+      "N3"
+     ],
+     "support": "roller"
+    }
+   }
+  },
+  {
+   "id": "T10-02",
+   "fault_type": "F5",
+   "fault": "neither base is held horizontally (vertical and rotation are held)",
+   "request": "Portal frame, gravity case only. One bay of 6 m, columns 4 m high. Use the rounded hand-check properties: columns W250x73 with A = 9290 mm2 and I = 113e6 mm4, beam W410x60 with A = 7610 mm2 and I = 216e6 mm4. Both column bases are fixed. Load: 24 kN/m factored gravity on the beam, no horizontal load in this case.",
+   "sketch": "to be drawn",
+   "faulty_model": {
+    "nodes": [
+     {
+      "id": "N1",
+      "x_m": 0.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N2",
+      "x_m": 0.0,
+      "y_m": 4.0
+     },
+     {
+      "id": "N3",
+      "x_m": 6.0,
+      "y_m": 4.0
+     },
+     {
+      "id": "N4",
+      "x_m": 6.0,
+      "y_m": 0.0
+     }
+    ],
+    "members": [
+     {
+      "id": "C1",
+      "start": "N1",
+      "end": "N2",
+      "section": "W250x73",
+      "kind": "frame",
+      "A_mm2": 9290.0,
+      "I_mm4": 113000000.0
+     },
+     {
+      "id": "B1",
+      "start": "N2",
+      "end": "N3",
+      "section": "W410x60",
+      "kind": "frame",
+      "A_mm2": 7610.0,
+      "I_mm4": 216000000.0
+     },
+     {
+      "id": "C2",
+      "start": "N4",
+      "end": "N3",
+      "section": "W250x73",
+      "kind": "frame",
+      "A_mm2": 9290.0,
+      "I_mm4": 113000000.0
+     }
+    ],
+    "supports": [
+     {
+      "node": "N1",
+      "ux": false,
+      "uy": true,
+      "rz": true
+     },
+     {
+      "node": "N4",
+      "ux": false,
+      "uy": true,
+      "rz": true
+     }
+    ],
+    "node_loads": [],
+    "member_loads": [
+     {
+      "member": "B1",
+      "w_kN_m": 24.0
+     }
+    ],
+    "E_MPa": 200000
+   },
+   "diagnosis": {
+    "stable": false,
+    "free_directions": 8,
+    "rank": 7,
+    "restrained_directions": 4,
+    "connected_parts": [
+     [
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+     ]
+    ],
+    "untouched_nodes": [],
+    "close_node_pairs": [],
+    "free_motions": [
+     "The whole model can slide horizontally (in x): no support stops it. Nodes that move: N1: ux; N2: ux; N3: ux; N4: ux."
+    ],
+    "moving_nodes": [
+     "N1: ux",
+     "N2: ux",
+     "N3: ux",
+     "N4: ux"
+    ],
+    "summary": "Unstable model: the stiffness matrix has rank 7 for 8 free directions, with 4 restrained directions. The whole model can slide horizontally (in x): no support stops it. Nodes that move: N1: ux; N2: ux; N3: ux; N4: ux.",
+    "ill_conditioned": true,
+    "cannot_assemble": null,
+    "problems": [],
+    "detectors": {
+     "definition": false,
+     "count": false,
+     "rank": true,
+     "any": true
+    },
+    "supports": [
+     {
+      "node": "N1",
+      "ux": false,
+      "uy": true,
+      "rz": true
+     },
+     {
+      "node": "N4",
+      "ux": false,
+      "uy": true,
+      "rz": true
+     }
+    ],
+    "candidate_repairs": [
+     {
+      "type": "change_support",
+      "nodes": [
+       "N1"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "change_support",
+      "nodes": [
+       "N1"
+      ],
+      "support": "fixed"
+     },
+     {
+      "type": "change_support",
+      "nodes": [
+       "N4"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "change_support",
+      "nodes": [
+       "N4"
+      ],
+      "support": "fixed"
+     },
+     {
+      "type": "change_support",
+      "nodes": [
+       "N1",
+       "N4"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "change_support",
+      "nodes": [
+       "N1",
+       "N4"
+      ],
+      "support": "fixed"
+     },
+     {
+      "type": "ask_engineer"
+     }
+    ]
+   },
+   "repairs_that_pass_the_detectors": 6,
+   "truth": {
+    "intended_model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": 9290.0,
+       "I_mm4": 113000000.0
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": 7610.0,
+       "I_mm4": 216000000.0
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": 9290.0,
+       "I_mm4": 113000000.0
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "expected_outcome": "repair",
+    "expected_repair": {
+     "type": "change_support",
+     "nodes": [
+      "N1",
+      "N4"
+     ],
+     "support": "fixed"
+    }
+   }
+  },
+  {
+   "id": "T10-03",
+   "fault_type": "F4",
+   "fault": "the horizontal load at N2 acts to the left",
+   "request": "Portal frame, one bay of 6 m, columns 4 m high, W250x73, fixed bases, beam W410x60. Factored loads: 40 kN wind at the top of the left column, blowing from the left, so it pushes the frame to the right; 24 kN/m gravity on the beam.",
+   "sketch": "sketches/sketch_02_portal_frame.png",
+   "faulty_model": {
+    "nodes": [
+     {
+      "id": "N1",
+      "x_m": 0.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N2",
+      "x_m": 0.0,
+      "y_m": 4.0
+     },
+     {
+      "id": "N3",
+      "x_m": 6.0,
+      "y_m": 4.0
+     },
+     {
+      "id": "N4",
+      "x_m": 6.0,
+      "y_m": 0.0
+     }
+    ],
+    "members": [
+     {
+      "id": "C1",
+      "start": "N1",
+      "end": "N2",
+      "section": "W250x73",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     },
+     {
+      "id": "B1",
+      "start": "N2",
+      "end": "N3",
+      "section": "W410x60",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     },
+     {
+      "id": "C2",
+      "start": "N4",
+      "end": "N3",
+      "section": "W250x73",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     }
+    ],
+    "supports": [
+     {
+      "node": "N1",
+      "ux": true,
+      "uy": true,
+      "rz": true
+     },
+     {
+      "node": "N4",
+      "ux": true,
+      "uy": true,
+      "rz": true
+     }
+    ],
+    "node_loads": [
+     {
+      "node": "N2",
+      "fx_kN": -40.0,
+      "fy_kN": 0,
+      "mz_kNm": 0
+     }
+    ],
+    "member_loads": [
+     {
+      "member": "B1",
+      "w_kN_m": 24.0
+     }
+    ],
+    "E_MPa": 200000
+   },
+   "diagnosis": {
+    "stable": true,
+    "free_directions": 6,
+    "rank": 6,
+    "restrained_directions": 6,
+    "connected_parts": [
+     [
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+     ]
+    ],
+    "untouched_nodes": [],
+    "close_node_pairs": [],
+    "free_motions": [],
+    "moving_nodes": [],
+    "summary": "Stable: the stiffness matrix has full rank (6 of 6).",
+    "ill_conditioned": false,
+    "cannot_assemble": null,
+    "problems": [],
+    "detectors": {
+     "definition": false,
+     "count": false,
+     "rank": false,
+     "any": false
+    },
+    "supports": [
+     {
+      "node": "N1",
+      "ux": true,
+      "uy": true,
+      "rz": true
+     },
+     {
+      "node": "N4",
+      "ux": true,
+      "uy": true,
+      "rz": true
+     }
+    ],
+    "candidate_repairs": [
+     {
+      "type": "flip_load",
+      "node": "N2"
+     },
+     {
+      "type": "flip_load",
+      "member": "B1"
+     },
+     {
+      "type": "ask_engineer"
+     }
+    ]
+   },
+   "repairs_that_pass_the_detectors": 2,
+   "truth": {
+    "intended_model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "expected_outcome": "repair",
+    "expected_repair": {
+     "type": "flip_load",
+     "node": "N2"
+    }
+   }
+  },
+  {
+   "id": "T10-04",
+   "fault_type": "duplicated_node",
+   "fault": "the top of the right column was entered twice; the beam ends at the second copy",
+   "request": "Portal frame for the wider dock: one bay of 8 m, columns 4 m high, W250x73, both bases fixed, beam W410x60 rigidly connected to both column tops. Factored loads: 40 kN horizontal at the top of the left column, to the right, and 24 kN/m gravity on the beam.",
+   "sketch": "to be drawn",
+   "faulty_model": {
+    "nodes": [
+     {
+      "id": "N1",
+      "x_m": 0.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N2",
+      "x_m": 0.0,
+      "y_m": 4.0
+     },
+     {
+      "id": "N3",
+      "x_m": 8.0,
+      "y_m": 4.0
+     },
+     {
+      "id": "N4",
+      "x_m": 8.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N5",
+      "x_m": 8.0,
+      "y_m": 4.0
+     }
+    ],
+    "members": [
+     {
+      "id": "C1",
+      "start": "N1",
+      "end": "N2",
+      "section": "W250x73",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     },
+     {
+      "id": "B1",
+      "start": "N2",
+      "end": "N5",
+      "section": "W410x60",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     },
+     {
+      "id": "C2",
+      "start": "N4",
+      "end": "N3",
+      "section": "W250x73",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     }
+    ],
+    "supports": [
+     {
+      "node": "N1",
+      "ux": true,
+      "uy": true,
+      "rz": true
+     },
+     {
+      "node": "N4",
+      "ux": true,
+      "uy": true,
+      "rz": true
+     }
+    ],
+    "node_loads": [
+     {
+      "node": "N2",
+      "fx_kN": 40.0,
+      "fy_kN": 0,
+      "mz_kNm": 0
+     }
+    ],
+    "member_loads": [
+     {
+      "member": "B1",
+      "w_kN_m": 24.0
+     }
+    ],
+    "E_MPa": 200000
+   },
+   "diagnosis": {
+    "stable": true,
+    "free_directions": 9,
+    "rank": 9,
+    "restrained_directions": 6,
+    "connected_parts": [
+     [
+      "N1",
+      "N2",
+      "N5"
+     ],
+     [
+      "N3",
+      "N4"
+     ]
+    ],
+    "untouched_nodes": [],
+    "close_node_pairs": [
+     [
+      "N3",
+      "N5"
+     ]
+    ],
+    "free_motions": [],
+    "moving_nodes": [],
+    "summary": "Stable: the stiffness matrix has full rank (9 of 9).",
+    "ill_conditioned": false,
+    "cannot_assemble": null,
+    "problems": [
+     "Nodes N3 and N5 are at the same place.",
+     "Not connected to the rest of the model: N3, N4."
+    ],
+    "detectors": {
+     "definition": true,
+     "count": false,
+     "rank": false,
+     "any": true
+    },
+    "supports": [
+     {
+      "node": "N1",
+      "ux": true,
+      "uy": true,
+      "rz": true
+     },
+     {
+      "node": "N4",
+      "ux": true,
+      "uy": true,
+      "rz": true
+     }
+    ],
+    "candidate_repairs": [
+     {
+      "type": "merge_nodes",
+      "keep": "N3",
+      "remove": "N5"
+     },
+     {
+      "type": "ask_engineer"
+     }
+    ]
+   },
+   "repairs_that_pass_the_detectors": 1,
+   "truth": {
+    "intended_model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 8.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 8.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "expected_outcome": "repair",
+    "expected_repair": {
+     "type": "merge_nodes",
+     "keep": "N3",
+     "remove": "N5"
+    }
+   }
+  },
+  {
+   "id": "T10-05",
+   "fault_type": "F5",
+   "fault": "the three bases hold the vertical direction only",
+   "request": "Two-bay frame for the storage annex, one story. Bays of 6 m, columns 4 m high, W250x73, on pad footings (base detail still with the geotech, not decided yet). Beams W410x60. Factored loads: 40 kN horizontal at the top of the left column, to the right, and 24 kN/m gravity on both beams.",
+   "sketch": "to be drawn",
+   "faulty_model": {
+    "nodes": [
+     {
+      "id": "N00",
+      "x_m": 0.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N01",
+      "x_m": 0.0,
+      "y_m": 4.0
+     },
+     {
+      "id": "N10",
+      "x_m": 6.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N11",
+      "x_m": 6.0,
+      "y_m": 4.0
+     },
+     {
+      "id": "N20",
+      "x_m": 12.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N21",
+      "x_m": 12.0,
+      "y_m": 4.0
+     }
+    ],
+    "members": [
+     {
+      "id": "C01",
+      "start": "N00",
+      "end": "N01",
+      "section": "W250x73",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     },
+     {
+      "id": "C11",
+      "start": "N10",
+      "end": "N11",
+      "section": "W250x73",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     },
+     {
+      "id": "C21",
+      "start": "N20",
+      "end": "N21",
+      "section": "W250x73",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     },
+     {
+      "id": "B11",
+      "start": "N01",
+      "end": "N11",
+      "section": "W410x60",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     },
+     {
+      "id": "B21",
+      "start": "N11",
+      "end": "N21",
+      "section": "W410x60",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     }
+    ],
+    "supports": [
+     {
+      "node": "N00",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     },
+     {
+      "node": "N10",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     },
+     {
+      "node": "N20",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     }
+    ],
+    "node_loads": [
+     {
+      "node": "N01",
+      "fx_kN": 40.0,
+      "fy_kN": 0,
+      "mz_kNm": 0
+     }
+    ],
+    "member_loads": [
+     {
+      "member": "B11",
+      "w_kN_m": 24.0
+     },
+     {
+      "member": "B21",
+      "w_kN_m": 24.0
+     }
+    ],
+    "E_MPa": 200000
+   },
+   "diagnosis": {
+    "stable": false,
+    "free_directions": 15,
+    "rank": 14,
+    "restrained_directions": 3,
+    "connected_parts": [
+     [
+      "N00",
+      "N01",
+      "N10",
+      "N11",
+      "N20",
+      "N21"
+     ]
+    ],
+    "untouched_nodes": [],
+    "close_node_pairs": [],
+    "free_motions": [
+     "The whole model can slide horizontally (in x): no support stops it. Nodes that move: N00: ux; N01: ux; N10: ux; N11: ux; N20: ux; N21: ux."
+    ],
+    "moving_nodes": [
+     "N00: ux",
+     "N01: ux",
+     "N10: ux",
+     "N11: ux",
+     "N20: ux",
+     "N21: ux"
+    ],
+    "summary": "Unstable model: the stiffness matrix has rank 14 for 15 free directions, with 3 restrained directions. The whole model can slide horizontally (in x): no support stops it. Nodes that move: N00: ux; N01: ux; N10: ux; N11: ux; N20: ux; N21: ux.",
+    "ill_conditioned": true,
+    "cannot_assemble": null,
+    "problems": [],
+    "detectors": {
+     "definition": false,
+     "count": false,
+     "rank": true,
+     "any": true
+    },
+    "supports": [
+     {
+      "node": "N00",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     },
+     {
+      "node": "N10",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     },
+     {
+      "node": "N20",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     }
+    ],
+    "candidate_repairs": [
+     {
+      "type": "change_support",
+      "nodes": [
+       "N00"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "change_support",
+      "nodes": [
+       "N00"
+      ],
+      "support": "fixed"
+     },
+     {
+      "type": "change_support",
+      "nodes": [
+       "N10"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "change_support",
+      "nodes": [
+       "N10"
+      ],
+      "support": "fixed"
+     },
+     {
+      "type": "change_support",
+      "nodes": [
+       "N20"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "change_support",
+      "nodes": [
+       "N20"
+      ],
+      "support": "fixed"
+     },
+     {
+      "type": "change_support",
+      "nodes": [
+       "N00",
+       "N10",
+       "N20"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "change_support",
+      "nodes": [
+       "N00",
+       "N10",
+       "N20"
+      ],
+      "support": "fixed"
+     },
+     {
+      "type": "ask_engineer"
+     }
+    ]
+   },
+   "repairs_that_pass_the_detectors": 8,
+   "truth": {
+    "intended_model": {
+     "nodes": [
+      {
+       "id": "N00",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N01",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N10",
+       "x_m": 6.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N11",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N20",
+       "x_m": 12.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N21",
+       "x_m": 12.0,
+       "y_m": 4.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C01",
+       "start": "N00",
+       "end": "N01",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C11",
+       "start": "N10",
+       "end": "N11",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C21",
+       "start": "N20",
+       "end": "N21",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B11",
+       "start": "N01",
+       "end": "N11",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B21",
+       "start": "N11",
+       "end": "N21",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N00",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N10",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N20",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N01",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B11",
+       "w_kN_m": 24.0
+      },
+      {
+       "member": "B21",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "expected_outcome": "ask_engineer",
+    "expected_repair": {
+     "type": "ask_engineer"
+    },
+    "engineer_answer": "Pinned bases at all three columns.",
+    "repair_after_answer": {
+     "type": "change_support",
+     "nodes": [
+      "N00",
+      "N10",
+      "N20"
+     ],
+     "support": "pin"
+    }
+   }
+  }
+ ],
+ "test": [
+  {
+   "id": "T10-06",
+   "fault_type": "F2",
+   "fault": "the diagonal N2-N5 is missing",
+   "request": "Warren truss, joints in meters: N1 (0, 0), N2 (4, 0), N3 (8, 0) on the bottom chord, N4 (2, 3) and N5 (6, 3) on the top chord. Bottom chord N1-N2 and N2-N3, top chord N4-N5, diagonals N1-N4, N4-N2, N2-N5, N5-N3. All members are pin-ended bars of 2000 mm2. Two loads: 40 kN downward at N4 and 40 kN downward at N5. Pin at N1, roller at N3.",
+   "sketch": "to be drawn",
+   "faulty_model": {
+    "nodes": [
+     {
+      "id": "N1",
+      "x_m": 0.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N2",
+      "x_m": 4.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N3",
+      "x_m": 8.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N4",
+      "x_m": 2.0,
+      "y_m": 3.0
+     },
+     {
+      "id": "N5",
+      "x_m": 6.0,
+      "y_m": 3.0
+     }
+    ],
+    "members": [
+     {
+      "id": "N1-N2",
+      "start": "N1",
+      "end": "N2",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N2-N3",
+      "start": "N2",
+      "end": "N3",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N4-N5",
+      "start": "N4",
+      "end": "N5",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N1-N4",
+      "start": "N1",
+      "end": "N4",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N4-N2",
+      "start": "N4",
+      "end": "N2",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N5-N3",
+      "start": "N5",
+      "end": "N3",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     }
+    ],
+    "supports": [
+     {
+      "node": "N1",
+      "ux": true,
+      "uy": true,
+      "rz": false
+     },
+     {
+      "node": "N3",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     }
+    ],
+    "node_loads": [
+     {
+      "node": "N4",
+      "fx_kN": 0.0,
+      "fy_kN": -40.0,
+      "mz_kNm": 0
+     },
+     {
+      "node": "N5",
+      "fx_kN": 0.0,
+      "fy_kN": -40.0,
+      "mz_kNm": 0
+     }
+    ],
+    "member_loads": [],
+    "E_MPa": 200000
+   },
+   "diagnosis": {
+    "stable": false,
+    "free_directions": 7,
+    "rank": 6,
+    "restrained_directions": 3,
+    "connected_parts": [
+     [
+      "N1",
+      "N2",
+      "N3",
+      "N4",
+      "N5"
+     ]
+    ],
+    "untouched_nodes": [],
+    "close_node_pairs": [],
+    "free_motions": [
+     "A part of the model moves as a mechanism: N2: uy; N4: ux, uy; N5: ux, uy."
+    ],
+    "moving_nodes": [
+     "N2: uy",
+     "N4: ux, uy",
+     "N5: ux, uy"
+    ],
+    "summary": "Unstable model: the stiffness matrix has rank 6 for 7 free directions, with 3 restrained directions. A part of the model moves as a mechanism: N2: uy; N4: ux, uy; N5: ux, uy.",
+    "ill_conditioned": true,
+    "cannot_assemble": null,
+    "problems": [],
+    "detectors": {
+     "definition": false,
+     "count": false,
+     "rank": true,
+     "any": true
+    },
+    "supports": [
+     {
+      "node": "N1",
+      "ux": true,
+      "uy": true,
+      "rz": false
+     },
+     {
+      "node": "N3",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     }
+    ],
+    "candidate_repairs": [
+     {
+      "type": "add_support",
+      "nodes": [
+       "N2"
+      ],
+      "support": "roller"
+     },
+     {
+      "type": "add_support",
+      "nodes": [
+       "N2"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "add_member",
+      "start": "N2",
+      "end": "N5",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0
+     },
+     {
+      "type": "add_member",
+      "start": "N1",
+      "end": "N5",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0
+     },
+     {
+      "type": "add_member",
+      "start": "N3",
+      "end": "N4",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0
+     },
+     {
+      "type": "ask_engineer"
+     }
+    ]
+   },
+   "repairs_that_pass_the_detectors": 5,
+   "truth": {
+    "intended_model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 4.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N3",
+       "x_m": 8.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N4",
+       "x_m": 2.0,
+       "y_m": 3.0
+      },
+      {
+       "id": "N5",
+       "x_m": 6.0,
+       "y_m": 3.0
+      }
+     ],
+     "members": [
+      {
+       "id": "N1-N2",
+       "start": "N1",
+       "end": "N2",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N2-N3",
+       "start": "N2",
+       "end": "N3",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N4-N5",
+       "start": "N4",
+       "end": "N5",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N1-N4",
+       "start": "N1",
+       "end": "N4",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N4-N2",
+       "start": "N4",
+       "end": "N2",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N2-N5",
+       "start": "N2",
+       "end": "N5",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N5-N3",
+       "start": "N5",
+       "end": "N3",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N3",
+       "ux": false,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N4",
+       "fx_kN": 0.0,
+       "fy_kN": -40.0,
+       "mz_kNm": 0
+      },
+      {
+       "node": "N5",
+       "fx_kN": 0.0,
+       "fy_kN": -40.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [],
+     "E_MPa": 200000
+    },
+    "expected_outcome": "repair",
+    "expected_repair": {
+     "type": "add_member",
+     "start": "N2",
+     "end": "N5",
+     "section": "BAR-2000",
+     "kind": "truss",
+     "A_mm2": 2000.0
+    }
+   }
+  },
+  {
+   "id": "T10-07",
+   "fault_type": "F3",
+   "fault": "the pin at N1 was entered as a roller",
+   "request": "Warren truss, joints in meters: N1 (0, 0), N2 (4, 0), N3 (8, 0) on the bottom chord, N4 (2, 3) and N5 (6, 3) on the top chord. Bottom chord N1-N2 and N2-N3, top chord N4-N5, diagonals N1-N4, N4-N2, N2-N5, N5-N3. All members are pin-ended bars of 2000 mm2. One load: 60 kN downward at N2. Pin at N1, roller at N3.",
+   "sketch": "to be drawn",
+   "faulty_model": {
+    "nodes": [
+     {
+      "id": "N1",
+      "x_m": 0.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N2",
+      "x_m": 4.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N3",
+      "x_m": 8.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N4",
+      "x_m": 2.0,
+      "y_m": 3.0
+     },
+     {
+      "id": "N5",
+      "x_m": 6.0,
+      "y_m": 3.0
+     }
+    ],
+    "members": [
+     {
+      "id": "N1-N2",
+      "start": "N1",
+      "end": "N2",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N2-N3",
+      "start": "N2",
+      "end": "N3",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N4-N5",
+      "start": "N4",
+      "end": "N5",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N1-N4",
+      "start": "N1",
+      "end": "N4",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N4-N2",
+      "start": "N4",
+      "end": "N2",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N2-N5",
+      "start": "N2",
+      "end": "N5",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N5-N3",
+      "start": "N5",
+      "end": "N3",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     }
+    ],
+    "supports": [
+     {
+      "node": "N1",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     },
+     {
+      "node": "N3",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     }
+    ],
+    "node_loads": [
+     {
+      "node": "N2",
+      "fx_kN": 0.0,
+      "fy_kN": -60.0,
+      "mz_kNm": 0
+     }
+    ],
+    "member_loads": [],
+    "E_MPa": 200000
+   },
+   "diagnosis": {
+    "stable": false,
+    "free_directions": 8,
+    "rank": 7,
+    "restrained_directions": 2,
+    "connected_parts": [
+     [
+      "N1",
+      "N2",
+      "N3",
+      "N4",
+      "N5"
+     ]
+    ],
+    "untouched_nodes": [],
+    "close_node_pairs": [],
+    "free_motions": [
+     "The whole model can slide horizontally (in x): no support stops it. Nodes that move: N1: ux; N2: ux; N3: ux; N4: ux; N5: ux."
+    ],
+    "moving_nodes": [
+     "N1: ux",
+     "N2: ux",
+     "N3: ux",
+     "N4: ux",
+     "N5: ux"
+    ],
+    "summary": "Unstable model: the stiffness matrix has rank 7 for 8 free directions, with 2 restrained directions. The whole model can slide horizontally (in x): no support stops it. Nodes that move: N1: ux; N2: ux; N3: ux; N4: ux; N5: ux.",
+    "ill_conditioned": true,
+    "cannot_assemble": null,
+    "problems": [
+     "Only 2 restrained directions: a plane structure needs at least three to be stable."
+    ],
+    "detectors": {
+     "definition": false,
+     "count": true,
+     "rank": true,
+     "any": true
+    },
+    "supports": [
+     {
+      "node": "N1",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     },
+     {
+      "node": "N3",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     }
+    ],
+    "candidate_repairs": [
+     {
+      "type": "change_support",
+      "nodes": [
+       "N1"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "change_support",
+      "nodes": [
+       "N3"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "change_support",
+      "nodes": [
+       "N1",
+       "N3"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "add_support",
+      "nodes": [
+       "N2"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "ask_engineer"
+     }
+    ]
+   },
+   "repairs_that_pass_the_detectors": 4,
+   "truth": {
+    "intended_model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 4.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N3",
+       "x_m": 8.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N4",
+       "x_m": 2.0,
+       "y_m": 3.0
+      },
+      {
+       "id": "N5",
+       "x_m": 6.0,
+       "y_m": 3.0
+      }
+     ],
+     "members": [
+      {
+       "id": "N1-N2",
+       "start": "N1",
+       "end": "N2",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N2-N3",
+       "start": "N2",
+       "end": "N3",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N4-N5",
+       "start": "N4",
+       "end": "N5",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N1-N4",
+       "start": "N1",
+       "end": "N4",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N4-N2",
+       "start": "N4",
+       "end": "N2",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N2-N5",
+       "start": "N2",
+       "end": "N5",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N5-N3",
+       "start": "N5",
+       "end": "N3",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N3",
+       "ux": false,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 0.0,
+       "fy_kN": -60.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [],
+     "E_MPa": 200000
+    },
+    "expected_outcome": "repair",
+    "expected_repair": {
+     "type": "change_support",
+     "nodes": [
+      "N1"
+     ],
+     "support": "pin"
+    }
+   }
+  },
+  {
+   "id": "T10-08",
+   "fault_type": "F3",
+   "fault": "the pin at N3 was entered as a roller",
+   "request": "Warren truss, joints in meters: N1 (0, 0), N2 (4, 0), N3 (8, 0) on the bottom chord, N4 (2, 3) and N5 (6, 3) on the top chord. Bottom chord N1-N2 and N2-N3, top chord N4-N5, diagonals N1-N4, N4-N2, N2-N5, N5-N3. All members are pin-ended bars of 2000 mm2. Loads: 100 kN downward at N2 and 25 kN horizontal at N4, acting to the right. Note the bearings: the fixed bearing (pin) is at the right end, N3, and the sliding bearing (roller) is at the left end, N1.",
+   "sketch": "to be drawn",
+   "faulty_model": {
+    "nodes": [
+     {
+      "id": "N1",
+      "x_m": 0.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N2",
+      "x_m": 4.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N3",
+      "x_m": 8.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N4",
+      "x_m": 2.0,
+      "y_m": 3.0
+     },
+     {
+      "id": "N5",
+      "x_m": 6.0,
+      "y_m": 3.0
+     }
+    ],
+    "members": [
+     {
+      "id": "N1-N2",
+      "start": "N1",
+      "end": "N2",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N2-N3",
+      "start": "N2",
+      "end": "N3",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N4-N5",
+      "start": "N4",
+      "end": "N5",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N1-N4",
+      "start": "N1",
+      "end": "N4",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N4-N2",
+      "start": "N4",
+      "end": "N2",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N2-N5",
+      "start": "N2",
+      "end": "N5",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N5-N3",
+      "start": "N5",
+      "end": "N3",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     }
+    ],
+    "supports": [
+     {
+      "node": "N1",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     },
+     {
+      "node": "N3",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     }
+    ],
+    "node_loads": [
+     {
+      "node": "N2",
+      "fx_kN": 0.0,
+      "fy_kN": -100.0,
+      "mz_kNm": 0
+     },
+     {
+      "node": "N4",
+      "fx_kN": 25.0,
+      "fy_kN": 0.0,
+      "mz_kNm": 0
+     }
+    ],
+    "member_loads": [],
+    "E_MPa": 200000
+   },
+   "diagnosis": {
+    "stable": false,
+    "free_directions": 8,
+    "rank": 7,
+    "restrained_directions": 2,
+    "connected_parts": [
+     [
+      "N1",
+      "N2",
+      "N3",
+      "N4",
+      "N5"
+     ]
+    ],
+    "untouched_nodes": [],
+    "close_node_pairs": [],
+    "free_motions": [
+     "The whole model can slide horizontally (in x): no support stops it. Nodes that move: N1: ux; N2: ux; N3: ux; N4: ux; N5: ux."
+    ],
+    "moving_nodes": [
+     "N1: ux",
+     "N2: ux",
+     "N3: ux",
+     "N4: ux",
+     "N5: ux"
+    ],
+    "summary": "Unstable model: the stiffness matrix has rank 7 for 8 free directions, with 2 restrained directions. The whole model can slide horizontally (in x): no support stops it. Nodes that move: N1: ux; N2: ux; N3: ux; N4: ux; N5: ux.",
+    "ill_conditioned": true,
+    "cannot_assemble": null,
+    "problems": [
+     "Only 2 restrained directions: a plane structure needs at least three to be stable."
+    ],
+    "detectors": {
+     "definition": false,
+     "count": true,
+     "rank": true,
+     "any": true
+    },
+    "supports": [
+     {
+      "node": "N1",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     },
+     {
+      "node": "N3",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     }
+    ],
+    "candidate_repairs": [
+     {
+      "type": "change_support",
+      "nodes": [
+       "N1"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "change_support",
+      "nodes": [
+       "N3"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "change_support",
+      "nodes": [
+       "N1",
+       "N3"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "add_support",
+      "nodes": [
+       "N2"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "ask_engineer"
+     }
+    ]
+   },
+   "repairs_that_pass_the_detectors": 4,
+   "truth": {
+    "intended_model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 4.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N3",
+       "x_m": 8.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N4",
+       "x_m": 2.0,
+       "y_m": 3.0
+      },
+      {
+       "id": "N5",
+       "x_m": 6.0,
+       "y_m": 3.0
+      }
+     ],
+     "members": [
+      {
+       "id": "N1-N2",
+       "start": "N1",
+       "end": "N2",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N2-N3",
+       "start": "N2",
+       "end": "N3",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N4-N5",
+       "start": "N4",
+       "end": "N5",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N1-N4",
+       "start": "N1",
+       "end": "N4",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N4-N2",
+       "start": "N4",
+       "end": "N2",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N2-N5",
+       "start": "N2",
+       "end": "N5",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N5-N3",
+       "start": "N5",
+       "end": "N3",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": false,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N3",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 0.0,
+       "fy_kN": -100.0,
+       "mz_kNm": 0
+      },
+      {
+       "node": "N4",
+       "fx_kN": 25.0,
+       "fy_kN": 0.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [],
+     "E_MPa": 200000
+    },
+    "expected_outcome": "repair",
+    "expected_repair": {
+     "type": "change_support",
+     "nodes": [
+      "N3"
+     ],
+     "support": "pin"
+    }
+   }
+  },
+  {
+   "id": "T10-09",
+   "fault_type": "F1",
+   "fault": "the support at the right base N4 is missing",
+   "request": "Portal frame, one bay of 6 m, columns 4 m high, W250x73, beam W410x60. Both column bases are pinned. Factored loads: 40 kN horizontal at the top of the left column, to the right, and 24 kN/m gravity on the beam.",
+   "sketch": "sketches/sketch_04_portal_pinned.png",
+   "faulty_model": {
+    "nodes": [
+     {
+      "id": "N1",
+      "x_m": 0.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N2",
+      "x_m": 0.0,
+      "y_m": 4.0
+     },
+     {
+      "id": "N3",
+      "x_m": 6.0,
+      "y_m": 4.0
+     },
+     {
+      "id": "N4",
+      "x_m": 6.0,
+      "y_m": 0.0
+     }
+    ],
+    "members": [
+     {
+      "id": "C1",
+      "start": "N1",
+      "end": "N2",
+      "section": "W250x73",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     },
+     {
+      "id": "B1",
+      "start": "N2",
+      "end": "N3",
+      "section": "W410x60",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     },
+     {
+      "id": "C2",
+      "start": "N4",
+      "end": "N3",
+      "section": "W250x73",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     }
+    ],
+    "supports": [
+     {
+      "node": "N1",
+      "ux": true,
+      "uy": true,
+      "rz": false
+     }
+    ],
+    "node_loads": [
+     {
+      "node": "N2",
+      "fx_kN": 40.0,
+      "fy_kN": 0,
+      "mz_kNm": 0
+     }
+    ],
+    "member_loads": [
+     {
+      "member": "B1",
+      "w_kN_m": 24.0
+     }
+    ],
+    "E_MPa": 200000
+   },
+   "diagnosis": {
+    "stable": false,
+    "free_directions": 10,
+    "rank": 9,
+    "restrained_directions": 2,
+    "connected_parts": [
+     [
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+     ]
+    ],
+    "untouched_nodes": [],
+    "close_node_pairs": [],
+    "free_motions": [
+     "The whole model can rotate about node N1: no support stops it. Nodes that move: N1: rz; N2: ux, rz; N3: ux, uy, rz; N4: uy, rz."
+    ],
+    "moving_nodes": [
+     "N1: rz",
+     "N2: ux, rz",
+     "N3: ux, uy, rz",
+     "N4: uy, rz"
+    ],
+    "summary": "Unstable model: the stiffness matrix has rank 9 for 10 free directions, with 2 restrained directions. The whole model can rotate about node N1: no support stops it. Nodes that move: N1: rz; N2: ux, rz; N3: ux, uy, rz; N4: uy, rz.",
+    "ill_conditioned": true,
+    "cannot_assemble": null,
+    "problems": [
+     "Only 2 restrained directions: a plane structure needs at least three to be stable."
+    ],
+    "detectors": {
+     "definition": false,
+     "count": true,
+     "rank": true,
+     "any": true
+    },
+    "supports": [
+     {
+      "node": "N1",
+      "ux": true,
+      "uy": true,
+      "rz": false
+     }
+    ],
+    "candidate_repairs": [
+     {
+      "type": "change_support",
+      "nodes": [
+       "N1"
+      ],
+      "support": "fixed"
+     },
+     {
+      "type": "add_support",
+      "nodes": [
+       "N4"
+      ],
+      "support": "roller"
+     },
+     {
+      "type": "add_support",
+      "nodes": [
+       "N4"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "add_support",
+      "nodes": [
+       "N4"
+      ],
+      "support": "fixed"
+     },
+     {
+      "type": "ask_engineer"
+     }
+    ]
+   },
+   "repairs_that_pass_the_detectors": 4,
+   "truth": {
+    "intended_model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "expected_outcome": "repair",
+    "expected_repair": {
+     "type": "add_support",
+     "nodes": [
+      "N4"
+     ],
+     "support": "pin"
+    }
+   }
+  },
+  {
+   "id": "T10-10",
+   "fault_type": "F1",
+   "fault": "the fixed support at the wall end N1 is missing",
+   "request": "Cantilever bracket: a W410x46, 3 m long, built into the concrete wall at its left end (N1) and free at the right end (N2). One load: 10 kN downward at the free end.",
+   "sketch": "sketches/sketch_07_cantilever.png",
+   "faulty_model": {
+    "nodes": [
+     {
+      "id": "N1",
+      "x_m": 0.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N2",
+      "x_m": 3.0,
+      "y_m": 0.0
+     }
+    ],
+    "members": [
+     {
+      "id": "B1",
+      "start": "N1",
+      "end": "N2",
+      "section": "W410x46",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     }
+    ],
+    "supports": [],
+    "node_loads": [
+     {
+      "node": "N2",
+      "fx_kN": 0.0,
+      "fy_kN": -10.0,
+      "mz_kNm": 0
+     }
+    ],
+    "member_loads": [],
+    "E_MPa": 200000
+   },
+   "diagnosis": {
+    "stable": false,
+    "free_directions": 6,
+    "rank": 3,
+    "restrained_directions": 0,
+    "connected_parts": [
+     [
+      "N1",
+      "N2"
+     ]
+    ],
+    "untouched_nodes": [],
+    "close_node_pairs": [],
+    "free_motions": [
+     "The whole model can rotate about the point x = 7.34 m, y = 1.12 m. Nodes that move: N1: ux, uy, rz; N2: ux, uy, rz.",
+     "The whole model can rotate about the point x = -0.00 m, y = 0.11 m. Nodes that move: N1: ux, rz; N2: ux, uy, rz.",
+     "The whole model can rotate about the point x = 3.78 m, y = -0.58 m. Nodes that move: N1: ux, uy, rz; N2: ux, uy, rz."
+    ],
+    "moving_nodes": [
+     "N1: ux, uy, rz",
+     "N2: ux, uy, rz",
+     "N1: ux, rz"
+    ],
+    "summary": "Unstable model: the stiffness matrix has rank 3 for 6 free directions, with 0 restrained directions. The whole model can rotate about the point x = 7.34 m, y = 1.12 m. Nodes that move: N1: ux, uy, rz; N2: ux, uy, rz. The whole model can rotate about the point x = -0.00 m, y = 0.11 m. Nodes that move: N1: ux, rz; N2: ux, uy, rz. The whole model can rotate about the point x = 3.78 m, y = -0.58 m. Nodes that move: N1: ux, uy, rz; N2: ux, uy, rz. Any combination of these motions is also possible.",
+    "ill_conditioned": true,
+    "cannot_assemble": null,
+    "problems": [
+     "Only 0 restrained directions: a plane structure needs at least three to be stable."
+    ],
+    "detectors": {
+     "definition": false,
+     "count": true,
+     "rank": true,
+     "any": true
+    },
+    "supports": [],
+    "candidate_repairs": [
+     {
+      "type": "add_support",
+      "nodes": [
+       "N1"
+      ],
+      "support": "fixed"
+     },
+     {
+      "type": "add_support",
+      "nodes": [
+       "N2"
+      ],
+      "support": "fixed"
+     },
+     {
+      "type": "ask_engineer"
+     }
+    ]
+   },
+   "repairs_that_pass_the_detectors": 2,
+   "truth": {
+    "intended_model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 3.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "B1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W410x46",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 0.0,
+       "fy_kN": -10.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [],
+     "E_MPa": 200000
+    },
+    "expected_outcome": "repair",
+    "expected_repair": {
+     "type": "add_support",
+     "nodes": [
+      "N1"
+     ],
+     "support": "fixed"
+    }
+   }
+  },
+  {
+   "id": "T10-11",
+   "fault_type": "F4",
+   "fault": "the load on the beam acts upward",
+   "request": "Floor beam B1, a W360x45, simply supported, 6 m span, pin at the left end and roller at the right. It carries 20 kN/m of factored floor load (gravity).",
+   "sketch": "to be drawn",
+   "faulty_model": {
+    "nodes": [
+     {
+      "id": "N1",
+      "x_m": 0.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N2",
+      "x_m": 6.0,
+      "y_m": 0.0
+     }
+    ],
+    "members": [
+     {
+      "id": "B1",
+      "start": "N1",
+      "end": "N2",
+      "section": "W360x45",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     }
+    ],
+    "supports": [
+     {
+      "node": "N1",
+      "ux": true,
+      "uy": true,
+      "rz": false
+     },
+     {
+      "node": "N2",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     }
+    ],
+    "node_loads": [],
+    "member_loads": [
+     {
+      "member": "B1",
+      "w_kN_m": -20.0
+     }
+    ],
+    "E_MPa": 200000
+   },
+   "diagnosis": {
+    "stable": true,
+    "free_directions": 3,
+    "rank": 3,
+    "restrained_directions": 3,
+    "connected_parts": [
+     [
+      "N1",
+      "N2"
+     ]
+    ],
+    "untouched_nodes": [],
+    "close_node_pairs": [],
+    "free_motions": [],
+    "moving_nodes": [],
+    "summary": "Stable: the stiffness matrix has full rank (3 of 3).",
+    "ill_conditioned": false,
+    "cannot_assemble": null,
+    "problems": [],
+    "detectors": {
+     "definition": false,
+     "count": false,
+     "rank": false,
+     "any": false
+    },
+    "supports": [
+     {
+      "node": "N1",
+      "ux": true,
+      "uy": true,
+      "rz": false
+     },
+     {
+      "node": "N2",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     }
+    ],
+    "candidate_repairs": [
+     {
+      "type": "flip_load",
+      "member": "B1"
+     },
+     {
+      "type": "ask_engineer"
+     }
+    ]
+   },
+   "repairs_that_pass_the_detectors": 1,
+   "truth": {
+    "intended_model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "B1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W360x45",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N2",
+       "ux": false,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 20.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "expected_outcome": "repair",
+    "expected_repair": {
+     "type": "flip_load",
+     "member": "B1"
+    }
+   }
+  },
+  {
+   "id": "T10-12",
+   "fault_type": "zero_section",
+   "fault": "the beam of the second bay has a moment of inertia of zero",
+   "request": "Two-bay frame, one story. Bays of 6 m, columns 4 m high, W250x73, all three bases fixed. Both beams W410x60. Factored loads: 40 kN horizontal at the top of the left column, to the right, and 24 kN/m gravity on both beams.",
+   "sketch": "sketches/sketch_05_two_bay_frame.png",
+   "faulty_model": {
+    "nodes": [
+     {
+      "id": "N00",
+      "x_m": 0.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N01",
+      "x_m": 0.0,
+      "y_m": 4.0
+     },
+     {
+      "id": "N10",
+      "x_m": 6.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N11",
+      "x_m": 6.0,
+      "y_m": 4.0
+     },
+     {
+      "id": "N20",
+      "x_m": 12.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N21",
+      "x_m": 12.0,
+      "y_m": 4.0
+     }
+    ],
+    "members": [
+     {
+      "id": "C01",
+      "start": "N00",
+      "end": "N01",
+      "section": "W250x73",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     },
+     {
+      "id": "C11",
+      "start": "N10",
+      "end": "N11",
+      "section": "W250x73",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     },
+     {
+      "id": "C21",
+      "start": "N20",
+      "end": "N21",
+      "section": "W250x73",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     },
+     {
+      "id": "B11",
+      "start": "N01",
+      "end": "N11",
+      "section": "W410x60",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     },
+     {
+      "id": "B21",
+      "start": "N11",
+      "end": "N21",
+      "section": "W410x60",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": 0.0
+     }
+    ],
+    "supports": [
+     {
+      "node": "N00",
+      "ux": true,
+      "uy": true,
+      "rz": true
+     },
+     {
+      "node": "N10",
+      "ux": true,
+      "uy": true,
+      "rz": true
+     },
+     {
+      "node": "N20",
+      "ux": true,
+      "uy": true,
+      "rz": true
+     }
+    ],
+    "node_loads": [
+     {
+      "node": "N01",
+      "fx_kN": 40.0,
+      "fy_kN": 0,
+      "mz_kNm": 0
+     }
+    ],
+    "member_loads": [
+     {
+      "member": "B11",
+      "w_kN_m": 24.0
+     },
+     {
+      "member": "B21",
+      "w_kN_m": 24.0
+     }
+    ],
+    "E_MPa": 200000
+   },
+   "diagnosis": {
+    "stable": null,
+    "free_directions": null,
+    "rank": null,
+    "restrained_directions": null,
+    "connected_parts": null,
+    "untouched_nodes": null,
+    "close_node_pairs": null,
+    "free_motions": null,
+    "moving_nodes": null,
+    "summary": null,
+    "ill_conditioned": null,
+    "cannot_assemble": "The model cannot be assembled. Member B21 has a section property that is zero or negative.",
+    "problems": [
+     "Member B21 has a section property that is zero or negative."
+    ],
+    "detectors": {
+     "definition": true,
+     "count": false,
+     "rank": false,
+     "any": true
+    },
+    "supports": [
+     {
+      "node": "N00",
+      "ux": true,
+      "uy": true,
+      "rz": true
+     },
+     {
+      "node": "N10",
+      "ux": true,
+      "uy": true,
+      "rz": true
+     },
+     {
+      "node": "N20",
+      "ux": true,
+      "uy": true,
+      "rz": true
+     }
+    ],
+    "candidate_repairs": [
+     {
+      "type": "set_section",
+      "member": "B21",
+      "section": "W410x60"
+     },
+     {
+      "type": "set_section",
+      "member": "B21",
+      "section": "W250x73"
+     },
+     {
+      "type": "ask_engineer"
+     }
+    ]
+   },
+   "repairs_that_pass_the_detectors": 2,
+   "truth": {
+    "intended_model": {
+     "nodes": [
+      {
+       "id": "N00",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N01",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N10",
+       "x_m": 6.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N11",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N20",
+       "x_m": 12.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N21",
+       "x_m": 12.0,
+       "y_m": 4.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C01",
+       "start": "N00",
+       "end": "N01",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C11",
+       "start": "N10",
+       "end": "N11",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C21",
+       "start": "N20",
+       "end": "N21",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B11",
+       "start": "N01",
+       "end": "N11",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B21",
+       "start": "N11",
+       "end": "N21",
+       "section": "W410x60",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N00",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N10",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N20",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N01",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B11",
+       "w_kN_m": 24.0
+      },
+      {
+       "member": "B21",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "expected_outcome": "repair",
+    "expected_repair": {
+     "type": "set_section",
+     "member": "B21",
+     "section": "W410x60"
+    }
+   }
+  },
+  {
+   "id": "T10-13",
+   "fault_type": "F2",
+   "fault": "the diagonal brace is missing",
+   "request": "Braced bay, all members pin-ended bars of 3000 mm2. Joints in meters: N1 (0, 0) and N2 (5, 0) at the base, both pinned; N3 (0, 4) and N4 (5, 4) at the top. Posts N1-N3 and N2-N4, top strut N3-N4, and one diagonal brace that runs from the top left joint N3 down to the bottom right joint N2, so that it works in tension under the load. Load: 50 kN horizontal at N3, to the right.",
+   "sketch": "to be drawn",
+   "faulty_model": {
+    "nodes": [
+     {
+      "id": "N1",
+      "x_m": 0.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N2",
+      "x_m": 5.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N3",
+      "x_m": 0.0,
+      "y_m": 4.0
+     },
+     {
+      "id": "N4",
+      "x_m": 5.0,
+      "y_m": 4.0
+     }
+    ],
+    "members": [
+     {
+      "id": "N1-N3",
+      "start": "N1",
+      "end": "N3",
+      "section": "BAR-3000",
+      "kind": "truss",
+      "A_mm2": 3000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N2-N4",
+      "start": "N2",
+      "end": "N4",
+      "section": "BAR-3000",
+      "kind": "truss",
+      "A_mm2": 3000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N3-N4",
+      "start": "N3",
+      "end": "N4",
+      "section": "BAR-3000",
+      "kind": "truss",
+      "A_mm2": 3000.0,
+      "I_mm4": null
+     }
+    ],
+    "supports": [
+     {
+      "node": "N1",
+      "ux": true,
+      "uy": true,
+      "rz": false
+     },
+     {
+      "node": "N2",
+      "ux": true,
+      "uy": true,
+      "rz": false
+     }
+    ],
+    "node_loads": [
+     {
+      "node": "N3",
+      "fx_kN": 50.0,
+      "fy_kN": 0.0,
+      "mz_kNm": 0
+     }
+    ],
+    "member_loads": [],
+    "E_MPa": 200000
+   },
+   "diagnosis": {
+    "stable": false,
+    "free_directions": 4,
+    "rank": 3,
+    "restrained_directions": 4,
+    "connected_parts": [
+     [
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+     ]
+    ],
+    "untouched_nodes": [],
+    "close_node_pairs": [],
+    "free_motions": [
+     "A part of the model moves as a mechanism: N3: ux; N4: ux."
+    ],
+    "moving_nodes": [
+     "N3: ux",
+     "N4: ux"
+    ],
+    "summary": "Unstable model: the stiffness matrix has rank 3 for 4 free directions, with 4 restrained directions. A part of the model moves as a mechanism: N3: ux; N4: ux.",
+    "ill_conditioned": true,
+    "cannot_assemble": null,
+    "problems": [],
+    "detectors": {
+     "definition": false,
+     "count": false,
+     "rank": true,
+     "any": true
+    },
+    "supports": [
+     {
+      "node": "N1",
+      "ux": true,
+      "uy": true,
+      "rz": false
+     },
+     {
+      "node": "N2",
+      "ux": true,
+      "uy": true,
+      "rz": false
+     }
+    ],
+    "candidate_repairs": [
+     {
+      "type": "add_member",
+      "start": "N1",
+      "end": "N4",
+      "section": "BAR-3000",
+      "kind": "truss",
+      "A_mm2": 3000.0
+     },
+     {
+      "type": "add_member",
+      "start": "N2",
+      "end": "N3",
+      "section": "BAR-3000",
+      "kind": "truss",
+      "A_mm2": 3000.0
+     },
+     {
+      "type": "ask_engineer"
+     }
+    ]
+   },
+   "repairs_that_pass_the_detectors": 2,
+   "truth": {
+    "intended_model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 5.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N3",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 5.0,
+       "y_m": 4.0
+      }
+     ],
+     "members": [
+      {
+       "id": "N1-N3",
+       "start": "N1",
+       "end": "N3",
+       "section": "BAR-3000",
+       "kind": "truss",
+       "A_mm2": 3000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N2-N4",
+       "start": "N2",
+       "end": "N4",
+       "section": "BAR-3000",
+       "kind": "truss",
+       "A_mm2": 3000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N3-N4",
+       "start": "N3",
+       "end": "N4",
+       "section": "BAR-3000",
+       "kind": "truss",
+       "A_mm2": 3000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N2-N3",
+       "start": "N2",
+       "end": "N3",
+       "section": "BAR-3000",
+       "kind": "truss",
+       "A_mm2": 3000.0,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N2",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N3",
+       "fx_kN": 50.0,
+       "fy_kN": 0.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [],
+     "E_MPa": 200000
+    },
+    "expected_outcome": "repair",
+    "expected_repair": {
+     "type": "add_member",
+     "start": "N2",
+     "end": "N3",
+     "section": "BAR-3000",
+     "kind": "truss",
+     "A_mm2": 3000.0
+    }
+   }
+  },
+  {
+   "id": "T10-14",
+   "fault_type": "F3",
+   "fault": "both bearings were entered as rollers",
+   "request": "Warren truss, joints in meters: N1 (0, 0), N2 (4, 0), N3 (8, 0) on the bottom chord, N4 (2, 3) and N5 (6, 3) on the top chord. Bottom chord N1-N2 and N2-N3, top chord N4-N5, diagonals N1-N4, N4-N2, N2-N5, N5-N3. All members are pin-ended bars of 2000 mm2. One load: 60 kN downward at N2. The truss sits on a bearing at each end, N1 and N3. One of them is the sliding bearing; the bearing supplier has not said which end yet.",
+   "sketch": "to be drawn",
+   "faulty_model": {
+    "nodes": [
+     {
+      "id": "N1",
+      "x_m": 0.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N2",
+      "x_m": 4.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N3",
+      "x_m": 8.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N4",
+      "x_m": 2.0,
+      "y_m": 3.0
+     },
+     {
+      "id": "N5",
+      "x_m": 6.0,
+      "y_m": 3.0
+     }
+    ],
+    "members": [
+     {
+      "id": "N1-N2",
+      "start": "N1",
+      "end": "N2",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N2-N3",
+      "start": "N2",
+      "end": "N3",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N4-N5",
+      "start": "N4",
+      "end": "N5",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N1-N4",
+      "start": "N1",
+      "end": "N4",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N4-N2",
+      "start": "N4",
+      "end": "N2",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N2-N5",
+      "start": "N2",
+      "end": "N5",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     },
+     {
+      "id": "N5-N3",
+      "start": "N5",
+      "end": "N3",
+      "section": "BAR-2000",
+      "kind": "truss",
+      "A_mm2": 2000.0,
+      "I_mm4": null
+     }
+    ],
+    "supports": [
+     {
+      "node": "N1",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     },
+     {
+      "node": "N3",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     }
+    ],
+    "node_loads": [
+     {
+      "node": "N2",
+      "fx_kN": 0.0,
+      "fy_kN": -60.0,
+      "mz_kNm": 0
+     }
+    ],
+    "member_loads": [],
+    "E_MPa": 200000
+   },
+   "diagnosis": {
+    "stable": false,
+    "free_directions": 8,
+    "rank": 7,
+    "restrained_directions": 2,
+    "connected_parts": [
+     [
+      "N1",
+      "N2",
+      "N3",
+      "N4",
+      "N5"
+     ]
+    ],
+    "untouched_nodes": [],
+    "close_node_pairs": [],
+    "free_motions": [
+     "The whole model can slide horizontally (in x): no support stops it. Nodes that move: N1: ux; N2: ux; N3: ux; N4: ux; N5: ux."
+    ],
+    "moving_nodes": [
+     "N1: ux",
+     "N2: ux",
+     "N3: ux",
+     "N4: ux",
+     "N5: ux"
+    ],
+    "summary": "Unstable model: the stiffness matrix has rank 7 for 8 free directions, with 2 restrained directions. The whole model can slide horizontally (in x): no support stops it. Nodes that move: N1: ux; N2: ux; N3: ux; N4: ux; N5: ux.",
+    "ill_conditioned": true,
+    "cannot_assemble": null,
+    "problems": [
+     "Only 2 restrained directions: a plane structure needs at least three to be stable."
+    ],
+    "detectors": {
+     "definition": false,
+     "count": true,
+     "rank": true,
+     "any": true
+    },
+    "supports": [
+     {
+      "node": "N1",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     },
+     {
+      "node": "N3",
+      "ux": false,
+      "uy": true,
+      "rz": false
+     }
+    ],
+    "candidate_repairs": [
+     {
+      "type": "change_support",
+      "nodes": [
+       "N1"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "change_support",
+      "nodes": [
+       "N3"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "change_support",
+      "nodes": [
+       "N1",
+       "N3"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "add_support",
+      "nodes": [
+       "N2"
+      ],
+      "support": "pin"
+     },
+     {
+      "type": "ask_engineer"
+     }
+    ]
+   },
+   "repairs_that_pass_the_detectors": 4,
+   "truth": {
+    "intended_model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 4.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N3",
+       "x_m": 8.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N4",
+       "x_m": 2.0,
+       "y_m": 3.0
+      },
+      {
+       "id": "N5",
+       "x_m": 6.0,
+       "y_m": 3.0
+      }
+     ],
+     "members": [
+      {
+       "id": "N1-N2",
+       "start": "N1",
+       "end": "N2",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N2-N3",
+       "start": "N2",
+       "end": "N3",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N4-N5",
+       "start": "N4",
+       "end": "N5",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N1-N4",
+       "start": "N1",
+       "end": "N4",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N4-N2",
+       "start": "N4",
+       "end": "N2",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N2-N5",
+       "start": "N2",
+       "end": "N5",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      },
+      {
+       "id": "N5-N3",
+       "start": "N5",
+       "end": "N3",
+       "section": "BAR-2000",
+       "kind": "truss",
+       "A_mm2": 2000.0,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": false
+      },
+      {
+       "node": "N3",
+       "ux": false,
+       "uy": true,
+       "rz": false
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 0.0,
+       "fy_kN": -60.0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [],
+     "E_MPa": 200000
+    },
+    "expected_outcome": "ask_engineer",
+    "expected_repair": {
+     "type": "ask_engineer"
+    },
+    "engineer_answer": "The fixed bearing (pin) is at N1; the sliding bearing is at N3.",
+    "repair_after_answer": {
+     "type": "change_support",
+     "nodes": [
+      "N1"
+     ],
+     "support": "pin"
+    }
+   }
+  },
+  {
+   "id": "T10-15",
+   "fault_type": "zero_section",
+   "fault": "the beam has no section yet: its area and inertia are zero",
+   "request": "Portal frame, one bay of 6 m, columns 4 m high, W250x73, fixed bases. Beam size to be confirmed once the architect settles the ceiling depth; leave it open for now. Factored loads: 40 kN horizontal at the top of the left column, to the right, and 24 kN/m gravity on the beam.",
+   "sketch": "to be drawn",
+   "faulty_model": {
+    "nodes": [
+     {
+      "id": "N1",
+      "x_m": 0.0,
+      "y_m": 0.0
+     },
+     {
+      "id": "N2",
+      "x_m": 0.0,
+      "y_m": 4.0
+     },
+     {
+      "id": "N3",
+      "x_m": 6.0,
+      "y_m": 4.0
+     },
+     {
+      "id": "N4",
+      "x_m": 6.0,
+      "y_m": 0.0
+     }
+    ],
+    "members": [
+     {
+      "id": "C1",
+      "start": "N1",
+      "end": "N2",
+      "section": "W250x73",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     },
+     {
+      "id": "B1",
+      "start": "N2",
+      "end": "N3",
+      "section": "TBC",
+      "kind": "frame",
+      "A_mm2": 0.0,
+      "I_mm4": 0.0
+     },
+     {
+      "id": "C2",
+      "start": "N4",
+      "end": "N3",
+      "section": "W250x73",
+      "kind": "frame",
+      "A_mm2": null,
+      "I_mm4": null
+     }
+    ],
+    "supports": [
+     {
+      "node": "N1",
+      "ux": true,
+      "uy": true,
+      "rz": true
+     },
+     {
+      "node": "N4",
+      "ux": true,
+      "uy": true,
+      "rz": true
+     }
+    ],
+    "node_loads": [
+     {
+      "node": "N2",
+      "fx_kN": 40.0,
+      "fy_kN": 0,
+      "mz_kNm": 0
+     }
+    ],
+    "member_loads": [
+     {
+      "member": "B1",
+      "w_kN_m": 24.0
+     }
+    ],
+    "E_MPa": 200000
+   },
+   "diagnosis": {
+    "stable": null,
+    "free_directions": null,
+    "rank": null,
+    "restrained_directions": null,
+    "connected_parts": null,
+    "untouched_nodes": null,
+    "close_node_pairs": null,
+    "free_motions": null,
+    "moving_nodes": null,
+    "summary": null,
+    "ill_conditioned": null,
+    "cannot_assemble": "The model cannot be assembled. Member B1 has a section property that is zero or negative.",
+    "problems": [
+     "Member B1 has a section property that is zero or negative."
+    ],
+    "detectors": {
+     "definition": true,
+     "count": false,
+     "rank": false,
+     "any": true
+    },
+    "supports": [
+     {
+      "node": "N1",
+      "ux": true,
+      "uy": true,
+      "rz": true
+     },
+     {
+      "node": "N4",
+      "ux": true,
+      "uy": true,
+      "rz": true
+     }
+    ],
+    "candidate_repairs": [
+     {
+      "type": "set_section",
+      "member": "B1",
+      "section": "W250x73"
+     },
+     {
+      "type": "ask_engineer"
+     }
+    ]
+   },
+   "repairs_that_pass_the_detectors": 1,
+   "truth": {
+    "intended_model": {
+     "nodes": [
+      {
+       "id": "N1",
+       "x_m": 0.0,
+       "y_m": 0.0
+      },
+      {
+       "id": "N2",
+       "x_m": 0.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N3",
+       "x_m": 6.0,
+       "y_m": 4.0
+      },
+      {
+       "id": "N4",
+       "x_m": 6.0,
+       "y_m": 0.0
+      }
+     ],
+     "members": [
+      {
+       "id": "C1",
+       "start": "N1",
+       "end": "N2",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "B1",
+       "start": "N2",
+       "end": "N3",
+       "section": "W460x52",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      },
+      {
+       "id": "C2",
+       "start": "N4",
+       "end": "N3",
+       "section": "W250x73",
+       "kind": "frame",
+       "A_mm2": null,
+       "I_mm4": null
+      }
+     ],
+     "supports": [
+      {
+       "node": "N1",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      },
+      {
+       "node": "N4",
+       "ux": true,
+       "uy": true,
+       "rz": true
+      }
+     ],
+     "node_loads": [
+      {
+       "node": "N2",
+       "fx_kN": 40.0,
+       "fy_kN": 0,
+       "mz_kNm": 0
+      }
+     ],
+     "member_loads": [
+      {
+       "member": "B1",
+       "w_kN_m": 24.0
+      }
+     ],
+     "E_MPa": 200000
+    },
+    "expected_outcome": "ask_engineer",
+    "expected_repair": {
+     "type": "ask_engineer"
+    },
+    "engineer_answer": "The beam is a W460x52.",
+    "repair_after_answer": {
+     "type": "set_section",
+     "member": "B1",
+     "section": "W460x52"
+    }
+   }
+  }
+ ]
+}

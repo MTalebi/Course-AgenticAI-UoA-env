@@ -1,0 +1,18 @@
+{
+ "name": "readers_20",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "model alone": {
+  "passed": 20,
+  "seconds": 19.419176799827255,
+  "tokens": 8040,
+  "cost_usd": 0.0109964
+ },
+ "model, validation, one retry": {
+  "passed": 20,
+  "seconds": 20.11578159983037,
+  "tokens": 8326,
+  "cost_usd": 0.0117114
+ }
+}

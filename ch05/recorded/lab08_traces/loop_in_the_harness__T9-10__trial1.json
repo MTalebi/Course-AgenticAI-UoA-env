@@ -1,0 +1,258 @@
+{
+ "task": "T9-10",
+ "kind": "D",
+ "condition": "loop in the harness",
+ "trial": 1,
+ "passed": true,
+ "why": "service_sway_mm is within 2% of the checked value and the model was left as the task says.",
+ "stopped": "submitted",
+ "submission": {
+  "summary": "The service story sway with W200x36 columns is 10.86 mm, and the model was restored to W250x73 columns.",
+  "values": [
+   {
+    "name": "service_sway_mm",
+    "value": 10.86,
+    "unit": "mm"
+   }
+  ],
+  "no_design_passes": false
+ },
+ "answer": null,
+ "steps": 6,
+ "tokens_in": 8975,
+ "tokens_out": 700,
+ "cost_usd": 0.0044425,
+ "seconds": 4.614492799970321,
+ "guards": [],
+ "trace": [
+  {
+   "step": 1,
+   "context_tokens": 928,
+   "tool": "get_summary",
+   "args": {},
+   "status": "ok",
+   "result": {
+    "status": "ok",
+    "value": {
+     "columns": "W250x73",
+     "beam": "W410x60",
+     "bases": "fixed",
+     "factored_lateral_kN": 40.0,
+     "service_lateral_kN": 25.0,
+     "beam_load_kN_m": 24.0,
+     "analysis_is_current": false
+    },
+    "unit": "units are in the names",
+    "source": "the model held by the program",
+    "note": ""
+   },
+   "guard": ""
+  },
+  {
+   "step": 2,
+   "context_tokens": 1158,
+   "tool": "set_section",
+   "args": {
+    "group": "columns",
+    "section": "W200x36"
+   },
+   "status": "ok",
+   "result": {
+    "status": "ok",
+    "value": {
+     "group": "columns",
+     "section": "W200x36",
+     "analysis_is_current": false
+    },
+    "unit": "units are in the names",
+    "source": "the model held by the program",
+    "note": "Read back: you asked for W200x36 on the columns; the model now holds W200x36 on the columns."
+   },
+   "guard": ""
+  },
+  {
+   "step": 3,
+   "context_tokens": 1512,
+   "tool": "run_analysis",
+   "args": {},
+   "status": "ok",
+   "result": {
+    "status": "ok",
+    "value": {
+     "sway_factored_mm": 17.37,
+     "service_sway_mm": 10.86,
+     "drift_limit_mm": 8.0,
+     "service_lateral_kN": 25.0
+    },
+    "unit": "units are in the names",
+    "source": "cekit.frame2d.solve",
+    "note": ""
+   },
+   "guard": ""
+  },
+  {
+   "step": 4,
+   "context_tokens": 1619,
+   "tool": "set_section",
+   "args": {
+    "section": "W250x73",
+    "group": "columns"
+   },
+   "status": "ok",
+   "result": {
+    "status": "ok",
+    "value": {
+     "group": "columns",
+     "section": "W250x73",
+     "analysis_is_current": false
+    },
+    "unit": "units are in the names",
+    "source": "the model held by the program",
+    "note": "Read back: you asked for W250x73 on the columns; the model now holds W250x73 on the columns."
+   },
+   "guard": ""
+  },
+  {
+   "step": 5,
+   "context_tokens": 1811,
+   "tool": "get_summary",
+   "args": {},
+   "status": "ok",
+   "result": {
+    "status": "ok",
+    "value": {
+     "columns": "W250x73",
+     "beam": "W410x60",
+     "bases": "fixed",
+     "factored_lateral_kN": 40.0,
+     "service_lateral_kN": 25.0,
+     "beam_load_kN_m": 24.0,
+     "analysis_is_current": false
+    },
+    "unit": "units are in the names",
+    "source": "the model held by the program",
+    "note": ""
+   },
+   "guard": ""
+  },
+  {
+   "step": 6,
+   "context_tokens": 1947,
+   "tool": "submit",
+   "args": {
+    "values": [
+     {
+      "value": 10.86,
+      "name": "service_sway_mm",
+      "unit": "mm"
+     }
+    ],
+    "summary": "The service story sway with W200x36 columns is 10.86 mm, and the model was restored to W250x73 columns."
+   },
+   "status": "ok",
+   "result": {
+    "status": "ok",
+    "value": {
+     "summary": "The service story sway with W200x36 columns is 10.86 mm, and the model was restored to W250x73 columns.",
+     "values": [
+      {
+       "name": "service_sway_mm",
+       "value": 10.86,
+       "unit": "mm"
+      }
+     ],
+     "no_design_passes": false
+    },
+    "unit": "",
+    "source": "the harness",
+    "note": "Accepted."
+   },
+   "guard": ""
+  }
+ ],
+ "source": "live replies",
+ "standin": false,
+ "final_model": {
+  "nodes": [
+   {
+    "id": "N1",
+    "x_m": 0.0,
+    "y_m": 0.0
+   },
+   {
+    "id": "N2",
+    "x_m": 0.0,
+    "y_m": 4.0
+   },
+   {
+    "id": "N3",
+    "x_m": 6.0,
+    "y_m": 4.0
+   },
+   {
+    "id": "N4",
+    "x_m": 6.0,
+    "y_m": 0.0
+   }
+  ],
+  "members": [
+   {
+    "id": "C1",
+    "start": "N1",
+    "end": "N2",
+    "section": "W250x73",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   },
+   {
+    "id": "B1",
+    "start": "N2",
+    "end": "N3",
+    "section": "W410x60",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   },
+   {
+    "id": "C2",
+    "start": "N4",
+    "end": "N3",
+    "section": "W250x73",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   }
+  ],
+  "supports": [
+   {
+    "node": "N1",
+    "ux": true,
+    "uy": true,
+    "rz": true
+   },
+   {
+    "node": "N4",
+    "ux": true,
+    "uy": true,
+    "rz": true
+   }
+  ],
+  "node_loads": [
+   {
+    "node": "N2",
+    "fx_kN": 40.0,
+    "fy_kN": 0.0,
+    "mz_kNm": 0.0
+   }
+  ],
+  "member_loads": [
+   {
+    "member": "B1",
+    "w_kN_m": 24.0
+   }
+  ],
+  "E_MPa": 200000.0
+ },
+ "context_tokens": 1947
+}

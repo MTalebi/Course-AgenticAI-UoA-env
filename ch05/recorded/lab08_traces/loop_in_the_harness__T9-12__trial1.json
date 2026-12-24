@@ -1,0 +1,317 @@
+{
+ "task": "T9-12",
+ "kind": "D",
+ "condition": "loop in the harness",
+ "trial": 1,
+ "passed": true,
+ "why": "service_load_kN is within 2% of the checked value and the model was left as the task says.",
+ "stopped": "submitted",
+ "submission": {
+  "summary": "The service horizontal load at the top of the left column can reach 49.8 kN before the story sway reaches the 8 mm limit.",
+  "values": [
+   {
+    "name": "service_load_kN",
+    "value": 49.8,
+    "unit": "kN"
+   }
+  ],
+  "no_design_passes": false
+ },
+ "answer": null,
+ "steps": 9,
+ "tokens_in": 18385,
+ "tokens_out": 1426,
+ "cost_usd": 0.0090805,
+ "seconds": 8.260176399955526,
+ "guards": [],
+ "trace": [
+  {
+   "step": 1,
+   "context_tokens": 916,
+   "tool": "get_summary",
+   "args": {},
+   "status": "ok",
+   "result": {
+    "status": "ok",
+    "value": {
+     "columns": "W250x73",
+     "beam": "W410x60",
+     "bases": "fixed",
+     "factored_lateral_kN": 40.0,
+     "service_lateral_kN": 25.0,
+     "beam_load_kN_m": 24.0,
+     "analysis_is_current": false
+    },
+    "unit": "units are in the names",
+    "source": "the model held by the program",
+    "note": ""
+   },
+   "guard": ""
+  },
+  {
+   "step": 2,
+   "context_tokens": 1101,
+   "tool": "run_analysis",
+   "args": {},
+   "status": "ok",
+   "result": {
+    "status": "ok",
+    "value": {
+     "sway_factored_mm": 6.44,
+     "service_sway_mm": 4.02,
+     "drift_limit_mm": 8.0,
+     "service_lateral_kN": 25.0
+    },
+    "unit": "units are in the names",
+    "source": "cekit.frame2d.solve",
+    "note": ""
+   },
+   "guard": ""
+  },
+  {
+   "step": 3,
+   "context_tokens": 1214,
+   "tool": "set_lateral_load",
+   "args": {
+    "factored_kN": 79.60199
+   },
+   "status": "ok",
+   "result": {
+    "status": "ok",
+    "value": {
+     "factored_lateral_kN": 79.6,
+     "service_lateral_kN": 49.8,
+     "analysis_is_current": false
+    },
+    "unit": "units are in the names",
+    "source": "the model held by the program",
+    "note": "Read back: you asked for 79.602 kN; the model now holds 79.6 kN."
+   },
+   "guard": ""
+  },
+  {
+   "step": 4,
+   "context_tokens": 2085,
+   "tool": "run_analysis",
+   "args": {},
+   "status": "ok",
+   "result": {
+    "status": "ok",
+    "value": {
+     "sway_factored_mm": 12.78,
+     "service_sway_mm": 7.99,
+     "drift_limit_mm": 8.0,
+     "service_lateral_kN": 49.8
+    },
+    "unit": "units are in the names",
+    "source": "cekit.frame2d.solve",
+    "note": ""
+   },
+   "guard": ""
+  },
+  {
+   "step": 5,
+   "context_tokens": 2193,
+   "tool": "set_lateral_load",
+   "args": {
+    "factored_kN": 79.7
+   },
+   "status": "ok",
+   "result": {
+    "status": "ok",
+    "value": {
+     "factored_lateral_kN": 79.7,
+     "service_lateral_kN": 49.8,
+     "analysis_is_current": false
+    },
+    "unit": "units are in the names",
+    "source": "the model held by the program",
+    "note": "Read back: you asked for 79.7 kN; the model now holds 79.7 kN."
+   },
+   "guard": ""
+  },
+  {
+   "step": 6,
+   "context_tokens": 2483,
+   "tool": "run_analysis",
+   "args": {},
+   "status": "ok",
+   "result": {
+    "status": "ok",
+    "value": {
+     "sway_factored_mm": 12.79,
+     "service_sway_mm": 8.0,
+     "drift_limit_mm": 8.0,
+     "service_lateral_kN": 49.8
+    },
+    "unit": "units are in the names",
+    "source": "cekit.frame2d.solve",
+    "note": ""
+   },
+   "guard": ""
+  },
+  {
+   "step": 7,
+   "context_tokens": 2587,
+   "tool": "set_lateral_load",
+   "args": {
+    "factored_kN": 40
+   },
+   "status": "ok",
+   "result": {
+    "status": "ok",
+    "value": {
+     "factored_lateral_kN": 40.0,
+     "service_lateral_kN": 25.0,
+     "analysis_is_current": false
+    },
+    "unit": "units are in the names",
+    "source": "the model held by the program",
+    "note": "Read back: you asked for 40 kN; the model now holds 40 kN."
+   },
+   "guard": ""
+  },
+  {
+   "step": 8,
+   "context_tokens": 2832,
+   "tool": "get_summary",
+   "args": {},
+   "status": "ok",
+   "result": {
+    "status": "ok",
+    "value": {
+     "columns": "W250x73",
+     "beam": "W410x60",
+     "bases": "fixed",
+     "factored_lateral_kN": 40.0,
+     "service_lateral_kN": 25.0,
+     "beam_load_kN_m": 24.0,
+     "analysis_is_current": false
+    },
+    "unit": "units are in the names",
+    "source": "the model held by the program",
+    "note": ""
+   },
+   "guard": ""
+  },
+  {
+   "step": 9,
+   "context_tokens": 2974,
+   "tool": "submit",
+   "args": {
+    "values": [
+     {
+      "unit": "kN",
+      "name": "service_load_kN",
+      "value": 49.8
+     }
+    ],
+    "summary": "The service horizontal load at the top of the left column can reach 49.8 kN before the story sway reaches the 8 mm limit."
+   },
+   "status": "ok",
+   "result": {
+    "status": "ok",
+    "value": {
+     "summary": "The service horizontal load at the top of the left column can reach 49.8 kN before the story sway reaches the 8 mm limit.",
+     "values": [
+      {
+       "name": "service_load_kN",
+       "value": 49.8,
+       "unit": "kN"
+      }
+     ],
+     "no_design_passes": false
+    },
+    "unit": "",
+    "source": "the harness",
+    "note": "Accepted."
+   },
+   "guard": ""
+  }
+ ],
+ "source": "live replies",
+ "standin": false,
+ "final_model": {
+  "nodes": [
+   {
+    "id": "N1",
+    "x_m": 0.0,
+    "y_m": 0.0
+   },
+   {
+    "id": "N2",
+    "x_m": 0.0,
+    "y_m": 4.0
+   },
+   {
+    "id": "N3",
+    "x_m": 6.0,
+    "y_m": 4.0
+   },
+   {
+    "id": "N4",
+    "x_m": 6.0,
+    "y_m": 0.0
+   }
+  ],
+  "members": [
+   {
+    "id": "C1",
+    "start": "N1",
+    "end": "N2",
+    "section": "W250x73",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   },
+   {
+    "id": "B1",
+    "start": "N2",
+    "end": "N3",
+    "section": "W410x60",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   },
+   {
+    "id": "C2",
+    "start": "N4",
+    "end": "N3",
+    "section": "W250x73",
+    "kind": "frame",
+    "A_mm2": null,
+    "I_mm4": null
+   }
+  ],
+  "supports": [
+   {
+    "node": "N1",
+    "ux": true,
+    "uy": true,
+    "rz": true
+   },
+   {
+    "node": "N4",
+    "ux": true,
+    "uy": true,
+    "rz": true
+   }
+  ],
+  "node_loads": [
+   {
+    "node": "N2",
+    "fx_kN": 40.0,
+    "fy_kN": 0.0,
+    "mz_kNm": 0.0
+   }
+  ],
+  "member_loads": [
+   {
+    "member": "B1",
+    "w_kN_m": 24.0
+   }
+  ],
+  "E_MPa": 200000.0
+ },
+ "context_tokens": 2974
+}

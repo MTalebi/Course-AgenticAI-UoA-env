@@ -1,0 +1,27 @@
+{
+ "name": "s3_d34_weak_form",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-17",
+ "status": "measured",
+ "n": 3,
+ "weak": {
+  "B03": {
+   "span_m": 6.0,
+   "factored_load_kN_per_m": 41.76,
+   "live_load_kN_per_m": 11.52,
+   "deflection_ratio": 360
+  },
+  "B08": {
+   "span_m": 7.315,
+   "factored_load_kN_per_m": 26.28,
+   "live_load_kN_per_m": 11.69,
+   "deflection_ratio": 360
+  },
+  "B09": {
+   "span_m": 7.0,
+   "factored_load_kN_per_m": 12.21,
+   "live_load_kN_per_m": 0.0,
+   "deflection_ratio": 360
+  }
+ }
+}
